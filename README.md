@@ -26,4 +26,5 @@ Downloaded genomes are not stored here; each folder's scripts fetch them.
 
 The analyses were scripted with AI assistance (Claude Code).
 
-Author: Daniel Veljjanoski
+Author: Daniel Veljjanoski. Code and result tables are released under the
+[MIT License](LICENSE). The genome assemblies are NCBI's and are not included.
