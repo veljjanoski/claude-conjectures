@@ -1,0 +1,31 @@
+
+GCA_008632985.1  Psammoneis japonica
+  quantity     independent      original  match
+  scarred            15929    15929.0000    yes
+  windows            44717    44717.0000    yes
+  TA_scar           0.0633        0.0633    yes
+  TA_rest           0.4955        0.4955    yes
+  CG_scar           0.3803        0.3803    yes
+  CG_rest           0.8863        0.8863    yes
+  per-window table: 45416 windows compared, 0 differ (independent count has 45416 windows)
+  RESULT: all match
+
+GCA_977969985.1  Asterionellopsis sp. RCC1712
+  quantity     independent      original  match
+  scarred             5507     5507.0000    yes
+  windows            39069    39069.0000    yes
+  TA_scar           0.0501        0.0501    yes
+  TA_rest           0.6113        0.6113    yes
+  CG_scar           0.2917        0.2917    yes
+  CG_rest           0.8123        0.8123    yes
+  RESULT: all match
+
+GCA_988277055.1  Gomphonema sp. RCC431
+  quantity     independent      original  match
+  scarred             8649     8649.0000    yes
+  windows            65021    65021.0000    yes
+  TA_scar           0.0976        0.0976    yes
+  TA_rest           0.4515        0.4515    yes
+  CG_scar           0.3614        0.3614    yes
+  CG_rest           0.7794        0.7794    yes
+  RESULT: all match

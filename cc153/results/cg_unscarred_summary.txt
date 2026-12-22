@@ -1,0 +1,38 @@
+Scarred genomes: CG in scar / CG outside
+  Psammoneis japonica             0.43   (15929 of 44717 windows under the cutoff)
+  Asterionellopsis sp. RCC1712    0.36   (5507 of 39069 windows under the cutoff)
+  Gomphonema sp. RCC431           0.46   (8649 of 65021 windows under the cutoff)
+
+Control A, low 5% (188 unscarred genomes with at least 200 eligible windows)
+  CG ratio: median 0.99, min 0.39, max 1.65; below 0.9 in 10, below 0.8 in 4
+  TA ratio of those windows: median 0.45, range 0.21-0.74
+  Spearman rho(TA ratio, CG ratio): median -0.03, max 0.32
+
+Control B, like-for-like (25 unscarred genomes with at least 20 windows under the cutoff)
+  CG ratio: median 0.85, min 0.19, max 1.47; below 0.8 in 12, below 0.5 in 4, above 1.0 in 4
+  accession        organism                              windows  under  CG under  CG rest  ratio
+  GCA_056152665.1  Actinocyclus actinochilus              708763     25      0.12     0.64   0.19
+  GCA_051400955.1  Epithemia clementina (nom. ined.)      206391    150      0.21     0.68   0.31
+  GCA_027923505.1  Mayamaea pseudoterrestris               15294     28      0.43     0.99   0.43
+  GCA_047495695.1  Thalassiosira rotula                   333713     38      0.29     0.63   0.46
+  GCA_036940135.2  Cyclotella atomus                       32697     33      0.37     0.71   0.52
+  GCA_037355855.1  Pseudo-nitzschia pungens                33415     38      0.61     0.97   0.63
+  GCA_013187285.2  Cyclotella cryptica                     85079     81      0.42     0.65   0.65
+  GCA_036939355.2  Thalassiosira profunda                  19971     86      0.80     1.04   0.77
+  GCA_059699025.1  Fistulifera saprophila                  13781     32      0.88     1.13   0.78
+  GCA_036939755.2  Stephanodiscus triporus                 35370     28      0.79     1.00   0.79
+  GCA_058380785.1  Pseudo-nitzschia multistriata           32109     23      0.70     0.88   0.79
+  GCA_041146295.1  Paralia guyana                         279338    136      0.71     0.89   0.80
+  GCA_036939915.2  Discostella pseudostelligera            19345     26      0.73     0.86   0.85
+  GCA_026770025.1  Craspedostauros australis               37373    125      0.83     0.97   0.86
+  GCA_986264995.1  Thalassiosira sp. RCC11478             276172   1088      0.55     0.64   0.86
+  GCA_036939975.2  Cyclostephanos tholiformis              88242     72      0.75     0.86   0.87
+  GCA_977018835.1  Minutocellus sp. GHC0000111             41136     56      0.87     0.96   0.90
+  GCA_037355745.1  Pseudo-nitzschia multiseries           125553     33      0.70     0.77   0.91
+  GCA_978489235.1  Plagiogrammopsis vanheurckii            38707     93      0.93     0.99   0.94
+  GCA_030167865.1  Craspedostauros australis               28300     71      0.96     0.99   0.97
+  GCA_988427225.1  Fragilariaceae sp. RCC3059              21395     57      0.92     0.95   0.97
+  GCA_036939715.1  Shionodiscus oestrupii                  25502     80      1.01     0.97   1.05
+  GCA_030544225.1  Skeletonema marinoi                     32410     30      0.95     0.79   1.20
+  GCA_036939895.2  Thalassiosira exigua                    53515     47      1.28     0.97   1.31
+  GCA_977018905.1  Minutocellus sp. GHC0000111            365966    221      0.99     0.67   1.47

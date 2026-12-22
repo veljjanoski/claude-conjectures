@@ -1,0 +1,13 @@
+# Local tool settings
+.claude/
+
+# Downloaded data (GBs). Each conjecture's scripts re-create it.
+cc*/data/*
+# ...but keep the listings that define which inputs were used.
+!cc*/data/_listing/
+
+__pycache__/
+*.part
+
+# Private drafts of feedback notes. Delete this line to publish them.
+cc*/FEEDBACK_NOTE.md
