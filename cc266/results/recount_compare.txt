@@ -1,0 +1,8 @@
+pairs in sample: 1052; with a main-pipeline table: 1051
+changes of 1-100 bp: main pipeline 907914, independent re-count 907914
+non-empty cells compared: 168897; cells that differ: 0
+pairs with any difference: 0 
+re-count changes in pairs without a main-pipeline table: 0
+divergent changes of 4-70 bp: main 107658, re-count 107658
+tandem changes of 4-70 bp: main 302532, re-count 302532
+convergent changes of 4-70 bp: main 87007, re-count 87007

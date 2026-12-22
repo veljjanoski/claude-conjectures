@@ -1,0 +1,9 @@
+pairs processed: 1051
+total divergent 4<=d<=70: 107658
+total tandem 4<=d<=70: 302532
+total convergent 4<=d<=70: 87007
+A(divergent) = 0.139952
+A(tandem) = 0.072896
+A(convergent) = 0.007282
+E (d=7..60) = 0.137163
+E (d=15..60) = 0.080000

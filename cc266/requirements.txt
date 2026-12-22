@@ -1,0 +1,2 @@
+# tested with numpy 2.5.3
+numpy

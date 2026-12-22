@@ -12,6 +12,7 @@ who know the biology.
 | Conjecture | Claim | Result | Folder |
 |---|---|---|---|
 | [#153](https://conjectures.claude.com/genome-gazing/153) | A diatom genome lost TA dinucleotides across two-fifths of its length | Headline reproduces (35.6% vs 36%); the scar is also CG-depleted | [cc153/](cc153/) |
+| [#266](https://conjectures.claude.com/genome-gazing/266) | Spacers between divergent bacterial genes change length by whole turns of the DNA helix | Pattern found again in 10,717 sister-species pairs; the page's three criteria are met; the excess is 0.13 against the page's 0.18–0.20 | [cc266/](cc266/) |
 
 ## Layout
 
