@@ -1,0 +1,100 @@
+Part A: 74 genomes
+  genomes with a different best two-turn period: 0
+  largest relative difference in a2_long: 3.99e-06
+  largest relative difference in z2_long: 4.18e-06
+  largest relative difference in z1_long: 3.79e-06
+  largest relative difference in a2_short: 4.33e-06
+  largest relative difference in ratio2: 3.76e-06
+Part B: Alloprevotella tannerae
+  genomes: 27 and 27; same order: True
+  lined-up letters: 69814575 cells, 0 differ; 54018868 called in both counts
+  silent: SNPs 83171 / 83171; calibration rows 878588 / 878588; pct_better 51.46 / 51.46; calib 1.2401 / 1.2401; slope 0.4138 / 0.4138; control slope -0.0276 / -0.0276   (main / re-count)
+  intergenic: SNPs 22622 / 22622; calibration rows 798681 / 798681; pct_better 51.17 / 51.17; calib 1.2683 / 1.2683; slope 0.2676 / 0.2676; control slope 0.0594 / 0.0594   (main / re-count)
+  SNP rows: 105793 in the main code, 105793 in the re-count, 105793 identical in position, alleles and outcome; largest difference in a raw score: 5.36e-07
+Part B: Prevotella disiens
+  genomes: 15 and 15; same order: True
+  lined-up letters: 40423530 cells, 0 differ; 31544784 called in both counts
+  silent: SNPs 22806 / 22806; calibration rows 1097610 / 1097610; pct_better 51.66 / 51.66; calib 1.0209 / 1.0209; slope 0.2339 / 0.2339; control slope -0.0382 / -0.0382   (main / re-count)
+  intergenic: SNPs 4235 / 4235; calibration rows 767550 / 767550; pct_better 50.84 / 50.84; calib 0.63666 / 0.63666; slope 0.1677 / 0.1677; control slope 0.0650 / 0.0650   (main / re-count)
+  SNP rows: 27041 in the main code, 27041 in the re-count, 27041 identical in position, alleles and outcome; largest difference in a raw score: 4.89e-06
+Part B: Prevotella phocaeensis
+  genomes: 9 and 9; same order: True
+  lined-up letters: 25555869 cells, 0 differ; 23248044 called in both counts
+  silent: SNPs 45128 / 45128; calibration rows 1400136 / 1400136; pct_better 52.02 / 52.02; calib 0.74025 / 0.74025; slope 0.1827 / 0.1827; control slope 0.0074 / 0.0074   (main / re-count)
+  intergenic: SNPs 9421 / 9421; calibration rows 800679 / 800679; pct_better 51.49 / 51.49; calib 0.39513 / 0.39513; slope 0.1386 / 0.1386; control slope -0.2031 / -0.2031   (main / re-count)
+  SNP rows: 54549 in the main code, 54549 in the re-count, 54549 identical in position, alleles and outcome; largest difference in a raw score: 5.13e-06
+Part B: UBA6398 sp963660485
+  genomes: 31 and 31; same order: True
+  lined-up letters: 74188270 cells, 0 differ; 68884311 called in both counts
+  silent: SNPs 28413 / 28413; calibration rows 1266957 / 1266957; pct_better 51.13 / 51.13; calib 1.1316 / 1.1316; slope 0.3954 / 0.3954; control slope -0.1240 / -0.1240   (main / re-count)
+  intergenic: SNPs 6415 / 6415; calibration rows 703149 / 703149; pct_better 51.16 / 51.16; calib 1.2455 / 1.2455; slope 0.2641 / 0.2641; control slope 0.1119 / 0.1119   (main / re-count)
+  SNP rows: 34828 in the main code, 34828 in the re-count, 34828 identical in position, alleles and outcome; largest difference in a raw score: 5.36e-07
+Part C: Prevotella disiens, silent   (main / re-count)
+  slope_adj: 0.2375 / 0.2375   difference 0.0e+00
+  control_adj: -0.0378 / -0.0378   difference 0.0e+00
+  slope_w_plain: 0.6408 / 0.6408   difference 0.0e+00
+  slope_w_adj: 0.6449 / 0.6449   difference 0.0e+00
+  control_w_adj: -0.0891 / -0.0891   difference 0.0e+00
+  calib_adj: 1.0284 / 1.0284   difference 0.0e+00
+  ceiling: 0.4404 / 0.4404   difference 0.0e+00
+  snps: 22806 / 22806   difference 0.0e+00
+Part C: Prevotella disiens, intergenic   (main / re-count)
+  slope_adj: 0.2190 / 0.2190   difference 0.0e+00
+  control_adj: 0.0927 / 0.0927   difference 0.0e+00
+  slope_w_plain: 0.6034 / 0.6034   difference 0.0e+00
+  slope_w_adj: 0.7766 / 0.7766   difference 0.0e+00
+  control_w_adj: 0.0879 / 0.0879   difference 0.0e+00
+  calib_adj: 0.51479 / 0.51479   difference 0.0e+00
+  ceiling: 0.4373 / 0.4373   difference 0.0e+00
+  snps: 4235 / 4235   difference 0.0e+00
+Part C: Prevotella phocaeensis, silent   (main / re-count)
+  slope_adj: 0.1750 / 0.1750   difference 0.0e+00
+  control_adj: 0.0084 / 0.0084   difference 0.0e+00
+  slope_w_plain: 0.4479 / 0.4479   difference 0.0e+00
+  slope_w_adj: 0.4294 / 0.4294   difference 0.0e+00
+  control_w_adj: 0.0463 / 0.0463   difference 0.0e+00
+  calib_adj: 0.75749 / 0.75749   difference 0.0e+00
+  ceiling: 0.3983 / 0.3983   difference 0.0e+00
+  snps: 45128 / 45128   difference 0.0e+00
+Part C: Prevotella phocaeensis, intergenic   (main / re-count)
+  slope_adj: 0.1180 / 0.1180   difference 0.0e+00
+  control_adj: -0.2507 / -0.2507   difference 0.0e+00
+  slope_w_plain: 0.4206 / 0.4206   difference 0.0e+00
+  slope_w_adj: 0.4056 / 0.4056   difference 0.0e+00
+  control_w_adj: -0.5023 / -0.5023   difference 0.0e+00
+  calib_adj: 0.33948 / 0.33948   difference 0.0e+00
+  ceiling: 0.3930 / 0.3930   difference 0.0e+00
+  snps: 9421 / 9421   difference 0.0e+00
+Part C: pooled slopes, 17 periodic species, silent, adjusted   (main / re-count)
+  major_allele, whole: 0.4169 (0.3666 to 0.4671), 17 species / 0.4169 (0.3666 to 0.4671), 17 species   largest difference 0.0e+00
+  major_allele, control_whole: -0.0012 (-0.0167 to 0.0144), 17 species / -0.0012 (-0.0167 to 0.0144), 17 species   largest difference 0.0e+00
+  major_allele, one_turn: 0.4076 (0.3572 to 0.4580), 17 species / 0.4076 (0.3572 to 0.4580), 17 species   largest difference 0.0e+00
+  major_allele, control_one_turn: -0.0005 (-0.0145 to 0.0135), 17 species / -0.0005 (-0.0145 to 0.0135), 17 species   largest difference 0.0e+00
+  frequency_weighted, whole: 0.6960 (0.6406 to 0.7514), 17 species / 0.6960 (0.6406 to 0.7514), 17 species   largest difference 0.0e+00
+  frequency_weighted, control_whole: 0.0019 (-0.0213 to 0.0250), 17 species / 0.0019 (-0.0213 to 0.0250), 17 species   largest difference 0.0e+00
+  frequency_weighted, one_turn: 0.6823 (0.6261 to 0.7385), 17 species / 0.6823 (0.6261 to 0.7385), 17 species   largest difference 0.0e+00
+  frequency_weighted, control_one_turn: 0.0030 (-0.0177 to 0.0237), 17 species / 0.0030 (-0.0177 to 0.0237), 17 species   largest difference 0.0e+00
+Part D: Alloprevotella tannerae   (main / re-count)
+  all, snps_polarised: 22822 / 22822
+  all, fixed_differences: 2954 / 2954
+  whole, freq_diff: 0.011958 / 0.011958
+  whole, ln_mk: 0.11831 / 0.11831
+  whole, slope: 1.5424 / 1.5425
+  whole, slope_no_error: 1.6314 / 1.6314
+  control, freq_diff: -0.0024513 / -0.0024513
+  control, ln_mk: 0.00060783 / 0.00060783
+  control, slope: -0.88203 / -0.88203
+  control, slope_no_error: -0.82861 / -0.8286
+  largest difference: counts 0; other values 4.0e-04; slopes 1.0e-04
+Part D: UBA6398 sp963660485   (main / re-count)
+  all, snps_polarised: 4803 / 4803
+  all, fixed_differences: 6833 / 6833
+  whole, freq_diff: 0.011999 / 0.011999
+  whole, ln_mk: 0.10749 / 0.10749
+  whole, slope: 0.71482 / 0.71469
+  whole, slope_no_error: 0.94704 / 0.94703
+  control, freq_diff: -0.01141 / -0.01141
+  control, ln_mk: -0.051231 / -0.051231
+  control, slope: -0.53712 / -0.53679
+  control, slope_no_error: -0.51286 / -0.5124
+  largest difference: counts 0; other values 1.0e-04; slopes 4.6e-04

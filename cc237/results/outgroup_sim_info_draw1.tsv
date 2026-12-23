@@ -1,0 +1,41 @@
+scenario	species	variant	genomes	p2	outgroups	calib	snps_in_class	snps_polarised	snps_projectable	fixed_differences	sites_compared	branch_species	branch_first	branch_second	all_three_differ	directed_share	snps_outgroups_disagree
+decay_outgroups_changed	Alloprevotella tannerae	main	27	21.2	2	1.154	18269	13299	13299	3954	174148	3954	0	0	0	0.5	0
+decay_outgroups_noisy	Alloprevotella tannerae	main	27	21.2	2	1.149	18152	9269	9269	4033	166884	4033	32	44	0	0.5047	0.2674
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	27	21.2	1	1.149	18152	15528	15528	4963	204736						
+decay_snps_shared	Alloprevotella tannerae	main	27	21.2	2	1.162	18245	9532	9532	4152	170210	4152	5	8	0	0.5008	0.2726
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	27	21.2	1	1.162	18245	15921	15921	5039	207742						
+decay_outgroups_changed	Prevotella intermedia	main	60	21.94	2	1.127	26290	10605	10605	1746	93165	1746	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella intermedia	main	60	21.94	2	1.101	26431	7091	7091	1741	87019	1741	18	22	0	0.5057	0.2961
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	60	21.94	1	1.101	26431	20980	20980	3700	181538						
+decay_snps_shared	Prevotella intermedia	main	60	21.94	2	1.131	26270	7637	7637	1797	90653	1797	5	4	0	0.5013	0.2655
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	60	21.94	1	1.131	26270	21466	21466	3750	186835						
+decay_outgroups_changed	Prevotella jejuni	main	27	22.05	2	1.33	19766	7524	7524	14556	122689	14556	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella jejuni	main	27	22.05	2	1.227	18883	5906	5906	14968	120424	14968	39	49	0	0.5015	0.1706
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	27	22.05	1	1.227	18883	8458	8458	18016	143486						
+decay_snps_shared	Prevotella jejuni	main	27	22.05	2	1.245	18635	5921	5921	15075	121770	15075	11	8	0	0.5003	0.1704
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	27	22.05	1	1.245	18635	8506	8506	17887	144452						
+decay_outgroups_changed	Prevotella melaninogenica	main	60	22.05	2	1.321	34476	29231	29231	286	224201	286	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella melaninogenica	main	60	22.05	2	1.284	34118	20782	20782	302	210712	302	89	70	0	0.6316	0.2396
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	60	22.05	1	1.284	34118	29482	29482	439	227782						
+decay_snps_shared	Prevotella melaninogenica	main	60	22.05	2	1.347	34405	21404	21404	289	217495	289	10	8	0	0.5156	0.2488
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	60	22.05	1	1.347	34405	30504	30504	322	233223						
+decay_outgroups_changed	Prevotella melaninogenica_B	main	19	22	2	1.222	21021	17963	17963	477	236314	477	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	19	22	2	1.257	21035	11839	11839	457	224474	457	102	123	0	0.6231	0.3047
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	19	22	1	1.257	21035	18505	18505	627	244968						
+decay_snps_shared	Prevotella melaninogenica_B	main	19	22	2	1.223	20926	12082	12082	436	230311	436	37	38	0	0.543	0.3117
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	19	22	1	1.223	20926	18903	18903	506	249443						
+decay_outgroups_changed	Prevotella nanceiensis	main	35	21.96	2	0.9354	20407	13282	13282	8476	154977	8476	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella nanceiensis	main	35	21.96	2	0.8846	20287	10669	10669	8763	150017	8763	22	17	0	0.5011	0.1777
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	35	21.96	1	0.8846	20287	15183	15183	10248	176760						
+decay_snps_shared	Prevotella nanceiensis	main	35	21.96	2	0.8827	20224	10652	10652	8675	152738	8675	5	2	0	0.5002	0.1757
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	35	21.96	1	0.8827	20224	15185	15185	10257	179215						
+decay_outgroups_changed	Prevotella sp963644035	main	34	21.79	2	1.325	10043	5498	5498	32811	195507	32811	0	0	0	0.5	0
+decay_outgroups_noisy	Prevotella sp963644035	main	34	21.79	2	1.095	9190	4576	4576	33000	194064	33000	0	0	0	0.5	0.1376
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	34	21.79	1	1.095	9190	6362	6362	39515	232330						
+decay_snps_shared	Prevotella sp963644035	main	34	21.79	2	1.095	9306	4551	4551	33332	195019	33332	1	0	0	0.5	0.1445
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	34	21.79	1	1.095	9306	6341	6341	39800	233240						
+decay_outgroups_changed	UBA6398 sp963660485	main	31	21.13	2	1.068	6005	3791	3791	7809	190469	7809	0	0	0	0.5	0
+decay_outgroups_noisy	UBA6398 sp963660485	main	31	21.13	2	1.022	5800	2511	2511	7750	188031	7750	7	7	0	0.5005	0.3023
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	31	21.13	1	1.022	5800	5370	5370	11417	275987						
+decay_snps_shared	UBA6398 sp963660485	main	31	21.13	2	1.003	5820	2566	2566	7748	189241	7748	1	7	0	0.5003	0.2987
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	31	21.13	1	1.003	5820	5402	5402	11410	277317						

@@ -1,0 +1,16 @@
+quantity	value
+simulated_genomes	498
+z2_long_mean	1.484
+z2_long_sd	1.039
+z2_long_max	5.245
+z1_long_mean	0.196
+z1_long_sd	1.014
+z1_long_max	3.953
+z2_long_above_4	12
+z2_long_above_8	0
+pass_two_turn_z8	0
+pass_page_cutoffs	0
+pass_page_cutoffs_and_third	0
+pass_two_turn_z4	7
+pass_two_turn_z8_both_halves	0
+pass_two_turn_z8_not_21.0	0

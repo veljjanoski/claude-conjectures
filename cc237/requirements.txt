@@ -1,0 +1,5 @@
+# tested with numpy 2.5.3 and pyrodigal 3.7.1 (Python 3.12)
+numpy
+pyrodigal
+# scripts/outgroup.py and scripts/recount_independent.py (tested with scipy 1.18.1):
+scipy

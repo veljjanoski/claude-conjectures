@@ -1,0 +1,993 @@
+scenario	species	variant	component	test	value	se	lo	hi	n1	n2	n3	n4
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	freq_diff	0.010608	0.005977	-0.0012623	0.021587	3046	3607		
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	mean_improving	0.35804							
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	mean_worsening	0.34743							
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	freq_diff_all	0.0042172	0.0045503	-0.0047662	0.012981	6309	6996		
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	freq_diff_raw	0.011954	0.0066993	-0.0011365	0.024631	3046	3607		
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	ln_mk	0.10184	0.039467	0.022557	0.178	1971	1974	6309	6996
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope	1.1638	0.54723	0.14522	2.2481	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope_no_error	1.2556	0.53632	0.24701	2.314	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope_error_doubled	1.0727	0.55888	0.026253	2.1855	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope_error_disagreement	1.1638	0.54723	0.14522	2.2481	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope_error_10pct	0.15929	0.67064	-1.162	1.4815	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	slope_error_25pct	-1.6405	1.0002	-3.5897	0.37558	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	error_share	0.012038							
+decay_outgroups_changed	Alloprevotella tannerae	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	freq_diff	0.0087467	0.0069006	-0.0050347	0.021773	3302	3351		
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	mean_improving	0.35412							
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	mean_worsening	0.34537							
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	freq_diff_all	0.0033713	0.0036624	-0.0034405	0.01032	6606	6699		
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	freq_diff_raw	0.0079945	0.0077071	-0.0074742	0.022304	3302	3351		
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	ln_mk	0.056065	0.03525	-0.014501	0.12363	2014	1931	6606	6699
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope	0.72632	0.73971	-0.65538	2.1419	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope_no_error	0.72823	0.72487	-0.62538	2.1151	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope_error_doubled	0.72491	0.75549	-0.67923	2.1716	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope_error_disagreement	0.72632	0.73971	-0.65538	2.1419	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope_error_10pct	0.8155	0.88402	-0.80573	2.4917	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	slope_error_25pct	0.91151	1.2911	-1.4619	3.3588	13305			
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	error_share	0.012038							
+decay_outgroups_changed	Alloprevotella tannerae	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	freq_diff	-0.0066797	0.0064194	-0.019475	0.0066069	2167	2526		
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	mean_improving	0.35753							
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	mean_worsening	0.36421							
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	freq_diff_all	-0.00013081	0.0046415	-0.0092492	0.0089538	4473	4913		
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	freq_diff_raw	-0.0063984	0.007263	-0.020579	0.0079906	2167	2526		
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	ln_mk	0.049329	0.044492	-0.040242	0.13493	1956	2045	4473	4913
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope	-0.29924	0.64079	-1.4719	1.0149	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope_no_error	-0.1849	0.62614	-1.3317	1.0923	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope_error_doubled	-0.40762	0.656	-1.6086	0.93564	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope_error_disagreement	-0.50263	0.65627	-1.7196	0.8282	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope_error_10pct	-1.3032	0.7519	-2.6781	0.20665	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	slope_error_25pct	-3.4174	1.1466	-5.576	-1.0424	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	error_share	0.013492							
+decay_outgroups_noisy	Alloprevotella tannerae	main	whole	error_share_disagreement	0.033443							
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	freq_diff	0.010907	0.0076772	-0.0032407	0.026328	2363	2330		
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	mean_improving	0.36831							
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	mean_worsening	0.3574							
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	freq_diff_all	0.00048314	0.0052699	-0.0098832	0.010254	4756	4630		
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	freq_diff_raw	0.013279	0.008626	-0.0025166	0.029851	2363	2330		
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	ln_mk	-0.009354	0.036333	-0.081446	0.060534	2018	1983	4756	4630
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope	1.3606	0.79152	-0.076925	2.8899	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope_no_error	1.3259	0.77756	-0.078045	2.8433	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope_error_doubled	1.3961	0.8061	-0.075832	2.956	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope_error_disagreement	1.4433	0.81819	-0.032442	3.018	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope_error_10pct	1.7868	0.9476	0.042295	3.6748	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	slope_error_25pct	3.0437	1.4639	0.35914	5.8489	9386			
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	error_share	0.013492							
+decay_outgroups_noisy	Alloprevotella tannerae	main	control_whole	error_share_disagreement	0.033443							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff	0.007781	0.0055002	-0.0030332	0.018413	3667	4146		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	mean_improving	0.40356							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	mean_worsening	0.39578							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff_all	0.00527	0.0040196	-0.0029345	0.01328	7528	8097		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff_raw	0.0090462	0.006408	-0.0033981	0.021715	3667	4146		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	ln_mk	0.025294	0.037456	-0.047828	0.094627	2422	2540	7528	8097
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	slope	0.97266	0.42092	0.15071	1.8058	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	slope_no_error	1.0154	0.41658	0.20102	1.8371	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	slope_error_doubled	0.93017	0.42553	0.095621	1.7695	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	whole	error_share	0.013127							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff	0.0063394	0.0059248	-0.0047761	0.01824	3930	3883		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	mean_improving	0.40325							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	mean_worsening	0.39691							
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff_all	0.00081924	0.004139	-0.0075587	0.0083681	7889	7736		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff_raw	0.010266	0.0067616	-0.0025845	0.023465	3930	3883		
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	ln_mk	0.0037941	0.033194	-0.062683	0.06779	2510	2452	7889	7736
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	slope	0.64438	0.52759	-0.41419	1.7366	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	slope_no_error	0.62789	0.52273	-0.42465	1.7062	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	slope_error_doubled	0.66434	0.53271	-0.40391	1.768	15625			
+decay_outgroups_noisy	Alloprevotella tannerae	first_outgroup_only	control_whole	error_share	0.013127							
+decay_snps_shared	Alloprevotella tannerae	main	whole	freq_diff	0.00024079	0.0059959	-0.011665	0.011717	2184	2534		
+decay_snps_shared	Alloprevotella tannerae	main	whole	mean_improving	0.2888							
+decay_snps_shared	Alloprevotella tannerae	main	whole	mean_worsening	0.28856							
+decay_snps_shared	Alloprevotella tannerae	main	whole	freq_diff_all	-0.0015707	0.0039457	-0.0091085	0.0061397	4505	4930		
+decay_snps_shared	Alloprevotella tannerae	main	whole	freq_diff_raw	-0.00051968	0.0064374	-0.012588	0.011914	2184	2534		
+decay_snps_shared	Alloprevotella tannerae	main	whole	ln_mk	0.012646	0.037759	-0.058483	0.085338	1973	2132	4505	4930
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope	0.012745	0.98069	-1.9179	1.9522	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope_no_error	0.19048	0.93188	-1.6463	2.0233	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope_error_doubled	-0.13015	1.028	-2.1501	1.9137	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope_error_disagreement	-0.23859	1.0727	-2.3197	1.8934	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope_error_10pct	-0.35081	1.2494	-2.7676	2.1044	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	slope_error_25pct	-0.022434	1.3138	-2.5474	2.5373	9435			
+decay_snps_shared	Alloprevotella tannerae	main	whole	error_share	0.013387							
+decay_snps_shared	Alloprevotella tannerae	main	whole	error_share_disagreement	0.034897							
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	freq_diff	-0.012811	0.0042767	-0.021	-0.0042287	2270	2448		
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	mean_improving	0.27883							
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	mean_worsening	0.29164							
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	freq_diff_all	-0.011375	0.0033906	-0.018246	-0.0047961	4590	4845		
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	freq_diff_raw	-0.01308	0.0043619	-0.021834	-0.0048227	2270	2448		
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	ln_mk	0.019472	0.036766	-0.050315	0.095615	2017	2088	4590	4845
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope	-1.9396	0.69723	-3.2641	-0.52945	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope_no_error	-1.7518	0.65444	-3.0039	-0.41124	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope_error_doubled	-2.1032	0.73908	-3.5199	-0.59936	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope_error_disagreement	-2.3496	0.77295	-3.7781	-0.75938	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope_error_10pct	-2.9349	0.98333	-4.6747	-0.84564	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	slope_error_25pct	-2.2599	1.1685	-4.4403	-0.03202	9435			
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	error_share	0.013387							
+decay_snps_shared	Alloprevotella tannerae	main	control_whole	error_share_disagreement	0.034897							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff	0.0058899	0.0045803	-0.0029668	0.015075	3683	4152		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	mean_improving	0.35402							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	mean_worsening	0.34813							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff_all	0.0028654	0.0031553	-0.0030055	0.0088386	7581	8089		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	freq_diff_raw	0.00602	0.0049438	-0.0036225	0.015378	3683	4152		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	ln_mk	-0.024525	0.031695	-0.084017	0.039787	2385	2608	7581	8089
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	slope	1.0077	0.49408	0.039784	1.982	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	slope_no_error	1.0855	0.48186	0.13024	2.0398	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	slope_error_doubled	0.93101	0.50715	-0.081328	1.9319	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	whole	error_share	0.012891							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff	-0.003374	0.005226	-0.013629	0.0065716	3898	3937		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	mean_improving	0.34646							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	mean_worsening	0.34983							
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff_all	-0.002444	0.0035497	-0.0096593	0.0044375	7789	7881		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	freq_diff_raw	-0.0039361	0.0057262	-0.014729	0.0073417	3898	3937		
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	ln_mk	-0.032727	0.029102	-0.086522	0.023425	2441	2552	7789	7881
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	slope	-0.41762	0.58955	-1.5868	0.71553	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	slope_no_error	-0.39533	0.57633	-1.535	0.70485	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	slope_error_doubled	-0.44182	0.60342	-1.642	0.7259	15670			
+decay_snps_shared	Alloprevotella tannerae	first_outgroup_only	control_whole	error_share	0.012891							
+decay_outgroups_changed	Prevotella intermedia	main	whole	freq_diff	0.0042018	0.0060813	-0.0078189	0.01709	2324	3060		
+decay_outgroups_changed	Prevotella intermedia	main	whole	mean_improving	0.33484							
+decay_outgroups_changed	Prevotella intermedia	main	whole	mean_worsening	0.33063							
+decay_outgroups_changed	Prevotella intermedia	main	whole	freq_diff_all	0.0017651	0.0044428	-0.0066386	0.01043	4907	5861		
+decay_outgroups_changed	Prevotella intermedia	main	whole	freq_diff_raw	0.0031495	0.0070881	-0.010609	0.01824	2324	3060		
+decay_outgroups_changed	Prevotella intermedia	main	whole	ln_mk	0.20089	0.051834	0.10272	0.30012	871	851	4907	5861
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope	0.24858	0.44103	-0.54946	1.1937	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope_no_error	0.3696	0.43063	-0.41416	1.2913	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope_error_doubled	0.12636	0.45194	-0.69039	1.0984	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope_error_disagreement	0.24858	0.44103	-0.54946	1.1937	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope_error_10pct	-1.0875	0.59081	-2.134	0.17836	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	slope_error_25pct	-3.0149	0.91246	-4.6977	-1.1381	10768			
+decay_outgroups_changed	Prevotella intermedia	main	whole	error_share	0.0097536							
+decay_outgroups_changed	Prevotella intermedia	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	freq_diff	0.014146	0.007434	-0.00060021	0.028238	2720	2664		
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	mean_improving	0.34252							
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	mean_worsening	0.32837							
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	freq_diff_all	0.010337	0.0047965	0.0010534	0.019807	5423	5345		
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	freq_diff_raw	0.014915	0.0081903	-0.0015158	0.031077	2720	2664		
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	ln_mk	-0.033071	0.045938	-0.12241	0.055941	853	869	5423	5345
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope	0.7835	0.5162	-0.21364	1.7623	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope_no_error	0.7564	0.50818	-0.22353	1.7208	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope_error_doubled	0.81077	0.52446	-0.20861	1.8045	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope_error_disagreement	0.7835	0.5162	-0.21364	1.7623	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope_error_10pct	1.1167	0.64863	-0.16756	2.3529	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	slope_error_25pct	1.5944	0.88583	-0.14935	3.3051	10768			
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	error_share	0.0097536							
+decay_outgroups_changed	Prevotella intermedia	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella intermedia	main	whole	freq_diff	0.01708	0.0083593	0.00090221	0.032339	1503	1962		
+decay_outgroups_noisy	Prevotella intermedia	main	whole	mean_improving	0.35895							
+decay_outgroups_noisy	Prevotella intermedia	main	whole	mean_worsening	0.34187							
+decay_outgroups_noisy	Prevotella intermedia	main	whole	freq_diff_all	0.0084552	0.0054879	-0.0021594	0.019821	3138	3792		
+decay_outgroups_noisy	Prevotella intermedia	main	whole	freq_diff_raw	0.022274	0.0095208	0.0040327	0.040267	1503	1962		
+decay_outgroups_noisy	Prevotella intermedia	main	whole	ln_mk	0.020938	0.0611	-0.10457	0.13796	818	968	3138	3792
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope	0.82889	0.45793	-0.022659	1.7451	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope_no_error	0.91952	0.45138	0.085252	1.8202	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope_error_doubled	0.7382	0.46498	-0.13055	1.665	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope_error_disagreement	0.42362	0.49014	-0.49527	1.3807	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope_error_10pct	-0.13625	0.54998	-1.1668	0.92403	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	slope_error_25pct	-2.0971	0.88394	-3.846	-0.40111	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	whole	error_share	0.010916							
+decay_outgroups_noisy	Prevotella intermedia	main	whole	error_share_disagreement	0.052599							
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	freq_diff	-0.00034078	0.0093729	-0.019568	0.016647	1728	1737		
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	mean_improving	0.35167							
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	mean_worsening	0.35201							
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	freq_diff_all	-0.0040522	0.0048417	-0.0137	0.0055152	3436	3494		
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	freq_diff_raw	-0.001395	0.010873	-0.023522	0.018256	1728	1737		
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	ln_mk	0.027938	0.051078	-0.065583	0.13282	898	888	3436	3494
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope	-0.010649	0.49477	-1.052	0.89932	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope_no_error	0.0017392	0.48683	-1.0218	0.89725	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope_error_doubled	-0.024735	0.50312	-1.0794	0.89995	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope_error_disagreement	-0.077672	0.5355	-1.1785	0.9145	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope_error_10pct	-0.18503	0.60992	-1.4232	0.95749	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	slope_error_25pct	-0.76027	1.0543	-2.8863	1.1727	6930			
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	error_share	0.010916							
+decay_outgroups_noisy	Prevotella intermedia	main	control_whole	error_share_disagreement	0.052599							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	freq_diff	0.029221	0.0041579	0.021187	0.037337	4768	5656		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	mean_improving	0.4106							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	mean_worsening	0.38138							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	freq_diff_all	0.015592	0.0033262	0.0092643	0.022623	9788	11060		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	freq_diff_raw	0.040791	0.0053686	0.030396	0.051525	4768	5656		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	ln_mk	-0.032137	0.040347	-0.10656	0.043433	1738	2028	9788	11060
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	slope	1.4773	0.21577	1.0211	1.8926	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	slope_no_error	1.5104	0.2139	1.0594	1.9249	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	slope_error_doubled	1.4447	0.21776	0.98641	1.8604	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	whole	error_share	0.01098							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff	0.0055646	0.0052235	-0.0045878	0.015835	5227	5197		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	mean_improving	0.39704							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	mean_worsening	0.39147							
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff_all	0.0012816	0.0034455	-0.0052847	0.007797	10374	10474		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff_raw	0.007998	0.006311	-0.0041938	0.020754	5227	5197		
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	ln_mk	0.025526	0.034433	-0.042766	0.094066	1898	1868	10374	10474
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	slope	0.33935	0.27863	-0.18644	0.8867	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	slope_no_error	0.33679	0.27679	-0.1858	0.87926	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	slope_error_doubled	0.34214	0.28058	-0.18885	0.89472	20848			
+decay_outgroups_noisy	Prevotella intermedia	first_outgroup_only	control_whole	error_share	0.01098							
+decay_snps_shared	Prevotella intermedia	main	whole	freq_diff	0.026776	0.0067361	0.013289	0.04036	1769	2078		
+decay_snps_shared	Prevotella intermedia	main	whole	mean_improving	0.26817							
+decay_snps_shared	Prevotella intermedia	main	whole	mean_worsening	0.24139							
+decay_snps_shared	Prevotella intermedia	main	whole	freq_diff_all	0.01216	0.0039585	0.0042738	0.019916	3621	4072		
+decay_snps_shared	Prevotella intermedia	main	whole	freq_diff_raw	0.028531	0.0071478	0.01494	0.043267	1769	2078		
+decay_snps_shared	Prevotella intermedia	main	whole	ln_mk	-0.1577	0.04794	-0.24789	-0.062968	799	1052	3621	4072
+decay_snps_shared	Prevotella intermedia	main	whole	slope	2.722	0.8012	1.149	4.3555	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	slope_no_error	2.7022	0.755	1.2346	4.2712	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	slope_error_doubled	2.7513	0.83407	1.11	4.4514	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	slope_error_disagreement	2.6871	0.84121	1.0534	4.4308	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	slope_error_10pct	2.6417	0.94093	0.82861	4.6261	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	slope_error_25pct	2.5225	0.95286	0.74565	4.5462	7693			
+decay_snps_shared	Prevotella intermedia	main	whole	error_share	0.011095							
+decay_snps_shared	Prevotella intermedia	main	whole	error_share_disagreement	0.032099							
+decay_snps_shared	Prevotella intermedia	main	control_whole	freq_diff	0.00066181	0.0060977	-0.011061	0.012202	1849	1998		
+decay_snps_shared	Prevotella intermedia	main	control_whole	mean_improving	0.25116							
+decay_snps_shared	Prevotella intermedia	main	control_whole	mean_worsening	0.2505							
+decay_snps_shared	Prevotella intermedia	main	control_whole	freq_diff_all	0.0029051	0.0040882	-0.004459	0.011187	3742	3951		
+decay_snps_shared	Prevotella intermedia	main	control_whole	freq_diff_raw	0.0015474	0.0056357	-0.0096849	0.012271	1849	1998		
+decay_snps_shared	Prevotella intermedia	main	control_whole	ln_mk	0.059751	0.037596	-0.012985	0.13284	928	923	3742	3951
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope	0.21229	0.73828	-1.202	1.711	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope_no_error	0.17935	0.69119	-1.1537	1.5655	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope_error_doubled	0.23653	0.77393	-1.2553	1.7903	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope_error_disagreement	0.16053	0.79925	-1.399	1.759	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope_error_10pct	0.095254	0.90719	-1.6808	1.8527	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	slope_error_25pct	0.18278	0.86978	-1.6525	1.8001	7693			
+decay_snps_shared	Prevotella intermedia	main	control_whole	error_share	0.011095							
+decay_snps_shared	Prevotella intermedia	main	control_whole	error_share_disagreement	0.032099							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	freq_diff	0.034539	0.0049396	0.025154	0.043663	5067	5669		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	mean_improving	0.3494							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	mean_worsening	0.31486							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	freq_diff_all	0.020912	0.0033681	0.014525	0.027507	10350	11122		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	freq_diff_raw	0.040051	0.0056535	0.029015	0.050545	5067	5669		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	ln_mk	-0.15206	0.031314	-0.21229	-0.088706	1645	2058	10350	11122
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	slope	2.381	0.34647	1.7382	3.0277	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	slope_no_error	2.3922	0.34063	1.7577	3.0265	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	slope_error_doubled	2.3722	0.35249	1.7168	3.0339	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	whole	error_share	0.010501							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff	0.0061014	0.0040329	-0.0019844	0.014008	5314	5422		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	mean_improving	0.33329							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	mean_worsening	0.32718							
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff_all	0.0044356	0.00279	-0.0009509	0.0098248	10681	10791		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	freq_diff_raw	0.0076646	0.004495	-0.0012991	0.016229	5314	5422		
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	ln_mk	0.0043048	0.035725	-0.062816	0.07381	1846	1857	10681	10791
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	slope	0.2973	0.28904	-0.30662	0.83423	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	slope_no_error	0.30339	0.28297	-0.28315	0.83454	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	slope_error_doubled	0.291	0.29538	-0.32857	0.84108	21472			
+decay_snps_shared	Prevotella intermedia	first_outgroup_only	control_whole	error_share	0.010501							
+decay_outgroups_changed	Prevotella jejuni	main	whole	freq_diff	0.0043848	0.0068429	-0.0092368	0.017503	1577	2143		
+decay_outgroups_changed	Prevotella jejuni	main	whole	mean_improving	0.36594							
+decay_outgroups_changed	Prevotella jejuni	main	whole	mean_worsening	0.36155							
+decay_outgroups_changed	Prevotella jejuni	main	whole	freq_diff_all	3.5584e-05	0.0045593	-0.0091751	0.0091043	3356	4083		
+decay_outgroups_changed	Prevotella jejuni	main	whole	freq_diff_raw	0.0053391	0.0077659	-0.010048	0.020019	1577	2143		
+decay_outgroups_changed	Prevotella jejuni	main	whole	ln_mk	0.20636	0.02858	0.14931	0.26191	7332	7257	3356	4083
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope	-0.5727	0.44994	-1.4087	0.35629	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope_no_error	0.30078	0.3957	-0.43908	1.0833	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope_error_doubled	-1.4279	0.5264	-2.411	-0.32881	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope_error_disagreement	-0.5727	0.44994	-1.4087	0.35629	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope_error_10pct	-1.276	0.48957	-2.1846	-0.32713	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	slope_error_25pct	-4.0913	0.81881	-5.6119	-2.4514	7439			
+decay_outgroups_changed	Prevotella jejuni	main	whole	error_share	0.079965							
+decay_outgroups_changed	Prevotella jejuni	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	freq_diff	-0.0032657	0.0067093	-0.01702	0.010128	1813	1907		
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	mean_improving	0.35778							
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	mean_worsening	0.36105							
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	freq_diff_all	-0.0041461	0.0045068	-0.013027	0.0040932	3646	3793		
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	freq_diff_raw	-0.0012972	0.0074046	-0.016645	0.012961	1813	1907		
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	ln_mk	0.064615	0.025775	0.013558	0.11806	7386	7203	3646	3793
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope	-0.51744	0.47782	-1.4101	0.40219	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope_no_error	-0.29063	0.4297	-1.1091	0.52861	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope_error_doubled	-0.74698	0.5475	-1.7841	0.31674	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope_error_disagreement	-0.51744	0.47782	-1.4101	0.40219	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope_error_10pct	-0.65557	0.52234	-1.6335	0.36278	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	slope_error_25pct	-1.1297	0.79681	-2.6778	0.41963	7439			
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	error_share	0.079965							
+decay_outgroups_changed	Prevotella jejuni	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella jejuni	main	whole	freq_diff	-0.0012022	0.0077507	-0.016387	0.013122	1227	1715		
+decay_outgroups_noisy	Prevotella jejuni	main	whole	mean_improving	0.35628							
+decay_outgroups_noisy	Prevotella jejuni	main	whole	mean_worsening	0.35748							
+decay_outgroups_noisy	Prevotella jejuni	main	whole	freq_diff_all	0.0064127	0.0061796	-0.0049286	0.018367	2624	3259		
+decay_outgroups_noisy	Prevotella jejuni	main	whole	freq_diff_raw	0.00020637	0.0086097	-0.016041	0.016097	1227	1715		
+decay_outgroups_noisy	Prevotella jejuni	main	whole	ln_mk	0.031655	0.035712	-0.038636	0.10165	6793	8174	2624	3259
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope	-0.25676	0.66294	-1.478	1.0522	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope_no_error	0.6405	0.57824	-0.4212	1.7756	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope_error_doubled	-0.78745	0.74906	-2.1793	0.73445	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope_error_disagreement	-0.26011	0.66334	-1.4836	1.0507	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope_error_10pct	-1.2986	0.77917	-2.6595	0.29026	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	slope_error_25pct	-3.2016	1.1565	-5.2513	-0.73566	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	whole	error_share	0.093254							
+decay_outgroups_noisy	Prevotella jejuni	main	whole	error_share_disagreement	0.010637							
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	freq_diff	-0.0047724	0.0080306	-0.020568	0.010679	1500	1442		
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	mean_improving	0.36046							
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	mean_worsening	0.36523							
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	freq_diff_all	-0.011671	0.0056101	-0.02309	-0.00047069	3009	2874		
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	freq_diff_raw	-0.0041432	0.0088165	-0.020828	0.012519	1500	1442		
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	ln_mk	-0.021983	0.028624	-0.078444	0.034021	7573	7394	3009	2874
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope	-0.19209	0.58813	-1.3526	0.95308	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope_no_error	-0.3445	0.51592	-1.3774	0.67124	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope_error_doubled	-0.058798	0.67469	-1.331	1.3476	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope_error_disagreement	-0.19252	0.58822	-1.3519	0.95235	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope_error_10pct	-0.32593	0.68019	-1.6223	1.005	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	slope_error_25pct	-0.47953	0.94934	-2.2229	1.4315	5883			
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	error_share	0.093254							
+decay_outgroups_noisy	Prevotella jejuni	main	control_whole	error_share_disagreement	0.010637							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	freq_diff	0.010556	0.0058692	-0.00097885	0.022438	1825	2382		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	mean_improving	0.386							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	mean_worsening	0.37544							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	freq_diff_all	0.013049	0.0044434	0.0050599	0.022467	3835	4578		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	freq_diff_raw	0.014692	0.0069165	0.001301	0.02861	1825	2382		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	ln_mk	-0.0096904	0.029633	-0.067479	0.049149	8088	9749	3835	4578
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	slope	0.80368	0.40871	0.049202	1.7135	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	slope_no_error	1.2557	0.37715	0.53004	2.0914	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	slope_error_doubled	0.57406	0.44175	-0.22295	1.5213	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	whole	error_share	0.089171							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff	-0.0020039	0.006211	-0.014342	0.010157	2140	2067		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	mean_improving	0.38301							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	mean_worsening	0.38501							
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff_all	-0.010666	0.0046949	-0.019798	-0.0014694	4298	4115		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff_raw	-0.0013635	0.0069975	-0.015506	0.012475	2140	2067		
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	ln_mk	-0.033307	0.028612	-0.090091	0.021695	8964	8873	4298	4115
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	slope	0.022266	0.4323	-0.79683	0.90398	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	slope_no_error	-0.05284	0.39626	-0.80993	0.7268	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	slope_error_doubled	0.077004	0.46865	-0.80794	1.0255	8413			
+decay_outgroups_noisy	Prevotella jejuni	first_outgroup_only	control_whole	error_share	0.089171							
+decay_snps_shared	Prevotella jejuni	main	whole	freq_diff	0.0077761	0.0062963	-0.0047428	0.019612	1288	1710		
+decay_snps_shared	Prevotella jejuni	main	whole	mean_improving	0.32885							
+decay_snps_shared	Prevotella jejuni	main	whole	mean_worsening	0.32107							
+decay_snps_shared	Prevotella jejuni	main	whole	freq_diff_all	0.0059275	0.0049182	-0.0038203	0.015043	2696	3299		
+decay_snps_shared	Prevotella jejuni	main	whole	freq_diff_raw	0.0083086	0.0065591	-0.0045477	0.021005	1288	1710		
+decay_snps_shared	Prevotella jejuni	main	whole	ln_mk	0.036287	0.032427	-0.029111	0.10314	6920	8166	2696	3299
+decay_snps_shared	Prevotella jejuni	main	whole	slope	-0.89902	0.71267	-2.2835	0.51771	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	slope_no_error	0.78275	0.58144	-0.32651	1.9391	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	slope_error_doubled	-2.0945	0.87192	-3.7887	-0.38588	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	slope_error_disagreement	-0.90007	0.71294	-2.2848	0.5152	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	slope_error_10pct	-1.5821	0.8682	-3.3489	0.13703	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	slope_error_25pct	-1.752	5.8291	-4.8895	2.1216	5995			
+decay_snps_shared	Prevotella jejuni	main	whole	error_share	0.092848							
+decay_snps_shared	Prevotella jejuni	main	whole	error_share_disagreement	0.010972							
+decay_snps_shared	Prevotella jejuni	main	control_whole	freq_diff	0.0033978	0.0080259	-0.01226	0.018885	1533	1465		
+decay_snps_shared	Prevotella jejuni	main	control_whole	mean_improving	0.31774							
+decay_snps_shared	Prevotella jejuni	main	control_whole	mean_worsening	0.31435							
+decay_snps_shared	Prevotella jejuni	main	control_whole	freq_diff_all	0.0056665	0.0053993	-0.0049556	0.015974	3005	2990		
+decay_snps_shared	Prevotella jejuni	main	control_whole	freq_diff_raw	0.0024225	0.0087176	-0.014808	0.01934	1533	1465		
+decay_snps_shared	Prevotella jejuni	main	control_whole	ln_mk	-0.0055345	0.029661	-0.064297	0.055927	7541	7545	3005	2990
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope	0.69894	0.90462	-1.1035	2.4425	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope_no_error	0.56901	0.72565	-0.91781	2.0076	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope_error_doubled	0.78065	1.5168	-1.3508	2.9319	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope_error_disagreement	0.69688	0.90576	-1.1086	2.4442	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope_error_10pct	0.88534	1.1172	-1.3948	3.1141	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	slope_error_25pct	0.47902	1.5029	-2.4744	3.5266	5995			
+decay_snps_shared	Prevotella jejuni	main	control_whole	error_share	0.092848							
+decay_snps_shared	Prevotella jejuni	main	control_whole	error_share_disagreement	0.010972							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	freq_diff	0.014038	0.0054066	0.0035166	0.025255	1912	2392		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	mean_improving	0.36557							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	mean_worsening	0.35153							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	freq_diff_all	0.010625	0.0042743	0.0028338	0.019513	3941	4666		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	freq_diff_raw	0.016191	0.0058016	0.0052073	0.028245	1912	2392		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	ln_mk	-0.0012023	0.028836	-0.058719	0.05641	8226	9751	3941	4666
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	slope	0.7322	0.47432	-0.16108	1.6992	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	slope_no_error	1.3512	0.42394	0.57849	2.2486	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	slope_error_doubled	0.33463	0.53428	-0.65153	1.4539	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	whole	error_share	0.089769							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff	0.0050951	0.007258	-0.0094614	0.019013	2203	2101		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	mean_improving	0.35428							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	mean_worsening	0.34919							
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff_all	0.0082437	0.0052737	-0.0016621	0.01912	4343	4264		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	freq_diff_raw	0.0067293	0.0081686	-0.0095795	0.022391	2203	2101		
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	ln_mk	-0.019804	0.026989	-0.072672	0.031609	8982	8995	4343	4264
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	slope	0.73301	0.57398	-0.35137	1.7964	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	slope_no_error	0.57582	0.51967	-0.43078	1.5574	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	slope_error_doubled	0.85248	0.62048	-0.3243	2.0453	8607			
+decay_snps_shared	Prevotella jejuni	first_outgroup_only	control_whole	error_share	0.089769							
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	freq_diff	-1.5383e-05	0.0036689	-0.0071332	0.0074029	6496	8146		
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	mean_improving	0.33381							
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	mean_worsening	0.33383							
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	freq_diff_all	0.0010465	0.0027047	-0.0041529	0.0061883	13616	15667		
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	freq_diff_raw	-0.0004321	0.0039212	-0.0077328	0.0077647	6496	8146		
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	ln_mk	0.055153	0.13643	-0.22253	0.3065	135	147	13616	15667
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope	0.094126	0.26736	-0.42922	0.63335	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope_no_error	0.10726	0.2669	-0.41571	0.6453	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope_error_doubled	0.081454	0.26781	-0.44274	0.62142	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope_error_disagreement	0.094126	0.26736	-0.42922	0.63335	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope_error_10pct	-1.3405	0.34727	-2.0535	-0.64842	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	slope_error_25pct	-3.0317	0.4898	-4.0194	-2.0757	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	error_share	0.00098162							
+decay_outgroups_changed	Prevotella melaninogenica	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	freq_diff	-0.0052684	0.0041648	-0.01327	0.0030421	7282	7360		
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	mean_improving	0.33142							
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	mean_worsening	0.33669							
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	freq_diff_all	-0.0057356	0.0026934	-0.010746	-0.00058264	14665	14618		
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	freq_diff_raw	-0.0052786	0.0048542	-0.014486	0.0041941	7282	7360		
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	ln_mk	-0.15956	0.11811	-0.39907	0.068241	130	152	14665	14618
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope	-0.50408	0.2856	-1.0495	0.05469	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope_no_error	-0.50246	0.28505	-1.0465	0.055252	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope_error_doubled	-0.50575	0.28616	-1.0525	0.054139	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope_error_disagreement	-0.50408	0.2856	-1.0495	0.05469	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope_error_10pct	-0.72549	0.37082	-1.444	-0.0074426	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	slope_error_25pct	-0.95743	0.53965	-2.0032	0.15418	29283			
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	error_share	0.00098162							
+decay_outgroups_changed	Prevotella melaninogenica	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	freq_diff	0.00089665	0.0047428	-0.0089162	0.0098686	4699	5571		
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	mean_improving	0.33783							
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	mean_worsening	0.33694							
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	freq_diff_all	0.0044973	0.0039134	-0.0031658	0.012121	9718	10821		
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	freq_diff_raw	0.0019274	0.0054986	-0.009196	0.012234	4699	5571		
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	ln_mk	0.09485	0.09474	-0.082394	0.28725	157	159	9718	10821
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope	0.29402	0.35041	-0.41083	0.96325	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope_no_error	0.30811	0.34952	-0.39712	0.976	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope_error_doubled	0.28093	0.3513	-0.4245	0.95054	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope_error_disagreement	0.09495	0.36888	-0.64403	0.80018	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope_error_10pct	-0.61583	0.4545	-1.5342	0.25846	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	slope_error_25pct	-1.9124	0.72936	-3.429	-0.50352	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	error_share	0.0013662							
+decay_outgroups_noisy	Prevotella melaninogenica	main	whole	error_share_disagreement	0.026601							
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	freq_diff	-0.00035969	0.0038976	-0.0078913	0.0073259	5142	5128		
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	mean_improving	0.34141							
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	mean_worsening	0.34177							
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	freq_diff_all	0.0013747	0.0029603	-0.0039791	0.0075048	10257	10282		
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	freq_diff_raw	4.3067e-05	0.0044428	-0.0088527	0.0090721	5142	5128		
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	ln_mk	-0.048209	0.12232	-0.2916	0.20209	154	162	10257	10282
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope	0.11668	0.26361	-0.3979	0.65609	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope_no_error	0.11443	0.26307	-0.39857	0.65331	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope_error_doubled	0.11852	0.26416	-0.39723	0.65887	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope_error_disagreement	0.12796	0.27766	-0.42019	0.69674	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope_error_10pct	0.19557	0.34746	-0.49805	0.88244	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	slope_error_25pct	0.2267	0.51651	-0.77732	1.233	20539			
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	error_share	0.0013662							
+decay_outgroups_noisy	Prevotella melaninogenica	main	control_whole	error_share_disagreement	0.026601							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff	0.014681	0.0044611	0.005799	0.022839	6872	7742		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	mean_improving	0.38659							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	mean_worsening	0.37191							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff_all	0.010581	0.0034407	0.0036522	0.017458	14027	15200		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff_raw	0.019526	0.0058095	0.0082859	0.031061	6872	7742		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	ln_mk	0.13955	0.096537	-0.040527	0.32655	226	213	14027	15200
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	slope	0.98697	0.26471	0.46284	1.4839	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	slope_no_error	0.99203	0.26442	0.46763	1.4891	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	slope_error_doubled	0.98198	0.26499	0.45807	1.4788	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	whole	error_share	0.0015654							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff	-0.00271	0.003797	-0.010132	0.0045723	7309	7305		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	mean_improving	0.3801							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	mean_worsening	0.38281							
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff_all	-0.0019784	0.0029214	-0.0079832	0.0035179	14587	14640		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff_raw	-0.0038757	0.0044764	-0.01346	0.004902	7309	7305		
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	ln_mk	0.053751	0.10209	-0.14449	0.26062	225	214	14587	14640
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	slope	-0.14818	0.24217	-0.63259	0.32152	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	slope_no_error	-0.14852	0.24194	-0.63212	0.32145	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	slope_error_doubled	-0.14902	0.24244	-0.63313	0.32168	29227			
+decay_outgroups_noisy	Prevotella melaninogenica	first_outgroup_only	control_whole	error_share	0.0015654							
+decay_snps_shared	Prevotella melaninogenica	main	whole	freq_diff	-0.0014264	0.0035555	-0.0082244	0.0050722	4870	5820		
+decay_snps_shared	Prevotella melaninogenica	main	whole	mean_improving	0.26136							
+decay_snps_shared	Prevotella melaninogenica	main	whole	mean_worsening	0.26278							
+decay_snps_shared	Prevotella melaninogenica	main	whole	freq_diff_all	-0.0028601	0.0023736	-0.0069395	0.0021319	10097	11282		
+decay_snps_shared	Prevotella melaninogenica	main	whole	freq_diff_raw	0.00076593	0.0038879	-0.0067813	0.008057	4870	5820		
+decay_snps_shared	Prevotella melaninogenica	main	whole	ln_mk	0.11097	0.13253	-0.13954	0.37733	142	142	10097	11282
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope	-0.32411	0.38306	-1.0802	0.43185	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope_no_error	-0.3114	0.37881	-1.0585	0.43811	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope_error_doubled	-0.33732	0.38713	-1.1009	0.42629	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope_error_disagreement	-0.57883	0.48477	-1.5027	0.33165	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope_error_10pct	-0.80072	0.54862	-1.9251	0.24928	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	slope_error_25pct	-0.092261	0.57009	-1.2314	0.95474	21379			
+decay_snps_shared	Prevotella melaninogenica	main	whole	error_share	0.0012591							
+decay_snps_shared	Prevotella melaninogenica	main	whole	error_share_disagreement	0.027838							
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	freq_diff	-0.0032051	0.0035076	-0.0098023	0.0036364	5271	5419		
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	mean_improving	0.2595							
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	mean_worsening	0.26271							
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	freq_diff_all	0.00033394	0.0025479	-0.0045577	0.0053147	10597	10782		
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	freq_diff_raw	-0.0038407	0.003404	-0.010436	0.0028366	5271	5419		
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	ln_mk	-0.12377	0.13694	-0.36985	0.17669	132	152	10597	10782
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope	0.26316	0.42449	-0.57967	1.0834	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope_no_error	0.26836	0.4221	-0.56875	1.0827	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope_error_doubled	0.257	0.42671	-0.59114	1.0859	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope_error_disagreement	0.19882	0.4908	-0.80664	1.1245	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope_error_10pct	0.14113	0.55783	-0.96766	1.2116	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	slope_error_25pct	0.18877	0.507	-0.80715	1.2179	21379			
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	error_share	0.0012591							
+decay_snps_shared	Prevotella melaninogenica	main	control_whole	error_share_disagreement	0.027838							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff	0.0095337	0.0033345	0.0028375	0.016175	7076	8124		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	mean_improving	0.33792							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	mean_worsening	0.32839							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff_all	0.0062424	0.0026015	0.001266	0.011392	14559	15841		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	freq_diff_raw	0.012948	0.0040503	0.0049755	0.021493	7076	8124		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	ln_mk	0.059391	0.12366	-0.18895	0.28283	158	162	14559	15841
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	slope	0.75279	0.24334	0.2766	1.2189	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	slope_no_error	0.757	0.24254	0.2826	1.222	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	slope_error_doubled	0.74922	0.24414	0.27045	1.2159	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	whole	error_share	0.0012429							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff	-0.00052208	0.0030683	-0.0063631	0.0055278	7573	7627		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	mean_improving	0.33317							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	mean_worsening	0.33369							
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff_all	0.0022364	0.0026026	-0.0030553	0.007308	15158	15242		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	freq_diff_raw	-0.0019662	0.0033389	-0.0088096	0.0043538	7573	7627		
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	ln_mk	-0.056994	0.12188	-0.29407	0.18651	155	165	15158	15242
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	slope	0.20157	0.2519	-0.29103	0.69383	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	slope_no_error	0.20305	0.25125	-0.28793	0.69338	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	slope_error_doubled	0.20108	0.25254	-0.29411	0.69428	30400			
+decay_snps_shared	Prevotella melaninogenica	first_outgroup_only	control_whole	error_share	0.0012429							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	freq_diff	0.00017777	0.0048294	-0.0095106	0.0086691	4064	4873		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	mean_improving	0.36682							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	mean_worsening	0.36664							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	freq_diff_all	0.0020528	0.0033738	-0.004416	0.0082108	8385	9489		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	freq_diff_raw	0.00105	0.0051165	-0.0089728	0.010214	4064	4873		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	ln_mk	0.26244	0.10866	0.040973	0.46262	247	215	8385	9489
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope	0.21746	0.37405	-0.49068	0.97604	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope_no_error	0.23131	0.37316	-0.47636	0.98811	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope_error_doubled	0.20401	0.37494	-0.50502	0.96399	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope_error_disagreement	0.21746	0.37405	-0.49068	0.97604	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope_error_10pct	-0.77189	0.45741	-1.6474	0.19183	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	slope_error_25pct	-2.2977	0.7519	-3.7603	-0.74768	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	error_share	0.001462							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	freq_diff	-0.0048341	0.0045185	-0.013796	0.0040638	4459	4478		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	mean_improving	0.36434							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	mean_worsening	0.36917							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	freq_diff_all	-0.0014808	0.0034406	-0.0078707	0.0052692	8913	8961		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	freq_diff_raw	-0.0047242	0.0047807	-0.014224	0.0051492	4459	4478		
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	ln_mk	0.17025	0.096712	-0.010433	0.35934	250	212	8913	8961
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope	-0.24069	0.3835	-1.0201	0.53369	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope_no_error	-0.24026	0.3825	-1.0165	0.53337	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope_error_doubled	-0.24211	0.3845	-1.0237	0.53503	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope_error_disagreement	-0.24069	0.3835	-1.0201	0.53369	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope_error_10pct	-0.40623	0.46293	-1.3469	0.50764	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	slope_error_25pct	-0.88079	0.69092	-2.3236	0.45327	17874			
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	error_share	0.001462							
+decay_outgroups_changed	Prevotella melaninogenica_B	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	freq_diff	-0.010295	0.0059518	-0.021971	0.00092665	2709	3185		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	mean_improving	0.37911							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	mean_worsening	0.38941							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	freq_diff_all	-0.0065338	0.0041894	-0.014995	0.0014642	5560	6227		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	freq_diff_raw	-0.010542	0.0063451	-0.02315	0.0011605	2709	3185		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	ln_mk	0.075237	0.084939	-0.080276	0.24723	232	241	5560	6227
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope	-0.59443	0.44344	-1.4204	0.25889	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope_no_error	-0.58137	0.44266	-1.406	0.26794	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope_error_doubled	-0.60746	0.44424	-1.4348	0.24995	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope_error_disagreement	-0.95348	0.47224	-1.8344	-0.027081	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope_error_10pct	-1.426	0.51717	-2.3813	-0.40898	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	slope_error_25pct	-3.7281	0.81907	-5.2333	-2.0334	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	error_share	0.0019461							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	whole	error_share_disagreement	0.050684							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	freq_diff	0.0041747	0.005959	-0.0074093	0.015697	2906	2988		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	mean_improving	0.3837							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	mean_worsening	0.37952							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	freq_diff_all	-0.0050402	0.0036431	-0.012315	0.0021995	5894	5893		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	freq_diff_raw	0.0038675	0.0064115	-0.0084053	0.016159	2906	2988		
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	ln_mk	-0.021312	0.080388	-0.17667	0.14045	234	239	5894	5893
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope	0.082567	0.44354	-0.76044	0.99034	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope_no_error	0.084507	0.44263	-0.75586	0.99125	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope_error_doubled	0.075421	0.44439	-0.76485	0.98932	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope_error_disagreement	0.030311	0.47099	-0.8586	0.98433	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope_error_10pct	-0.040436	0.51515	-1.0136	0.98902	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	slope_error_25pct	-0.51844	0.92177	-2.1663	1.2729	11787			
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	error_share	0.0019461							
+decay_outgroups_noisy	Prevotella melaninogenica_B	main	control_whole	error_share_disagreement	0.050684							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff	0.011294	0.0053234	0.0014784	0.022295	4296	4912		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	mean_improving	0.42567							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	mean_worsening	0.41437							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff_all	0.0084515	0.0038599	0.0010072	0.016224	8803	9612		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff_raw	0.012267	0.0058033	0.0015929	0.02425	4296	4912		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	ln_mk	0.075798	0.077016	-0.078438	0.22048	328	332	8803	9612
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	slope	0.96753	0.35072	0.3039	1.7003	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	slope_no_error	0.97266	0.3505	0.30947	1.7049	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	slope_error_doubled	0.96251	0.35094	0.29837	1.6958	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	whole	error_share	0.0020857							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff	0.0010704	0.0052085	-0.0090023	0.012	4514	4694		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	mean_improving	0.41915							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	mean_worsening	0.41808							
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff_all	-0.0047565	0.0032766	-0.011016	0.0016359	9149	9266		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff_raw	0.00038836	0.0056981	-0.010622	0.011937	4514	4694		
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	ln_mk	-0.011536	0.064817	-0.14054	0.11865	326	334	9149	9266
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope	-0.14638	0.34182	-0.81927	0.5332	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope_no_error	-0.14489	0.3415	-0.81693	0.5343	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope_error_doubled	-0.14762	0.34214	-0.82164	0.53188	18415			
+decay_outgroups_noisy	Prevotella melaninogenica_B	first_outgroup_only	control_whole	error_share	0.0020857							
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	freq_diff	0.010837	0.0050144	0.00078035	0.020307	2860	3209		
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	mean_improving	0.30896							
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	mean_worsening	0.29812							
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	freq_diff_all	0.0029008	0.0038907	-0.0047637	0.010672	5790	6347		
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	freq_diff_raw	0.011296	0.0051824	0.00068284	0.021112	2860	3209		
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	ln_mk	-0.098982	0.1036	-0.28828	0.094395	195	236	5790	6347
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope	0.99208	0.60163	-0.24116	2.2304	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope_no_error	1.0083	0.59711	-0.21816	2.2369	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope_error_doubled	0.97689	0.60599	-0.26289	2.2219	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope_error_disagreement	0.43745	0.74214	-0.98351	1.9076	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope_error_10pct	0.20881	0.83307	-1.3881	1.8261	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	slope_error_25pct	0.44083	0.96987	-1.4132	2.4077	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	error_share	0.0017295							
+decay_snps_shared	Prevotella melaninogenica_B	main	whole	error_share_disagreement	0.0546							
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	freq_diff	0.0043865	0.0039743	-0.0035888	0.011652	3057	3012		
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	mean_improving	0.30451							
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	mean_worsening	0.30013							
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	freq_diff_all	0.0010928	0.0030812	-0.0051003	0.0067464	6122	6015		
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	freq_diff_raw	0.0049253	0.004184	-0.0033469	0.01263	3057	3012		
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	ln_mk	-0.13377	0.09805	-0.32367	0.058002	203	228	6122	6015
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope	0.30592	0.49398	-0.67868	1.2432	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope_no_error	0.2953	0.49047	-0.68276	1.2275	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope_error_doubled	0.31639	0.49745	-0.67432	1.2546	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope_error_disagreement	0.67253	0.65867	-0.63442	2.0001	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope_error_10pct	0.96162	0.76906	-0.52496	2.5408	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	slope_error_25pct	1.1809	0.96865	-0.61774	3.1471	12137			
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	error_share	0.0017295							
+decay_snps_shared	Prevotella melaninogenica_B	main	control_whole	error_share_disagreement	0.0546							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff	0.013706	0.0040249	0.0056198	0.021193	4482	5014		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	mean_improving	0.37303							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	mean_worsening	0.35932							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff_all	0.0076998	0.0032884	0.0012706	0.014373	9072	9919		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	freq_diff_raw	0.01485	0.0043225	0.0060588	0.022826	4482	5014		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	ln_mk	-0.025719	0.089304	-0.18924	0.14588	238	267	9072	9919
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	slope	1.3271	0.35959	0.63676	2.0061	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	slope_no_error	1.3337	0.35896	0.64379	2.0122	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	slope_error_doubled	1.3205	0.36022	0.62982	2	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	whole	error_share	0.0017145							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff	0.0031936	0.0043335	-0.0050748	0.012167	4768	4728		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	mean_improving	0.36725							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	mean_worsening	0.36406							
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff_all	-0.00033942	0.0032258	-0.0067441	0.006068	9536	9455		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	freq_diff_raw	0.0031364	0.0046254	-0.0055711	0.012659	4768	4728		
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	ln_mk	-0.060027	0.086925	-0.23351	0.11102	246	259	9536	9455
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope	0.21011	0.37352	-0.48231	1.0172	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope_no_error	0.209	0.37274	-0.48245	1.0155	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	slope_error_doubled	0.21176	0.3743	-0.48214	1.0188	18991			
+decay_snps_shared	Prevotella melaninogenica_B	first_outgroup_only	control_whole	error_share	0.0017145							
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	freq_diff	0.0032533	0.0061147	-0.008907	0.014812	2649	4031		
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	mean_improving	0.34983							
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	mean_worsening	0.34658							
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	freq_diff_all	0.0014595	0.0038788	-0.006199	0.0087603	5694	7665		
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	freq_diff_raw	0.001933	0.0070623	-0.012093	0.015917	2649	4031		
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	ln_mk	0.2728	0.032223	0.20792	0.33339	4161	4264	5694	7665
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope	-0.31032	0.19442	-0.67336	0.07089	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope_no_error	0.096649	0.1751	-0.22918	0.43267	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope_error_doubled	-0.70049	0.21682	-1.1004	-0.27103	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope_error_disagreement	-0.31032	0.19442	-0.67336	0.07089	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope_error_10pct	-0.94912	0.23394	-1.3815	-0.49117	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	slope_error_25pct	-2.6266	0.37042	-3.3159	-1.8991	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	error_share	0.042167							
+decay_outgroups_changed	Prevotella nanceiensis	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	freq_diff	0.0024018	0.0053704	-0.0083983	0.013053	3277	3403		
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	mean_improving	0.35028							
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	mean_worsening	0.34788							
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	freq_diff_all	0.00016347	0.0040007	-0.0077631	0.0080097	6595	6764		
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	freq_diff_raw	0.0014641	0.0063243	-0.011293	0.01416	3277	3403		
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	ln_mk	0.064002	0.026468	0.011925	0.11391	4294	4131	6595	6764
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope	0.11863	0.17614	-0.23006	0.47268	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope_no_error	0.12073	0.1644	-0.21478	0.45063	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope_error_doubled	0.12008	0.18918	-0.26366	0.49732	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope_error_disagreement	0.11863	0.17614	-0.23006	0.47268	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope_error_10pct	0.082924	0.20402	-0.29769	0.48312	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	slope_error_25pct	-0.03412	0.29539	-0.58328	0.58775	13359			
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	error_share	0.042167							
+decay_outgroups_changed	Prevotella nanceiensis	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	freq_diff	0.0040908	0.0063451	-0.0077204	0.016465	1993	3232		
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	mean_improving	0.34803							
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	mean_worsening	0.34394							
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	freq_diff_all	0.0033172	0.0045645	-0.0056391	0.012334	4332	6118		
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	freq_diff_raw	0.007459	0.0074369	-0.0064344	0.022021	1993	3232		
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	ln_mk	0.028156	0.025319	-0.021165	0.077307	3565	4895	4332	6118
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope	-0.35345	0.22128	-0.76172	0.084833	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope_no_error	0.20896	0.19542	-0.14681	0.60426	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope_error_doubled	-0.804	0.2486	-1.2483	-0.30538	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope_error_disagreement	-0.36184	0.22183	-0.77134	0.078186	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope_error_10pct	-0.98901	0.26044	-1.4554	-0.46607	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	slope_error_25pct	-2.9091	0.41667	-3.6337	-2.0003	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	error_share	0.052489							
+decay_outgroups_noisy	Prevotella nanceiensis	main	whole	error_share_disagreement	0.011185							
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	freq_diff	0.0023843	0.0060706	-0.0093681	0.0143	2579	2646		
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	mean_improving	0.34825							
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	mean_worsening	0.34586							
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	freq_diff_all	0.00012203	0.0041416	-0.0081424	0.0086866	5197	5253		
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	freq_diff_raw	0.0046976	0.0069296	-0.0087482	0.018327	2579	2646		
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	ln_mk	0.027739	0.030618	-0.029529	0.088576	4266	4194	5197	5253
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope	0.013323	0.20844	-0.38657	0.44171	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope_no_error	0.016054	0.19248	-0.35264	0.40208	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope_error_doubled	0.013117	0.22237	-0.41541	0.45677	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope_error_disagreement	0.013572	0.20883	-0.38798	0.44195	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope_error_10pct	-0.01655	0.24337	-0.48647	0.48605	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	slope_error_25pct	0.03176	0.36531	-0.70975	0.75241	10450			
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	error_share	0.052489							
+decay_outgroups_noisy	Prevotella nanceiensis	main	control_whole	error_share_disagreement	0.011185							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff	0.031281	0.0058193	0.020289	0.042704	3039	4410		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	mean_improving	0.38941							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	mean_worsening	0.35813							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff_all	0.019487	0.0038165	0.012182	0.027268	6463	8435		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff_raw	0.043356	0.0067669	0.030479	0.05687	3039	4410		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	ln_mk	-0.053168	0.023231	-0.099583	-0.011926	4227	5818	6463	8435
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	slope	0.69011	0.15373	0.39299	1.0145	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	slope_no_error	0.90393	0.14629	0.6299	1.2216	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	slope_error_doubled	0.52871	0.16106	0.21259	0.85985	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	whole	error_share	0.050722							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff	0.0041933	0.0052834	-0.0055806	0.015342	3667	3782		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	mean_improving	0.37482							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	mean_worsening	0.37063							
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff_all	0.00097998	0.0034014	-0.0053769	0.008234	7388	7510		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff_raw	0.0059381	0.0062088	-0.0055069	0.018727	3667	3782		
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	ln_mk	0.040073	0.024423	-0.005774	0.087092	5082	4963	7388	7510
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	slope	0.085287	0.14946	-0.18568	0.40361	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	slope_no_error	0.084944	0.14445	-0.17796	0.38843	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	slope_error_doubled	0.091784	0.15336	-0.18721	0.42274	14898			
+decay_outgroups_noisy	Prevotella nanceiensis	first_outgroup_only	control_whole	error_share	0.050722							
+decay_snps_shared	Prevotella nanceiensis	main	whole	freq_diff	-0.0074952	0.0050517	-0.018015	0.0021023	2090	3160		
+decay_snps_shared	Prevotella nanceiensis	main	whole	mean_improving	0.29886							
+decay_snps_shared	Prevotella nanceiensis	main	whole	mean_worsening	0.30636							
+decay_snps_shared	Prevotella nanceiensis	main	whole	freq_diff_all	-0.0073791	0.0038821	-0.015272	8.505e-05	4586	5913		
+decay_snps_shared	Prevotella nanceiensis	main	whole	freq_diff_raw	-0.0060055	0.0056305	-0.018175	0.0044689	2090	3160		
+decay_snps_shared	Prevotella nanceiensis	main	whole	ln_mk	-0.095695	0.025333	-0.14299	-0.041614	3641	5166	4586	5913
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope	-1.0587	0.2348	-1.5126	-0.61123	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope_no_error	-0.32457	0.19222	-0.70772	0.024139	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope_error_doubled	-1.5746	0.26802	-2.0805	-1.0604	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope_error_disagreement	-1.0731	0.2353	-1.5309	-0.62828	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope_error_10pct	-1.6801	0.29227	-2.2194	-1.1176	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	slope_error_25pct	-1.8661	0.44151	-2.8299	-1.1087	10499			
+decay_snps_shared	Prevotella nanceiensis	main	whole	error_share	0.053008							
+decay_snps_shared	Prevotella nanceiensis	main	whole	error_share_disagreement	0.011481							
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	freq_diff	-0.00054971	0.0058267	-0.011794	0.0107	2613	2637		
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	mean_improving	0.30106							
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	mean_worsening	0.30161							
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	freq_diff_all	0.0030572	0.0038099	-0.0042305	0.010267	5203	5296		
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	freq_diff_raw	-0.0038832	0.006512	-0.016556	0.0083984	2613	2637		
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	ln_mk	0.039291	0.026687	-0.016507	0.089357	4451	4356	5203	5296
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope	0.083752	0.22991	-0.36308	0.53117	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope_no_error	0.043696	0.20792	-0.35407	0.44669	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope_error_doubled	0.13803	0.24468	-0.33748	0.60305	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope_error_disagreement	0.082394	0.23118	-0.36572	0.5376	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope_error_10pct	0.065908	0.29576	-0.49986	0.66683	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	slope_error_25pct	0.060355	0.31667	-0.5222	0.71301	10499			
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	error_share	0.053008							
+decay_snps_shared	Prevotella nanceiensis	main	control_whole	error_share_disagreement	0.011481							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff	0.0057222	0.0050515	-0.0045703	0.015	3092	4369		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	mean_improving	0.34417							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	mean_worsening	0.33844							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff_all	0.00093374	0.0037363	-0.0060658	0.0086525	6638	8283		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	freq_diff_raw	0.0074696	0.0059261	-0.0047801	0.018588	3092	4369		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	ln_mk	-0.12757	0.02126	-0.16889	-0.087461	4272	6056	6638	8283
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	slope	-0.25441	0.18745	-0.62648	0.1121	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	slope_no_error	0.11621	0.1681	-0.22472	0.4408	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	slope_error_doubled	-0.5374	0.20581	-0.94791	-0.14027	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	whole	error_share	0.050851							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff	0.0014179	0.0055599	-0.0090844	0.012335	3694	3767		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	mean_improving	0.34002							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	mean_worsening	0.3386							
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff_all	0.00072004	0.0032108	-0.0055109	0.0069812	7397	7524		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	freq_diff_raw	-0.0006302	0.0063987	-0.012812	0.011838	3694	3767		
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	ln_mk	0.031741	0.030191	-0.030538	0.089767	5202	5126	7397	7524
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	slope	0.0019339	0.17268	-0.3361	0.35064	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	slope_no_error	0.0030506	0.16178	-0.31584	0.33765	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	slope_error_doubled	0.0066475	0.18163	-0.34728	0.36116	14921			
+decay_snps_shared	Prevotella nanceiensis	first_outgroup_only	control_whole	error_share	0.050851							
+decay_outgroups_changed	Prevotella sp963644035	main	whole	freq_diff	0.00021812	0.0090774	-0.016645	0.019029	1258	1458		
+decay_outgroups_changed	Prevotella sp963644035	main	whole	mean_improving	0.36027							
+decay_outgroups_changed	Prevotella sp963644035	main	whole	mean_worsening	0.36005							
+decay_outgroups_changed	Prevotella sp963644035	main	whole	freq_diff_all	0.0032071	0.0063106	-0.0087518	0.015766	2596	2836		
+decay_outgroups_changed	Prevotella sp963644035	main	whole	freq_diff_raw	0.0025939	0.010676	-0.017477	0.024649	1258	1458		
+decay_outgroups_changed	Prevotella sp963644035	main	whole	ln_mk	0.079408	0.034689	0.010855	0.1499	16343	16491	2596	2836
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope	-1.824	1.0731	-3.7661	0.32882	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope_no_error	-0.39914	0.91257	-2.0366	1.4231	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope_error_doubled	-3.4922	1.3317	-5.9202	-0.71794	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope_error_disagreement	-1.824	1.0731	-3.7661	0.32882	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope_error_10pct	-2.3773	1.1503	-4.3906	0.005756	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	slope_error_25pct	-5.6674	1.5519	-8.6652	-2.4142	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	whole	error_share	0.095085							
+decay_outgroups_changed	Prevotella sp963644035	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	freq_diff	0.0032779	0.0095034	-0.01521	0.021991	1361	1355		
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	mean_improving	0.36558							
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	mean_worsening	0.3623							
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	freq_diff_all	-0.0031139	0.0061129	-0.014794	0.0095379	2724	2708		
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	freq_diff_raw	0.0047958	0.010962	-0.016285	0.026938	1361	1355		
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	ln_mk	-0.016855	0.026411	-0.062875	0.036751	16327	16507	2724	2708
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope	0.50509	1.0749	-1.7066	2.5848	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope_no_error	0.49044	0.89011	-1.3297	2.2185	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope_error_doubled	0.50649	1.3521	-2.3324	3.1256	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope_error_disagreement	0.50509	1.0749	-1.7066	2.5848	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope_error_10pct	0.53185	1.1401	-1.8476	2.8024	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	slope_error_25pct	0.83074	1.6128	-2.4824	3.9294	5432			
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	error_share	0.095085							
+decay_outgroups_changed	Prevotella sp963644035	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	freq_diff	0.0031999	0.010586	-0.016695	0.023656	1021	1288		
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	mean_improving	0.35063							
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	mean_worsening	0.34743							
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	freq_diff_all	0.00093691	0.0067511	-0.01204	0.013831	2211	2406		
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	freq_diff_raw	0.0047395	0.011852	-0.017302	0.028128	1021	1288		
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	ln_mk	-0.032801	0.028799	-0.091325	0.020926	15649	17597	2211	2406
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope	-0.76896	1.7218	-3.9368	2.624	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope_no_error	0.99943	1.372	-1.5431	3.5997	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope_error_doubled	-2.3195	2.1784	-6.3014	2.299	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope_error_disagreement	-0.76896	1.7218	-3.9368	2.624	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope_error_10pct	-1.6001	1.9196	-5.1338	2.2653	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	slope_error_25pct	-3.7868	2.6123	-8.9755	1.4934	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	error_share	0.098494							
+decay_outgroups_noisy	Prevotella sp963644035	main	whole	error_share_disagreement	0.0066946							
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	freq_diff	-0.0066913	0.0085259	-0.023758	0.0087015	1146	1163		
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	mean_improving	0.3398							
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	mean_worsening	0.34649							
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	freq_diff_all	-0.00053644	0.0066961	-0.013276	0.01251	2308	2309		
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	freq_diff_raw	-0.0045835	0.0096695	-0.024899	0.013112	1146	1163		
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	ln_mk	0.019925	0.033973	-0.049161	0.088644	16785	16461	2308	2309
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope	-0.5157	1.3143	-3.2221	2.0989	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope_no_error	-0.49271	1.0848	-2.6755	1.686	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope_error_doubled	-0.29251	3.6586	-3.7957	2.7058	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope_error_disagreement	-0.5157	1.3143	-3.2221	2.0989	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope_error_10pct	-0.32808	1.4906	-3.3634	2.5031	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	slope_error_25pct	0.13379	2.0427	-3.8362	4.0087	4617			
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	error_share	0.098494							
+decay_outgroups_noisy	Prevotella sp963644035	main	control_whole	error_share_disagreement	0.0066946							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	freq_diff	0.0010835	0.0083457	-0.015761	0.015993	1478	1763		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	mean_improving	0.36867							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	mean_worsening	0.36759							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	freq_diff_all	-0.0056961	0.0058802	-0.01763	0.0051881	3142	3340		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	freq_diff_raw	0.00036477	0.0097358	-0.019141	0.018218	1478	1763		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	ln_mk	-0.053751	0.027393	-0.10965	0.0032641	18666	20938	3142	3340
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	slope	-1.0726	1.2316	-3.5802	1.2057	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	slope_no_error	0.14502	1.0444	-1.9978	2.0804	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	slope_error_doubled	-2.2059	1.4907	-5.2436	0.57627	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	whole	error_share	0.097363							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff	-0.014356	0.0071429	-0.028294	-8.3111e-05	1638	1603		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	mean_improving	0.35732							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	mean_worsening	0.37168							
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff_all	-0.0051977	0.0050298	-0.014892	0.0051912	3274	3208		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff_raw	-0.013984	0.0084631	-0.030454	0.0028681	1638	1603		
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	ln_mk	-0.0036994	0.027473	-0.057423	0.050715	19967	19637	3274	3208
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	slope	-1.4415	1.0255	-3.5805	0.51829	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	slope_no_error	-1.582	0.87497	-3.3665	0.089443	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	slope_error_doubled	-1.2635	1.2033	-3.7363	0.97085	6482			
+decay_outgroups_noisy	Prevotella sp963644035	first_outgroup_only	control_whole	error_share	0.097363							
+decay_snps_shared	Prevotella sp963644035	main	whole	freq_diff	0.0042978	0.0089114	-0.013041	0.02266	1071	1193		
+decay_snps_shared	Prevotella sp963644035	main	whole	mean_improving	0.31277							
+decay_snps_shared	Prevotella sp963644035	main	whole	mean_worsening	0.30848							
+decay_snps_shared	Prevotella sp963644035	main	whole	freq_diff_all	0.0091756	0.0066021	-0.0041382	0.021899	2188	2340		
+decay_snps_shared	Prevotella sp963644035	main	whole	freq_diff_raw	0.0061851	0.01021	-0.014046	0.027026	1071	1193		
+decay_snps_shared	Prevotella sp963644035	main	whole	ln_mk	-0.054823	0.032209	-0.12075	0.0046947	15670	17703	2188	2340
+decay_snps_shared	Prevotella sp963644035	main	whole	slope	-1.1223	1.938	-4.9457	2.9682	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	slope_no_error	0.22351	1.5077	-2.7417	3.2702	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	slope_error_doubled	-1.9986	2.3954	-6.636	3.1389	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	slope_error_disagreement	-1.1223	1.938	-4.9457	2.9682	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	slope_error_10pct	-1.6383	2.0598	-5.576	2.5843	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	slope_error_25pct	-0.28561	2.4297	-4.8387	4.9714	4528			
+decay_snps_shared	Prevotella sp963644035	main	whole	error_share	0.097306							
+decay_snps_shared	Prevotella sp963644035	main	whole	error_share_disagreement	0.0063972							
+decay_snps_shared	Prevotella sp963644035	main	control_whole	freq_diff	0.0032796	0.0082678	-0.01223	0.020494	1170	1094		
+decay_snps_shared	Prevotella sp963644035	main	control_whole	mean_improving	0.30919							
+decay_snps_shared	Prevotella sp963644035	main	control_whole	mean_worsening	0.30591							
+decay_snps_shared	Prevotella sp963644035	main	control_whole	freq_diff_all	0.00054272	0.0058975	-0.010459	0.012872	2333	2195		
+decay_snps_shared	Prevotella sp963644035	main	control_whole	freq_diff_raw	0.0048655	0.0091255	-0.0122	0.023833	1170	1094		
+decay_snps_shared	Prevotella sp963644035	main	control_whole	ln_mk	-0.064868	0.031567	-0.12769	-0.0035847	16654	16719	2333	2195
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope	0.30234	1.4778	-2.6138	3.2374	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope_no_error	-0.30174	1.1241	-2.4846	2.0114	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope_error_doubled	1.1949	1.767	-2.3266	4.6687	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope_error_disagreement	0.30234	1.4778	-2.6138	3.2374	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope_error_10pct	1.1027	1.6483	-2.0355	4.5169	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	slope_error_25pct	2.2619	1.7923	-1.1698	5.8245	4528			
+decay_snps_shared	Prevotella sp963644035	main	control_whole	error_share	0.097306							
+decay_snps_shared	Prevotella sp963644035	main	control_whole	error_share_disagreement	0.0063972							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	freq_diff	0.0103	0.0079676	-0.0052275	0.025833	1506	1643		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	mean_improving	0.35001							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	mean_worsening	0.33971							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	freq_diff_all	0.008835	0.0056923	-0.0017107	0.020232	3033	3265		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	freq_diff_raw	0.013146	0.0093122	-0.0046129	0.031529	1506	1643		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	ln_mk	-0.044277	0.027607	-0.099453	0.0098618	18742	21089	3033	3265
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	slope	0.42042	1.3389	-1.9195	3.313	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	slope_no_error	1.1156	1.1197	-0.85	3.5271	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	slope_error_doubled	-0.25556	1.6536	-3.1408	3.2493	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	whole	error_share	0.096325							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff	-0.0026981	0.0067885	-0.015346	0.01106	1593	1556		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	mean_improving	0.34323							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	mean_worsening	0.34592							
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff_all	-0.0037337	0.0050022	-0.013668	0.0057908	3210	3088		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	freq_diff_raw	-0.0011799	0.0082379	-0.016322	0.015395	1593	1556		
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	ln_mk	-0.040103	0.027366	-0.09045	0.013604	19902	19929	3210	3088
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	slope	-0.41118	0.98821	-2.2712	1.5247	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	slope_no_error	-0.55889	0.83926	-2.1175	1.1036	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	slope_error_doubled	-0.20564	1.1766	-2.4067	2.0961	6298			
+decay_snps_shared	Prevotella sp963644035	first_outgroup_only	control_whole	error_share	0.096325							
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	freq_diff	0.0019722	0.013405	-0.02343	0.029566	799	1043		
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	mean_improving	0.35271							
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	mean_worsening	0.35073							
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	freq_diff_all	-0.0078614	0.0088143	-0.024411	0.0095482	1722	1961		
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	freq_diff_raw	0.00456	0.015227	-0.024098	0.035405	799	1043		
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	ln_mk	0.09277	0.051101	0.00012912	0.19429	3826	3971	1722	1961
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope	-0.84436	1.1232	-2.8963	1.4088	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope_no_error	-0.44808	1.0707	-2.4085	1.7296	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope_error_doubled	-1.264	1.182	-3.4317	1.143	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope_error_disagreement	-0.84436	1.1232	-2.8963	1.4088	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope_error_10pct	-2.4417	1.3708	-4.8402	0.41022	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	slope_error_25pct	-5.5417	1.9032	-8.7788	-1.2892	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	error_share	0.021645							
+decay_outgroups_changed	UBA6398 sp963660485	main	whole	error_share_disagreement	0							
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	freq_diff	0.015819	0.010741	-0.0056552	0.035617	894	948		
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	mean_improving	0.35681							
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	mean_worsening	0.341							
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	freq_diff_all	0.0051106	0.0068651	-0.0086552	0.018086	1853	1830		
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	freq_diff_raw	0.017615	0.011896	-0.005759	0.039107	894	948		
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	ln_mk	-0.045583	0.037869	-0.12088	0.030032	3834	3963	1853	1830
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope	1.0369	0.90344	-0.8106	2.6779	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope_no_error	1.0536	0.86556	-0.72347	2.595	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope_error_doubled	1.0247	0.94712	-0.88036	2.7512	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope_error_disagreement	1.0369	0.90344	-0.8106	2.6779	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope_error_10pct	1.0318	1.1187	-1.2048	3.1414	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	slope_error_25pct	0.77496	1.795	-2.646	4.4052	3683			
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	error_share	0.021645							
+decay_outgroups_changed	UBA6398 sp963660485	main	control_whole	error_share_disagreement	0							
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	freq_diff	0.014243	0.012552	-0.0093578	0.038775	554	703		
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	mean_improving	0.37317							
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	mean_worsening	0.35893							
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	freq_diff_all	0.015327	0.0080638	-0.0007419	0.031331	1161	1353		
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	freq_diff_raw	0.010308	0.01505	-0.017749	0.040143	554	703		
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	ln_mk	-0.0040015	0.046555	-0.096537	0.084927	3599	4211	1161	1353
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope	2.0078	0.96003	0.12612	3.8458	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope_no_error	2.1944	0.92555	0.34554	4.0151	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope_error_doubled	1.8254	0.99784	-0.13072	3.7712	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope_error_disagreement	1.7586	1.0014	-0.19173	3.729	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope_error_10pct	1.2284	1.1262	-0.94167	3.4679	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	slope_error_25pct	-1.0212	2.446	-5.3846	4.215	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	error_share	0.021926							
+decay_outgroups_noisy	UBA6398 sp963660485	main	whole	error_share_disagreement	0.049154							
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	freq_diff	0.0083401	0.013412	-0.018518	0.035211	643	614		
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	mean_improving	0.36571							
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	mean_worsening	0.35737							
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	freq_diff_all	0.015495	0.010854	-0.0059875	0.037384	1282	1232		
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	freq_diff_raw	0.016631	0.015102	-0.012991	0.045307	643	614		
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	ln_mk	-0.03671	0.046932	-0.12299	0.052967	3911	3899	1282	1232
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope	1.4654	1.1231	-0.80938	3.6767	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope_no_error	1.4025	1.0942	-0.80852	3.5552	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope_error_doubled	1.5308	1.1559	-0.81463	3.7971	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope_error_disagreement	1.6152	1.1696	-0.76207	3.8972	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope_error_10pct	1.9206	1.2971	-0.78806	4.407	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	slope_error_25pct	3.8024	2.2957	-1.0114	7.8291	2514			
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	error_share	0.021926							
+decay_outgroups_noisy	UBA6398 sp963660485	main	control_whole	error_share_disagreement	0.049154							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff	0.026379	0.0091398	0.008371	0.043386	1225	1413		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	mean_improving	0.42141							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	mean_worsening	0.39503							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff_all	0.020863	0.0061857	0.0089597	0.032576	2508	2767		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff_raw	0.030338	0.010931	0.0078973	0.04929	1225	1413		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	ln_mk	-0.043585	0.028755	-0.099566	0.011876	5334	6147	2508	2767
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	slope	2.3095	0.62193	1.0706	3.4766	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	slope_no_error	2.3733	0.61426	1.1503	3.5333	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	slope_error_doubled	2.246	0.63032	0.98067	3.4207	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	whole	error_share	0.021805							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff	0.010634	0.010415	-0.0098575	0.031141	1340	1298		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	mean_improving	0.40774							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	mean_worsening	0.3971							
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff_all	0.0049291	0.0072217	-0.0090494	0.019808	2653	2622		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff_raw	0.014482	0.012922	-0.010607	0.040949	1340	1298		
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	ln_mk	-0.010534	0.03435	-0.075537	0.051064	5744	5737	2653	2622
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	slope	0.80233	0.71102	-0.54978	2.2966	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	slope_no_error	0.77634	0.70187	-0.55797	2.2396	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	slope_error_doubled	0.82813	0.72124	-0.54166	2.3416	5275			
+decay_outgroups_noisy	UBA6398 sp963660485	first_outgroup_only	control_whole	error_share	0.021805							
+decay_snps_shared	UBA6398 sp963660485	main	whole	freq_diff	0.0066353	0.0094693	-0.012246	0.024184	590	703		
+decay_snps_shared	UBA6398 sp963660485	main	whole	mean_improving	0.28278							
+decay_snps_shared	UBA6398 sp963660485	main	whole	mean_worsening	0.27615							
+decay_snps_shared	UBA6398 sp963660485	main	whole	freq_diff_all	0.0023923	0.0080635	-0.01397	0.017137	1187	1399		
+decay_snps_shared	UBA6398 sp963660485	main	whole	freq_diff_raw	0.0061096	0.0099837	-0.013246	0.024292	590	703		
+decay_snps_shared	UBA6398 sp963660485	main	whole	ln_mk	0.053301	0.0496	-0.052035	0.15085	3713	4149	1187	1399
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope	-0.16086	1.4481	-3.0808	2.6731	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope_no_error	0.16921	1.3263	-2.541	2.6988	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope_error_doubled	-0.40184	1.6027	-3.5606	2.621	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope_error_disagreement	-0.44117	1.5978	-3.6816	2.6252	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope_error_10pct	-0.77701	1.7296	-4.4937	2.4602	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	slope_error_25pct	-0.66231	1.6814	-4.1621	2.4961	2586			
+decay_snps_shared	UBA6398 sp963660485	main	whole	error_share	0.021388							
+decay_snps_shared	UBA6398 sp963660485	main	whole	error_share_disagreement	0.048864							
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	freq_diff	-0.0067599	0.0099819	-0.024895	0.012678	668	625		
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	mean_improving	0.26833							
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	mean_worsening	0.27509							
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	freq_diff_all	0.0055873	0.0068294	-0.0079135	0.019146	1303	1283		
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	freq_diff_raw	-0.0074554	0.010329	-0.02686	0.013183	668	625		
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	ln_mk	-0.004275	0.047319	-0.095481	0.092005	3953	3909	1303	1283
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope	-0.27967	1.4817	-3.0836	2.6821	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope_no_error	-0.45118	1.3303	-3.0014	2.2675	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope_error_doubled	-0.11205	3.1708	-3.4394	3.0644	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope_error_disagreement	0.25155	1.6236	-2.8767	3.3455	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope_error_10pct	0.63209	1.8223	-2.984	4.206	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	slope_error_25pct	0.3181	2.016	-3.5	4.5405	2586			
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	error_share	0.021388							
+decay_snps_shared	UBA6398 sp963660485	main	control_whole	error_share_disagreement	0.048864							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff	0.024949	0.0074504	0.011083	0.039599	1316	1419		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	mean_improving	0.36408							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	mean_worsening	0.33913							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff_all	0.025802	0.0065132	0.012984	0.038724	2626	2843		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	freq_diff_raw	0.026137	0.0083031	0.011109	0.042869	1316	1419		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	ln_mk	-0.022957	0.038247	-0.099983	0.053607	5465	6054	2626	2843
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	slope	2.4462	0.66455	1.2351	3.7905	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	slope_no_error	2.4504	0.64036	1.3018	3.7603	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	slope_error_doubled	2.4447	0.69115	1.1711	3.8285	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	whole	error_share	0.021375							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff	-0.00065859	0.0091453	-0.018899	0.016798	1358	1377		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	mean_improving	0.35312							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	mean_worsening	0.35378							
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff_all	0.0040396	0.0070305	-0.010501	0.017388	2711	2758		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	freq_diff_raw	-0.00035738	0.0102	-0.019531	0.018931	1358	1377		
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	ln_mk	0.012153	0.029673	-0.045957	0.069914	5745	5774	2711	2758
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	slope	0.073257	0.78971	-1.5513	1.576	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	slope_no_error	0.10301	0.76102	-1.4539	1.5341	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	slope_error_doubled	0.047773	0.82126	-1.6536	1.6101	5469			
+decay_snps_shared	UBA6398 sp963660485	first_outgroup_only	control_whole	error_share	0.021375							

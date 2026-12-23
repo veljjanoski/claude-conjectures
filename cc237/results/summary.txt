@@ -1,0 +1,267 @@
+PART 1: the scan
+genomes measured: scan set 9120 (Bacteroidales 8801, RFP12 319), other bacteria 1000, other Bacteroidota 500
+reading: scan set = Bacteroidales + RFP12 | Prevotella | genera | other bacteria | other Bacteroidota | page's 17 | page's 4
+  two_turn_z8: 423 (4.6%) = 413 + 10 | 179 | 41 | 0 of 1000 | 1 of 500 | 15 of 17 | 0 of 4
+  page_cutoffs: 543 (6.0%) = 533 + 10 | 256 | 45 | 0 of 1000 | 2 of 500 | 17 of 17 | 0 of 4
+  page_cutoffs_and_third: 286 (3.1%) = 280 + 6 | 125 | 31 | 0 of 1000 | 1 of 500 | 9 of 17 | 0 of 4
+  two_turn_z4: 878 (9.6%) = 855 + 23 | 300 | 124 | 14 of 1000 | 8 of 500 | 17 of 17 | 0 of 4
+  two_turn_z8_both_halves: 409 (4.5%) = 399 + 10 | 173 | 40 | 0 of 1000 | 1 of 500 | 15 of 17 | 0 of 4
+  two_turn_z8_not_21.0: 384 (4.2%) = 374 + 10 | 179 | 38 | 0 of 1000 | 1 of 500 | 15 of 17 | 0 of 4
+Prevotella genomes in the scan set: 959; genera in the scan set: 759
+reading two_turn_z8 under each variant (scan set | other bacteria | other Bacteroidota | page's 17):
+  main: 423 | 0 | 1 | 15
+  class_W: 290 | 0 | 0 | 7
+  class_R: 231 | 0 | 1 | 12
+  class_K: 193 | 0 | 0 | 13
+  letter_A: 282 | 0 | 0 | 15
+  letter_C: 214 | 0 | 0 | 4
+  letter_G: 222 | 0 | 0 | 6
+  letter_T: 280 | 0 | 0 | 14
+  detrend_87: 437 | 0 | 1 | 16
+  detrend_21: 419 | 0 | 1 | 16
+  band_21_22: 262 | 0 | 0 | 10
+  no_codon_smoothing: 395 | 0 | 0 | 15
+best two-turn period of the 423 genomes (two_turn_z8): 129 within 20.85-21.35 bp, 267 within 21.65-22.25 bp, 27 elsewhere
+largest z2_long outside the two orders: outside_random 6.6, other_Bacteroidota_random 8.5
+page reference genome that misses the main reading: GCF_000700805.1 Porphyromonas pasteri, period 22.45, z2_long 9.4, ratio2 0.24
+page reference genome that misses the main reading: GCA_945871865.1 Onthomorpha sp004551865, period 21.15, z2_long 7.9, ratio2 0.46
+page's example genome GCF_000163055.2: period 21.94, z2_long 60.6
+no-signal simulation: simulated_genomes 498; z2_long_mean 1.484; z2_long_sd 1.039; z2_long_max 5.245; z1_long_mean 0.196; z1_long_sd 1.014; z1_long_max 3.953; z2_long_above_4 12; z2_long_above_8 0; pass_two_turn_z8 0; pass_page_cutoffs 0; pass_page_cutoffs_and_third 0; pass_two_turn_z4 7; pass_two_turn_z8_both_halves 0; pass_two_turn_z8_not_21.0 0
+half-distance in GCF_000163055.2: one-turn 1239 bp, two-turn 3450 bp
+  half_distance_one_turn_bp, the page's 13 Prevotella references: 13 measured, min 244, median 833, max 1251
+  half_distance_two_turn_bp, the page's 13 Prevotella references: 13 measured, min 824, median 2531, max 7160
+
+PART 2: SNPs
+species | genomes | period | silent SNPs | % better | slope as worded (95%) | control | frequency-weighted | top value | two-turn wave usable (split-half z)
+  periodic | Alloprevotella tannerae | 27 | 21.20 (two_turn_peak; scan z two-turn 27.1, one-turn 25.9) | 83171 | 51.46 | 0.3919 (0.2982 to 0.4959) | -0.0257 (-0.1194 to 0.0744) | 0.6588 (0.4960 to 0.8193) | 0.5824 | whole yes (15.7), two-turn yes (7.8)
+  periodic | Onthomorpha sp004551865 | 58 | 21.14 (twice_one_turn; scan z two-turn 7.9, one-turn 44.2) | 52120 | 52.81 | 0.4041 (0.3434 to 0.4731) | -0.0315 (-0.1091 to 0.0414) | 0.5573 (0.4867 to 0.6380) | 0.7515 | whole yes (26.9), two-turn yes (6.5)
+  periodic | Porphyromonas pasteri | 60 | 22.45 (two_turn_peak; scan z two-turn 9.4, one-turn 4.5) | 142978 | 50.11 | 0.4961 (0.3330 to 0.6784) | 0.2346 (0.0485 to 0.4139) | 0.6983 (0.4975 to 0.9067) | 0.7009 | whole yes (11.9), two-turn no (0.6)
+  periodic | Prevotella disiens | 15 | 21.90 (two_turn_peak; scan z two-turn 19.9, one-turn 50.8) | 22806 | 51.66 | 0.2375 (0.1596 to 0.3178) | -0.0378 (-0.1214 to 0.0433) | 0.6449 (0.4940 to 0.8098) | 0.4404 | whole yes (38.6), two-turn yes (9.3)
+  periodic | Prevotella histicola | 57 | 21.98 (two_turn_peak; scan z two-turn 41.3, one-turn 183.1) | 83757 | 54.85 | 0.5084 (0.4754 to 0.5419) | -0.0163 (-0.0418 to 0.0120) | 0.7848 (0.7398 to 0.8359) | 0.6625 | whole yes (18.8), two-turn yes (5.7)
+  periodic | Prevotella intermedia | 60 | 21.94 (two_turn_peak; scan z two-turn 20.8, one-turn 93.4) | 135693 | 52.92 | 0.6435 (0.5860 to 0.7026) | -0.0047 (-0.0531 to 0.0425) | 0.9294 (0.8434 to 1.0160) | 0.6711 | whole yes (25.9), two-turn no (3.3)
+  periodic | Prevotella jejuni | 27 | 22.05 (two_turn_peak; scan z two-turn 58.2, one-turn 97.0) | 109792 | 51.93 | 0.3807 (0.3339 to 0.4318) | -0.0065 (-0.0470 to 0.0365) | 0.6397 (0.5644 to 0.7214) | 0.5701 | whole yes (23.8), two-turn yes (9.3)
+  periodic | Prevotella melaninogenica | 60 | 22.05 (two_turn_peak; scan z two-turn 10.2, one-turn 75.6) | 167257 | 51.73 | 0.4454 (0.4019 to 0.4937) | 0.0240 (-0.0202 to 0.0653) | 0.6682 (0.6047 to 0.7321) | 0.7016 | whole yes (15.3), two-turn no (-3.6)
+  periodic | Prevotella melaninogenica_B | 19 | 22.00 (two_turn_peak; scan z two-turn 9.2, one-turn 73.3) | 114190 | 51.67 | 0.4557 (0.3988 to 0.5145) | -0.0064 (-0.0635 to 0.0466) | 0.8853 (0.7838 to 0.9978) | 0.5135 | whole yes (14.5), two-turn no (-0.5)
+  periodic | Prevotella nanceiensis | 35 | 21.96 (two_turn_peak; scan z two-turn 75.6, one-turn 216.8) | 107738 | 56.03 | 0.4565 (0.4243 to 0.4862) | 0.0090 (-0.0150 to 0.0316) | 0.7836 (0.7329 to 0.8315) | 0.6199 | whole yes (51.2), two-turn yes (14.8)
+  periodic | Prevotella nigrescens | 39 | 21.96 (two_turn_peak; scan z two-turn 20.3, one-turn 82.6) | 58343 | 52.01 | 0.3941 (0.3303 to 0.4617) | -0.0576 (-0.1151 to 0.0037) | 0.6643 (0.5675 to 0.7659) | 0.6461 | whole yes (14.6), two-turn no (4.2)
+  periodic | Prevotella oris | 30 | 21.95 (two_turn_peak; scan z two-turn 13.0, one-turn 192.8) | 79205 | 54.03 | 0.4192 (0.3790 to 0.4601) | 0.0382 (0.0004 to 0.0754) | 0.6908 (0.6333 to 0.7497) | 0.6164 | whole yes (31.9), two-turn yes (6.0)
+  periodic | Prevotella pallens | 60 | 22.01 (two_turn_peak; scan z two-turn 27.4, one-turn 61.0) | 67350 | 51.65 | 0.3733 (0.2965 to 0.4592) | -0.0438 (-0.1281 to 0.0448) | 0.5414 (0.4413 to 0.6431) | 0.7243 | whole yes (9.4), two-turn no (4.3)
+  periodic | Prevotella phocaeensis | 9 | 21.94 (two_turn_peak; scan z two-turn 20.1, one-turn 218.9) | 45128 | 52.02 | 0.1750 (0.1260 to 0.2199) | 0.0084 (-0.0380 to 0.0528) | 0.4294 (0.3213 to 0.5348) | 0.3983 | whole yes (38.5), two-turn no (3.8)
+  periodic | Prevotella salivae | 50 | 22.02 (two_turn_peak; scan z two-turn 26.0, one-turn 226.1) | 100332 | 55.72 | 0.4593 (0.4310 to 0.4932) | 0.0007 (-0.0243 to 0.0259) | 0.7235 (0.6834 to 0.7738) | 0.6749 | whole yes (41.2), two-turn yes (8.5)
+  periodic | Prevotella sp963644035 | 34 | 21.79 (two_turn_peak; scan z two-turn 46.4, one-turn 17.3) | 55569 | 51.45 | 0.4762 (0.3591 to 0.5845) | 0.0752 (-0.0224 to 0.1747) | 0.8871 (0.7117 to 1.0592) | 0.5716 | whole yes (14.2), two-turn yes (12.8)
+  periodic | UBA6398 sp963660485 | 31 | 21.13 (two_turn_peak; scan z two-turn 46.2, one-turn 28.4) | 28413 | 51.13 | 0.3859 (0.2517 to 0.5206) | -0.1354 (-0.2696 to -0.0003) | 0.6363 (0.4406 to 0.8456) | 0.5657 | whole yes (36.7), two-turn yes (30.6)
+  nonperiodic | Bacteroides caccae | 60 | 21.96 (twice_one_turn; scan z two-turn 1.7, one-turn 1.8) | 32950 | 50.27 | 0.5091 (-0.1402 to 1.0922) | 0.1896 (-0.4166 to 0.7389) | 0.4984 (-0.3665 to 1.2856) | 0.6205 | whole yes (13.6), two-turn no (-2.3)
+  nonperiodic | Bacteroides fragilis | 60 | 22.64 (twice_one_turn; scan z two-turn 1.9, one-turn 1.8) | 58613 | 50.50 | 0.5797 (0.3163 to 0.8615) | -0.2024 (-0.4840 to 0.0512) | 0.8315 (0.4897 to 1.2132) | 0.6814 | whole yes (24.4), two-turn no (0.9)
+  nonperiodic | Prevotella copri_B | 60 | 21.86 (twice_one_turn; scan z two-turn 1.0, one-turn 1.5) | 62234 | 49.86 | -0.2246 (-0.9158 to 0.3854) | -0.2183 (-0.7877 to 0.2981) | -0.4424 (-1.4567 to 0.4505) | 0.6704 | whole no (4.4), two-turn no (-1.9)
+  nonperiodic | Prevotella copri_K | 60 | 22.08 (twice_one_turn; scan z two-turn 0.8, one-turn 2.7) | 105683 | 50.11 | 0.0803 (-0.3420 to 0.4736) | -0.6235 (-1.0627 to -0.2418) | 0.0554 (-0.5218 to 0.5906) | 0.6912 | whole yes (6.8), two-turn no (-3.1)
+genomes per periodic species: 9 to 60; silent SNPs in all: 1453842; period from the two-turn peak in 16 of 17
+periodic species whose own control interval leaves out zero: 3 of 17 (Porphyromonas pasteri, Prevotella oris, UBA6398 sp963660485)
+two-turn wave, split-half z below 5: Prevotella melaninogenica -3.6, Prevotella melaninogenica_B -0.5, Porphyromonas pasteri 0.6, Prevotella intermedia 3.3, Prevotella phocaeensis 3.8, Prevotella nigrescens 4.2, Prevotella pallens 4.3
+pooled slopes, periodic species (as worded / frequency-weighted):
+  silent, adjusted, whole: 0.42 (0.37 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / 0.70 (0.64 to 0.75) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62]
+  silent, adjusted, control_whole: -0.00 (-0.02 to 0.01) [17 species, 0 left out, 2 clearly positive, 1 clearly negative, median % better 49.99, median top value 0.62] / 0.00 (-0.02 to 0.03) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62]
+  silent, adjusted, two_turn: 0.50 (0.42 to 0.59) [10 species, 7 left out, 8 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.60] / 0.80 (0.68 to 0.92) [10 species, 7 left out, 8 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.60]
+  silent, adjusted, control_two_turn: 0.03 (-0.04 to 0.10) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.06, median top value 0.60] / 0.09 (-0.01 to 0.19) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.06, median top value 0.60]
+  silent, adjusted, one_turn: 0.41 (0.36 to 0.46) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62] / 0.68 (0.63 to 0.74) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62]
+  silent, adjusted, control_one_turn: -0.00 (-0.01 to 0.01) [17 species, 0 left out, 2 clearly positive, 0 clearly negative, median % better 50.03, median top value 0.62] / 0.00 (-0.02 to 0.02) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.03, median top value 0.62]
+  silent, plain, whole: 0.42 (0.37 to 0.48) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / 0.72 (0.66 to 0.78) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62]
+  silent, plain, control_whole: -0.00 (-0.02 to 0.01) [17 species, 0 left out, 2 clearly positive, 1 clearly negative, median % better 49.99, median top value 0.62] / -0.00 (-0.02 to 0.02) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62]
+  silent, plain, two_turn: 0.51 (0.42 to 0.60) [10 species, 7 left out, 8 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.60] / 0.82 (0.69 to 0.95) [10 species, 7 left out, 8 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.60]
+  silent, plain, control_two_turn: 0.03 (-0.04 to 0.11) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.06, median top value 0.60] / 0.09 (-0.01 to 0.20) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.06, median top value 0.60]
+  silent, plain, one_turn: 0.42 (0.36 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62] / 0.70 (0.65 to 0.76) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62]
+  silent, plain, control_one_turn: -0.00 (-0.02 to 0.01) [17 species, 0 left out, 1 clearly positive, 1 clearly negative, median % better 50.03, median top value 0.62] / 0.00 (-0.02 to 0.02) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.03, median top value 0.62]
+  intergenic, adjusted, whole: 0.46 (0.39 to 0.53) [17 species, 0 left out, 15 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62] / 0.77 (0.67 to 0.87) [17 species, 0 left out, 16 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62]
+  intergenic, adjusted, control_whole: -0.01 (-0.05 to 0.03) [17 species, 0 left out, 0 clearly positive, 1 clearly negative, median % better 50.01, median top value 0.62] / 0.01 (-0.05 to 0.07) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 50.01, median top value 0.62]
+  intergenic, adjusted, two_turn: 0.38 (0.24 to 0.52) [11 species, 6 left out, 6 clearly positive, 0 clearly negative, median % better 50.75, median top value 0.62] / 0.61 (0.40 to 0.82) [11 species, 6 left out, 8 clearly positive, 0 clearly negative, median % better 50.75, median top value 0.62]
+  intergenic, adjusted, control_two_turn: -0.01 (-0.12 to 0.11) [11 species, 6 left out, 0 clearly positive, 0 clearly negative, median % better 49.86, median top value 0.62] / -0.03 (-0.21 to 0.15) [11 species, 6 left out, 0 clearly positive, 0 clearly negative, median % better 49.86, median top value 0.62]
+  intergenic, adjusted, one_turn: 0.47 (0.40 to 0.54) [17 species, 0 left out, 14 clearly positive, 0 clearly negative, median % better 51.70, median top value 0.62] / 0.78 (0.68 to 0.89) [17 species, 0 left out, 15 clearly positive, 0 clearly negative, median % better 51.70, median top value 0.62]
+  intergenic, adjusted, control_one_turn: 0.00 (-0.05 to 0.05) [17 species, 0 left out, 1 clearly positive, 1 clearly negative, median % better 50.07, median top value 0.62] / 0.02 (-0.05 to 0.09) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 50.07, median top value 0.62]
+  intergenic, plain, whole: 0.42 (0.36 to 0.48) [17 species, 0 left out, 15 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62] / 0.70 (0.61 to 0.79) [17 species, 0 left out, 16 clearly positive, 0 clearly negative, median % better 51.87, median top value 0.62]
+  intergenic, plain, control_whole: -0.00 (-0.04 to 0.03) [17 species, 0 left out, 0 clearly positive, 1 clearly negative, median % better 50.01, median top value 0.62] / 0.01 (-0.04 to 0.06) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 50.01, median top value 0.62]
+  intergenic, plain, two_turn: 0.34 (0.22 to 0.46) [11 species, 6 left out, 8 clearly positive, 0 clearly negative, median % better 50.75, median top value 0.62] / 0.53 (0.36 to 0.70) [11 species, 6 left out, 8 clearly positive, 0 clearly negative, median % better 50.75, median top value 0.62]
+  intergenic, plain, control_two_turn: 0.00 (-0.09 to 0.10) [11 species, 6 left out, 0 clearly positive, 0 clearly negative, median % better 49.86, median top value 0.62] / -0.01 (-0.16 to 0.13) [11 species, 6 left out, 0 clearly positive, 0 clearly negative, median % better 49.86, median top value 0.62]
+  intergenic, plain, one_turn: 0.43 (0.37 to 0.49) [17 species, 0 left out, 14 clearly positive, 0 clearly negative, median % better 51.70, median top value 0.62] / 0.72 (0.63 to 0.80) [17 species, 0 left out, 15 clearly positive, 0 clearly negative, median % better 51.70, median top value 0.62]
+  intergenic, plain, control_one_turn: 0.00 (-0.04 to 0.05) [17 species, 0 left out, 1 clearly positive, 1 clearly negative, median % better 50.07, median top value 0.62] / 0.02 (-0.04 to 0.09) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 50.07, median top value 0.62]
+  fourfold silent, plain, whole: 0.42 (0.37 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.20, median top value 0.62] / 0.72 (0.66 to 0.78) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.20, median top value 0.62]
+  fourfold silent, plain, control_whole: 0.01 (-0.01 to 0.02) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62] / 0.01 (-0.02 to 0.03) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62]
+  fourfold silent, plain, two_turn: 0.57 (0.46 to 0.67) [10 species, 7 left out, 8 clearly positive, 0 clearly negative, median % better 50.52, median top value 0.60] / 0.91 (0.70 to 1.11) [10 species, 7 left out, 7 clearly positive, 0 clearly negative, median % better 50.52, median top value 0.60]
+  fourfold silent, plain, control_two_turn: 0.05 (-0.03 to 0.14) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.12, median top value 0.60] / 0.11 (-0.02 to 0.24) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.12, median top value 0.60]
+  fourfold silent, plain, one_turn: 0.40 (0.35 to 0.46) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.12, median top value 0.62] / 0.70 (0.64 to 0.76) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.12, median top value 0.62]
+  fourfold silent, plain, control_one_turn: 0.01 (-0.01 to 0.02) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.00, median top value 0.62] / 0.01 (-0.02 to 0.03) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.00, median top value 0.62]
+  silent A/T and C/G SNPs, plain, whole: 0.44 (0.38 to 0.50) [17 species, 0 left out, 10 clearly positive, 0 clearly negative, median % better 50.94, median top value 0.61] / 0.74 (0.62 to 0.86) [17 species, 0 left out, 9 clearly positive, 0 clearly negative, median % better 50.94, median top value 0.61]
+  silent A/T and C/G SNPs, plain, control_whole: 0.02 (-0.06 to 0.09) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.87, median top value 0.61] / -0.02 (-0.13 to 0.10) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.87, median top value 0.61]
+  silent A/T and C/G SNPs, plain, two_turn: 0.58 (0.34 to 0.83) [10 species, 7 left out, 4 clearly positive, 0 clearly negative, median % better 51.09, median top value 0.58] / 0.98 (0.67 to 1.30) [10 species, 7 left out, 5 clearly positive, 0 clearly negative, median % better 51.09, median top value 0.58]
+  silent A/T and C/G SNPs, plain, control_two_turn: -0.02 (-0.15 to 0.12) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.16, median top value 0.58] / 0.02 (-0.17 to 0.21) [10 species, 7 left out, 0 clearly positive, 0 clearly negative, median % better 50.16, median top value 0.58]
+  silent A/T and C/G SNPs, plain, one_turn: 0.38 (0.30 to 0.47) [17 species, 0 left out, 8 clearly positive, 0 clearly negative, median % better 51.03, median top value 0.61] / 0.66 (0.50 to 0.81) [17 species, 0 left out, 8 clearly positive, 0 clearly negative, median % better 51.03, median top value 0.61]
+  silent A/T and C/G SNPs, plain, control_one_turn: 0.00 (-0.08 to 0.08) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.69, median top value 0.61] / -0.06 (-0.20 to 0.09) [17 species, 0 left out, 1 clearly positive, 1 clearly negative, median % better 49.69, median top value 0.61]
+by frequency of the major allele (silent, plain, as worded; whole / control):
+  major_50_70: 0.11 (0.07 to 0.16) [17 species, 0 left out, 9 clearly positive, 0 clearly negative, median % better 50.54, median top value 0.21] / -0.01 (-0.04 to 0.01) [17 species, 0 left out, 0 clearly positive, 2 clearly negative, median % better 49.95, median top value 0.21]
+  major_70_85: 0.34 (0.29 to 0.39) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.72, median top value 0.57] / -0.01 (-0.03 to 0.02) [17 species, 0 left out, 1 clearly positive, 1 clearly negative, median % better 49.96, median top value 0.57]
+  major_85_100: 0.64 (0.59 to 0.69) [16 species, 0 left out, 16 clearly positive, 0 clearly negative, median % better 53.04, median top value 0.83] / 0.01 (-0.01 to 0.02) [16 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.02, median top value 0.83]
+variants (silent, adjusted, whole; as worded / frequency-weighted / control as worded):
+  main: 0.42 (0.37 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / 0.70 (0.64 to 0.75) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / -0.00 (-0.02 to 0.01) [17 species, 0 left out, 2 clearly positive, 1 clearly negative, median % better 49.99, median top value 0.62]
+  flank_80: 0.42 (0.36 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.51, median top value 0.62] / 0.70 (0.64 to 0.76) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.51, median top value 0.62] / 0.00 (-0.02 to 0.02) [17 species, 0 left out, 2 clearly positive, 0 clearly negative, median % better 49.97, median top value 0.62]
+  flank_300: 0.41 (0.36 to 0.46) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.18, median top value 0.62] / 0.69 (0.64 to 0.74) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.18, median top value 0.62] / 0.00 (-0.01 to 0.01) [17 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62]
+  called_90: 0.42 (0.37 to 0.48) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.26, median top value 0.64] / 0.69 (0.64 to 0.75) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 52.26, median top value 0.64] / -0.00 (-0.02 to 0.02) [17 species, 0 left out, 2 clearly positive, 1 clearly negative, median % better 50.01, median top value 0.64]
+  dereplicated: 0.41 (0.37 to 0.46) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.88, median top value 0.60] / 0.70 (0.65 to 0.75) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.88, median top value 0.60] / 0.00 (-0.02 to 0.02) [17 species, 0 left out, 2 clearly positive, 1 clearly negative, median % better 50.02, median top value 0.60]
+  isolated: 0.38 (0.32 to 0.45) [17 species, 0 left out, 15 clearly positive, 0 clearly negative, median % better 51.64, median top value 0.64] / 0.67 (0.61 to 0.74) [17 species, 0 left out, 16 clearly positive, 0 clearly negative, median % better 51.64, median top value 0.64] / 0.01 (-0.02 to 0.04) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 50.02, median top value 0.64]
+  calib_by_pair: 0.42 (0.36 to 0.47) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / 0.71 (0.65 to 0.77) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.93, median top value 0.62] / -0.00 (-0.02 to 0.01) [17 species, 0 left out, 2 clearly positive, 0 clearly negative, median % better 49.99, median top value 0.62]
+  split_half: 0.41 (0.36 to 0.46) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.80, median top value 0.62] / 0.69 (0.63 to 0.75) [17 species, 0 left out, 17 clearly positive, 0 clearly negative, median % better 51.80, median top value 0.62] / -0.01 (-0.02 to 0.01) [17 species, 0 left out, 0 clearly positive, 0 clearly negative, median % better 49.92, median top value 0.62]
+  wrong_period_17: 0.12 (-0.17 to 0.41) [2 species, 15 left out, 0 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.54] / 0.31 (-0.09 to 0.71) [2 species, 15 left out, 0 clearly positive, 0 clearly negative, median % better 50.45, median top value 0.54] / 0.23 (-0.08 to 0.53) [2 species, 15 left out, 0 clearly positive, 0 clearly negative, median % better 50.13, median top value 0.54]
+  wrong_period_26: 0.20 (-0.03 to 0.42) [8 species, 9 left out, 1 clearly positive, 0 clearly negative, median % better 50.31, median top value 0.64] / 0.44 (0.08 to 0.81) [8 species, 9 left out, 2 clearly positive, 0 clearly negative, median % better 50.31, median top value 0.64] / 0.06 (-0.12 to 0.24) [8 species, 9 left out, 0 clearly positive, 0 clearly negative, median % better 50.09, median top value 0.64]
+nonperiodic species (silent, adjusted, as worded): whole 0.40 (0.06 to 0.74) [3 species, 1 left out, 1 clearly positive, 0 clearly negative, median % better 50.27, median top value 0.68]; one-turn 0.26 (-0.11 to 0.63) [4 species, 0 left out, 1 clearly positive, 0 clearly negative, median % better 50.37, median top value 0.68]; two-turn no usable species (4 left out)
+the page's criterion (pooled slope, silent, adjusted, whole pattern, at least 0.45):
+  major_allele, periodic_17: 0.4169 (0.3666 to 0.4671), 17 species, met: no
+  major_allele, periodic_se_below_0.3: 0.4169 (0.3666 to 0.4671), 17 species, met: no
+  frequency_weighted, periodic_17: 0.6960 (0.6406 to 0.7514), 17 species, met: yes
+  frequency_weighted, periodic_se_below_0.3: 0.6960 (0.6406 to 0.7514), 17 species, met: yes
+known-answer control, periodic species (as worded / frequency-weighted; median % better):
+  old_letter_follows, silent, adjusted, whole: 0.51 (0.47 to 0.55) / 0.91 (0.87 to 0.95); 52.50%; median top value 0.58
+  old_letter_follows, silent, adjusted, control_whole: 0.00 (-0.01 to 0.02) / 0.01 (-0.02 to 0.04); 50.05%; median top value 0.58
+  old_letter_follows, silent, adjusted, two_turn: 0.52 (0.41 to 0.64) / 0.85 (0.68 to 1.03); 50.34%; median top value 0.58
+  old_letter_follows, silent, adjusted, one_turn: 0.51 (0.47 to 0.55) / 0.91 (0.87 to 0.95); 52.49%; median top value 0.58
+  old_letter_follows, intergenic, adjusted, whole: 0.52 (0.48 to 0.57) / 0.94 (0.86 to 1.03); 51.77%; median top value 0.58
+  old_letter_follows, intergenic, adjusted, control_whole: 0.02 (-0.03 to 0.06) / 0.04 (-0.03 to 0.10); 50.03%; median top value 0.58
+  old_letter_follows, intergenic, adjusted, two_turn: 0.51 (0.35 to 0.67) / 0.92 (0.67 to 1.17); 50.19%; median top value 0.58
+  old_letter_follows, intergenic, adjusted, one_turn: 0.53 (0.48 to 0.58) / 0.96 (0.87 to 1.05); 51.64%; median top value 0.58
+  no_relation, silent, adjusted, whole: -0.02 (-0.04 to 0.01) / -0.03 (-0.07 to 0.01); 49.93%; median top value 0.58
+  no_relation, silent, adjusted, control_whole: -0.00 (-0.02 to 0.01) / 0.00 (-0.03 to 0.03); 49.90%; median top value 0.58
+  no_relation, silent, adjusted, two_turn: 0.10 (-0.02 to 0.21) / 0.10 (-0.07 to 0.28); 49.96%; median top value 0.58
+  no_relation, silent, adjusted, one_turn: -0.01 (-0.04 to 0.01) / -0.02 (-0.05 to 0.02); 49.90%; median top value 0.58
+  no_relation, intergenic, adjusted, whole: -0.02 (-0.06 to 0.03) / -0.02 (-0.09 to 0.04); 49.92%; median top value 0.58
+  no_relation, intergenic, adjusted, control_whole: -0.01 (-0.06 to 0.03) / -0.02 (-0.10 to 0.06); 50.03%; median top value 0.58
+  no_relation, intergenic, adjusted, two_turn: -0.05 (-0.22 to 0.11) / -0.09 (-0.34 to 0.17); 50.04%; median top value 0.58
+  no_relation, intergenic, adjusted, one_turn: -0.02 (-0.06 to 0.02) / -0.03 (-0.09 to 0.04); 49.92%; median top value 0.58
+known-answer control by frequency of the major allele (silent, plain, as worded, whole):
+  major_50_70, old_letter_follows: 0.20 (0.15 to 0.25) [17 species]
+  major_50_70, no_relation: -0.01 (-0.06 to 0.03) [17 species]
+  major_70_85, old_letter_follows: 0.52 (0.47 to 0.58) [17 species]
+  major_70_85, no_relation: 0.01 (-0.03 to 0.04) [17 species]
+  major_85_100, old_letter_follows: 0.80 (0.77 to 0.83) [16 species]
+  major_85_100, no_relation: -0.02 (-0.05 to 0.01) [16 species]
+
+PART 3: outgroup tests (new letters that improve the fit against new letters that worsen it)
+outgroups used (share of the reference lined up, share of lined-up letters that differ):
+  Alloprevotella tannerae: GCF_015259125.1 (Alloprevotella tannerae_A, 0.71, 0.045); GCA_015259305.1 (Alloprevotella tannerae_B, 0.61, 0.051)
+  Prevotella intermedia: GCF_000613945.1 (Prevotella falsenii, 0.64, 0.075); GCF_031191185.1 (Prevotella nigrescens, 0.35, 0.076)
+  Prevotella jejuni: GCF_018127925.1 (Prevotella melaninogenica_C, 0.34, 0.083); GCF_000144405.1 (Prevotella melaninogenica, 0.34, 0.083); also lined up: GCF_013267595.1, GCF_018127965.1
+  Prevotella melaninogenica: GCF_018127965.1 (Prevotella melaninogenica_B, 0.74, 0.036); GCF_013267595.1 (Prevotella melaninogenica_D, 0.73, 0.034); also lined up: GCF_018127925.1
+  Prevotella melaninogenica_B: GCF_013267595.1 (Prevotella melaninogenica_D, 0.77, 0.037); GCF_018127925.1 (Prevotella melaninogenica_C, 0.74, 0.037); also lined up: GCF_000144405.1
+  Prevotella nanceiensis: GCF_000163055.2 (Prevotella sp000163055, 0.66, 0.066); GCA_052173735.1 (Prevotella sp052173735, 0.63, 0.069)
+  Prevotella sp963644035: GCA_963586715.1 (Prevotella sp963586715, 0.64, 0.097); GCA_963661195.1 (Prevotella sp963661195, 0.63, 0.097)
+  UBA6398 sp963660485: GCA_963626585.1 (UBA6398 sp963626585, 0.87, 0.054); GCA_963644855.1 (UBA6398 sp963644855, 0.60, 0.103)
+  lined-up share of the outgroups used: 0.34 to 0.87
+per species, main variant: genomes | fourfold SNPs | polarised | fixed differences | share of SNPs at which the two outgroups disagree | measured error share | share of fixed differences directed correctly under a constant rate
+  Alloprevotella tannerae: 27 | 45473 | 22822 | 2954 | 0.27 | 0.012 | 1.00
+  Prevotella intermedia: 60 | 63833 | 15081 | 1149 | 0.30 | 0.014 | 1.00
+  Prevotella jejuni: 27 | 55042 | 17920 | 10349 | 0.17 | 0.075 | 0.62
+  Prevotella melaninogenica: 60 | 76837 | 49760 | 172 | 0.24 | 0.001 | 1.00
+  Prevotella melaninogenica_B: 19 | 56232 | 32674 | 303 | 0.30 | 0.001 | 1.00
+  Prevotella nanceiensis: 35 | 47802 | 21118 | 6218 | 0.18 | 0.036 | 0.98
+  Prevotella sp963644035: 34 | 32589 | 10571 | 28415 | 0.14 | 0.095 | 0.73
+  UBA6398 sp963660485: 31 | 16133 | 4803 | 6833 | 0.29 | 0.027 | 1.00
+  totals: 393941 fourfold SNPs, 174749 polarised, 56393 fixed differences
+pooled over the species, main variant, whole:
+  frequency difference: 0.029 (0.014 to 0.044); above zero in 8, clearly in 7, clearly below in 0 of 8
+  frequency difference, all SNPs: 0.019 (0.009 to 0.029); above zero in 8, clearly in 7, clearly below in 0 of 8
+  selection slope: 1.51 (1.18 to 1.83); above zero in 8, clearly in 7, clearly below in 0 of 8
+    slope_no_error: 1.61 (1.26 to 1.97); above zero in 8, clearly in 7, clearly below in 0 of 8
+    slope_error_doubled: 1.39 (1.05 to 1.72); above zero in 8, clearly in 6, clearly below in 0 of 8
+    slope_error_disagreement: 1.36 (0.94 to 1.77); above zero in 8, clearly in 6, clearly below in 0 of 8
+    slope_error_10pct: 1.12 (0.56 to 1.67); above zero in 7, clearly in 4, clearly below in 0 of 8
+    slope_error_25pct: 1.28 (0.55 to 2.01); above zero in 5, clearly in 3, clearly below in 0 of 8
+  McDonald-Kreitman ratio: 1.19 (1.11 to 1.28); above zero in 8, clearly in 6, clearly below in 0 of 8
+pooled over the species, main variant, control_whole:
+  frequency difference: -0.000 (-0.003 to 0.003); above zero in 3, clearly in 0, clearly below in 0 of 8
+  frequency difference, all SNPs: 0.001 (-0.001 to 0.003); above zero in 4, clearly in 0, clearly below in 0 of 8
+  selection slope: 0.00 (-0.17 to 0.17); above zero in 3, clearly in 0, clearly below in 1 of 8
+    slope_no_error: 0.01 (-0.16 to 0.18); above zero in 3, clearly in 0, clearly below in 1 of 8
+    slope_error_doubled: -0.00 (-0.17 to 0.16); above zero in 3, clearly in 0, clearly below in 1 of 8
+    slope_error_disagreement: -0.00 (-0.20 to 0.19); above zero in 4, clearly in 0, clearly below in 1 of 8
+    slope_error_10pct: -0.01 (-0.28 to 0.25); above zero in 4, clearly in 0, clearly below in 1 of 8
+    slope_error_25pct: -0.05 (-0.36 to 0.26); above zero in 4, clearly in 0, clearly below in 0 of 8
+  McDonald-Kreitman ratio: 1.00 (0.98 to 1.03); above zero in 5, clearly in 0, clearly below in 0 of 8
+per species, main variant, whole | control: frequency difference; slope; McDonald-Kreitman ratio
+  Alloprevotella tannerae: 0.012 (0.004 to 0.019); 1.54 (0.79 to 2.26); 1.13 (1.05 to 1.21) | -0.002 (-0.012 to 0.006); -0.88 (-1.80 to -0.02); 1.00 (0.93 to 1.08)
+  Prevotella intermedia: 0.022 (0.011 to 0.033); 1.09 (0.48 to 1.76); 1.13 (1.00 to 1.28) | -0.003 (-0.014 to 0.007); -0.05 (-0.68 to 0.52); 0.92 (0.81 to 1.06)
+  Prevotella jejuni: 0.048 (0.036 to 0.058); 2.03 (1.59 to 2.50); 1.23 (1.16 to 1.30) | -0.001 (-0.013 to 0.010); -0.01 (-0.46 to 0.42); 1.01 (0.97 to 1.05)
+  Prevotella melaninogenica: 0.009 (0.003 to 0.015); 0.79 (0.24 to 1.31); 1.16 (0.87 to 1.60) | -0.003 (-0.009 to 0.002); -0.18 (-0.72 to 0.30); 0.94 (0.73 to 1.29)
+  Prevotella melaninogenica_B: 0.020 (0.013 to 0.026); 1.71 (1.17 to 2.25); 1.27 (1.05 to 1.52) | 0.003 (-0.003 to 0.009); 0.21 (-0.34 to 0.74); 1.00 (0.78 to 1.27)
+  Prevotella nanceiensis: 0.077 (0.066 to 0.088); 1.76 (1.53 to 1.96); 1.40 (1.31 to 1.51) | 0.005 (-0.003 to 0.013); 0.06 (-0.13 to 0.26); 1.02 (0.97 to 1.07)
+  Prevotella sp963644035: 0.030 (0.017 to 0.045); 1.73 (0.66 to 2.90); 1.10 (1.05 to 1.16) | 0.009 (-0.005 to 0.022); 0.69 (-0.32 to 1.70); 1.02 (0.98 to 1.06)
+  UBA6398 sp963660485: 0.012 (-0.009 to 0.034); 0.71 (-0.73 to 2.27); 1.11 (1.01 to 1.22) | -0.011 (-0.029 to 0.005); -0.54 (-1.82 to 0.63); 0.95 (0.88 to 1.03)
+  ranges: frequency difference 0.009 to 0.077; McDonald-Kreitman ratio 1.10 to 1.40; control slope -0.88 to 0.69
+variants (pooled, whole | control): frequency difference; slope; McDonald-Kreitman ratio [species]
+  changes_at_cg: 0.021; 1.93; 1.10 | -0.001; 0.09; 1.01 [8]
+  changes_to_at: 0.022; 1.10; 1.23 | 0.002; -0.01; 0.98 [8]
+  changes_to_gc: 0.028; 1.54; 1.23 | -0.002; -0.19; 1.01 [8]
+  dereplicated: 0.028; 1.50; 1.18 | 0.000; 0.00; 1.00 [8]
+  first_outgroup_only: 0.032; 1.49; 1.19 | -0.000; 0.00; 1.02 [8]
+  main: 0.029; 1.51; 1.19 | -0.000; 0.00; 1.00 [8]
+  next_outgroups: 0.023; 1.51; 1.24 | 0.001; 0.05; 1.01 [3]
+  no_codon_check: 0.029; 1.47; 1.19 | -0.000; -0.02; 1.01 [8]
+  second_outgroup_only: 0.034; 1.60; 1.20 | 0.000; 0.01; 1.00 [8]
+  silent: 0.024; 1.33; 1.17 | 0.002; 0.05; 1.00 [8]
+  with_singletons: 0.032; 1.54; 1.21 | -0.000; -0.03; 1.01 [8]
+the page's thresholds:
+  whole: pooled slope, lower confidence limit above 0.2: yes (1.5055, 1.1783 to 1.8327, 8 species)
+  whole: species with a frequency difference above zero: 8 of 8
+  whole: species with a frequency difference above 0.05: 1 of 8
+  whole: species with a McDonald-Kreitman ratio above 1.5: 0 of 8
+  whole: species meeting either: 1 of 8
+  control_whole: pooled slope, lower confidence limit above 0.2: no (0.0029, -0.1665 to 0.1724, 8 species)
+  control_whole: species with a frequency difference above zero: 3 of 8
+  control_whole: species with a frequency difference above 0.05: 0 of 8
+  control_whole: species with a McDonald-Kreitman ratio above 1.5: 0 of 8
+  control_whole: species meeting either: 0 of 8
+known-answer control (made-up changes in the real genomes), pooled, whole | control:
+  decay, frequency difference: -0.004 (-0.008 to -0.000); above zero in 3, clearly in 0, clearly below in 2 of 8 | 0.001 (-0.004 to 0.006); above zero in 5, clearly in 1, clearly below in 0 of 8
+  decay, slope: -0.56 (-1.03 to -0.08); above zero in 1, clearly in 0, clearly below in 1 of 8 | 0.12 (-0.12 to 0.36); above zero in 5, clearly in 0, clearly below in 0 of 8
+  decay, slope with no allowance for wrong calls: -0.20 (-0.42 to 0.02); above zero in 4, clearly in 0, clearly below in 1 of 8 | 0.11 (-0.11 to 0.33); above zero in 5, clearly in 0, clearly below in 0 of 8
+  decay, slope with the allowance from outgroup disagreement: -0.56 (-1.03 to -0.08); above zero in 1, clearly in 0, clearly below in 1 of 8 | 0.12 (-0.12 to 0.36); above zero in 5, clearly in 0, clearly below in 0 of 8
+  decay, slope with an allowance of at least 25%: -4.01 (-4.92 to -3.09); above zero in 0, clearly in 0, clearly below in 7 of 8 | 0.16 (-0.52 to 0.83); above zero in 4, clearly in 1, clearly below in 0 of 8
+  decay, McDonald-Kreitman ratio: 1.01 (0.98 to 1.03); above zero in 4, clearly in 0, clearly below in 0 of 8 | 0.97 (0.95 to 1.00); above zero in 0, clearly in 0, clearly below in 1 of 8
+  decay_outgroups_changed, frequency difference: 0.003 (-0.003 to 0.010); above zero in 5, clearly in 2, clearly below in 0 of 8 | -0.002 (-0.007 to 0.003); above zero in 2, clearly in 0, clearly below in 0 of 8
+  decay_outgroups_changed, slope: -0.16 (-0.40 to 0.09); above zero in 3, clearly in 0, clearly below in 0 of 8 | -0.16 (-0.57 to 0.24); above zero in 2, clearly in 1, clearly below in 0 of 8
+  decay_outgroups_changed, slope with no allowance for wrong calls: 0.20 (-0.19 to 0.59); above zero in 4, clearly in 2, clearly below in 0 of 8 | -0.13 (-0.51 to 0.25); above zero in 2, clearly in 1, clearly below in 0 of 8
+  decay_outgroups_changed, slope with the allowance from outgroup disagreement: -0.16 (-0.40 to 0.09); above zero in 3, clearly in 0, clearly below in 0 of 8 | -0.16 (-0.57 to 0.24); above zero in 2, clearly in 1, clearly below in 0 of 8
+  decay_outgroups_changed, slope with an allowance of at least 25%: -2.81 (-3.33 to -2.28); above zero in 0, clearly in 0, clearly below in 5 of 8 | -0.43 (-1.00 to 0.13); above zero in 2, clearly in 0, clearly below in 2 of 8
+  decay_outgroups_changed, McDonald-Kreitman ratio: 1.15 (1.06 to 1.24); above zero in 8, clearly in 6, clearly below in 0 of 8 | 0.98 (0.95 to 1.01); above zero in 3, clearly in 0, clearly below in 1 of 8
+  decay_outgroups_noisy, frequency difference: 0.008 (0.004 to 0.013); above zero in 7, clearly in 2, clearly below in 0 of 8 | 0.006 (0.001 to 0.010); above zero in 6, clearly in 0, clearly below in 0 of 8
+  decay_outgroups_noisy, slope: 0.37 (-0.25 to 0.98); above zero in 5, clearly in 2, clearly below in 0 of 8 | 0.36 (0.06 to 0.66); above zero in 7, clearly in 1, clearly below in 0 of 8
+  decay_outgroups_noisy, slope with no allowance for wrong calls: 0.63 (0.19 to 1.08); above zero in 7, clearly in 2, clearly below in 0 of 8 | 0.29 (0.01 to 0.57); above zero in 7, clearly in 1, clearly below in 0 of 8
+  decay_outgroups_noisy, slope with the allowance from outgroup disagreement: 0.16 (-0.41 to 0.73); above zero in 3, clearly in 1, clearly below in 0 of 8 | 0.36 (0.05 to 0.67); above zero in 7, clearly in 0, clearly below in 0 of 8
+  decay_outgroups_noisy, slope with an allowance of at least 25%: -2.50 (-3.09 to -1.91); above zero in 1, clearly in 0, clearly below in 6 of 8 | 0.79 (0.23 to 1.34); above zero in 8, clearly in 0, clearly below in 0 of 8
+  decay_outgroups_noisy, McDonald-Kreitman ratio: 0.99 (0.96 to 1.01); above zero in 2, clearly in 0, clearly below in 0 of 8 | 0.99 (0.96 to 1.02); above zero in 5, clearly in 0, clearly below in 0 of 8
+  decay_snps_shared, frequency difference: 0.008 (0.003 to 0.013); above zero in 8, clearly in 2, clearly below in 0 of 8 | -0.001 (-0.005 to 0.002); above zero in 3, clearly in 0, clearly below in 0 of 8
+  decay_snps_shared, slope: 0.42 (-0.40 to 1.25); above zero in 5, clearly in 2, clearly below in 1 of 8 | -0.02 (-0.37 to 0.32); above zero in 4, clearly in 0, clearly below in 0 of 8
+  decay_snps_shared, slope with no allowance for wrong calls: 0.77 (0.20 to 1.34); above zero in 7, clearly in 2, clearly below in 0 of 8 | 0.01 (-0.30 to 0.31); above zero in 4, clearly in 0, clearly below in 0 of 8
+  decay_snps_shared, slope with the allowance from outgroup disagreement: 0.16 (-0.66 to 0.99); above zero in 4, clearly in 1, clearly below in 1 of 8 | -0.03 (-0.40 to 0.34); above zero in 4, clearly in 0, clearly below in 0 of 8
+  decay_snps_shared, slope with an allowance of at least 25%: -0.34 (-1.22 to 0.54); above zero in 3, clearly in 0, clearly below in 2 of 8 | -0.11 (-0.69 to 0.47); above zero in 4, clearly in 0, clearly below in 1 of 8
+  decay_snps_shared, McDonald-Kreitman ratio: 0.97 (0.95 to 1.00); above zero in 1, clearly in 0, clearly below in 0 of 8 | 0.99 (0.96 to 1.02); above zero in 2, clearly in 0, clearly below in 0 of 8
+  selection, frequency difference: 0.015 (0.007 to 0.022); above zero in 8, clearly in 5, clearly below in 0 of 8 | 0.002 (-0.001 to 0.006); above zero in 6, clearly in 0, clearly below in 0 of 8
+  selection, slope: 0.66 (0.45 to 0.88); above zero in 8, clearly in 4, clearly below in 0 of 8 | 0.07 (-0.15 to 0.30); above zero in 6, clearly in 0, clearly below in 0 of 8
+  selection, slope with no allowance for wrong calls: 0.88 (0.64 to 1.13); above zero in 8, clearly in 5, clearly below in 0 of 8 | 0.06 (-0.14 to 0.26); above zero in 5, clearly in 0, clearly below in 0 of 8
+  selection, slope with the allowance from outgroup disagreement: 0.66 (0.45 to 0.88); above zero in 8, clearly in 4, clearly below in 0 of 8 | 0.07 (-0.15 to 0.30); above zero in 6, clearly in 0, clearly below in 0 of 8
+  selection, slope with an allowance of at least 25%: -0.55 (-1.08 to -0.02); above zero in 2, clearly in 0, clearly below in 1 of 8 | 0.16 (-0.32 to 0.65); above zero in 5, clearly in 0, clearly below in 0 of 8
+  selection, McDonald-Kreitman ratio: 1.13 (1.04 to 1.23); above zero in 7, clearly in 4, clearly below in 0 of 8 | 0.98 (0.95 to 1.02); above zero in 4, clearly in 0, clearly below in 2 of 8
+one outgroup instead of two (whole pattern): frequency difference; slope with no allowance
+  real: main: 0.029 (0.014 to 0.044); 1.61 (1.26 to 1.97) | first_outgroup_only: 0.032 (0.019 to 0.045); 1.64 (1.32 to 1.97)
+  decay_outgroups_noisy: main: 0.008 (0.004 to 0.013); 0.63 (0.19 to 1.08) | first_outgroup_only: 0.020 (0.015 to 0.024); 1.16 (0.95 to 1.37)
+  decay_snps_shared: main: 0.008 (0.003 to 0.013); 0.77 (0.20 to 1.34) | first_outgroup_only: 0.017 (0.011 to 0.023); 1.27 (0.86 to 1.69)
+  decay: polarised SNPs 100535, fixed differences 72638, outgroups disagree at 0.00 to 0.00 of SNPs
+  decay_outgroups_changed: polarised SNPs 101234, fixed differences 70160, outgroups disagree at 0.00 to 0.00 of SNPs
+  decay_outgroups_noisy: polarised SNPs 72515, fixed differences 71225, outgroups disagree at 0.14 to 0.30 of SNPs
+  decay_snps_shared: polarised SNPs 74827, fixed differences 71835, outgroups disagree at 0.14 to 0.31 of SNPs
+  selection: polarised SNPs 100032, fixed differences 72621, outgroups disagree at 0.00 to 0.00 of SNPs
+section 2's slope when selection is known to act (scenario selection; as worded / frequency-weighted):
+  silent, adjusted, whole: 0.55 (0.51 to 0.59) / 0.93 (0.88 to 0.98) [8 species]
+  silent, adjusted, control_whole: 0.03 (-0.02 to 0.07) / 0.02 (-0.03 to 0.08) [8 species]
+  silent, plain, whole: 0.56 (0.52 to 0.61) / 0.96 (0.90 to 1.01) [8 species]
+  silent, plain, control_whole: 0.03 (-0.02 to 0.07) / 0.02 (-0.04 to 0.08) [8 species]
+  fourfold, plain, whole: 0.53 (0.46 to 0.60) / 0.90 (0.81 to 0.98) [8 species]
+  fourfold, plain, control_whole: 0.03 (-0.01 to 0.08) / 0.05 (-0.01 to 0.12) [8 species]
+  real genomes, the same 8 species, silent, adjusted, whole, major_allele: 0.46 (0.40 to 0.52)
+  real genomes, the same 8 species, silent, adjusted, whole, frequency_weighted: 0.76 (0.68 to 0.85)
+  decay control of section 2, the same 8 species, major_allele: 0.49 (0.44 to 0.53)
+  decay control of section 2, the same 8 species, frequency_weighted: 0.86 (0.82 to 0.90)
