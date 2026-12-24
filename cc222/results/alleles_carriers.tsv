@@ -1,0 +1,5 @@
+set	gene	genomes_with_a_main_call_in_the_gene	of_them_gene_whole_once_the_insert_is_cut_out	of_those_with_a_stop_codon	of_them_with_a_second_whole_copy	other_genomes_with_a_whole_copy	whole_copies_in_all	whole_copies_with_a_stop_codon	insert_letters_of_the_cut_alleles
+infA	g0475	69	10	1	0	1941	1947	0	47:5,50:3,53:2
+infA_core	g0475	69	64	1	0	7277	7492	6	47:6,48:1,50:3,53:2,54:52
+trx	g0484	6	0	0	0	2004	2013	0	
+trx_core	g0484	6	0	0	0	2058	2067	0	

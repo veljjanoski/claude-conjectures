@@ -1,0 +1,7 @@
+set	genomes	insert_letters	both_matches_at_least_bits	places	genomes_with_one	also_a_main_call	extra	extra_shift	extra_stop	extra_open	extra_with_a_9_pair_gc_rich_stem	main_calls_in_these_genes	of_them_found_again
+gtdb	2274	38-60	20	166	153	60	106	36	5	65	0	69	60
+gtdb	2274	38-60	30	69	59	57	12	9	1	2	0	69	60
+gtdb representatives	1303	38-60	20	118	107	49	69	29	4	36	0	56	49
+gtdb representatives	1303	38-60	30	57	49	46	11	8	1	2	0	56	49
+newer	9424	38-60	20	387	378	101	286	41	13	232	0	119	101
+newer	9424	38-60	30	147	142	96	51	6	4	41	0	119	101

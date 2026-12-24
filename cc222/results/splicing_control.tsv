@@ -1,0 +1,3 @@
+library	introns_seen	spliced_reads	unspliced_reads_5_end	unspliced_reads_3_end	percent_unspliced	introns_with_10_reads	of_them_mostly_spliced
+rna	35	1631	1	51	1.6	15	14
+dna	9	9	0	25	58.1	0	0

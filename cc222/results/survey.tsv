@@ -1,0 +1,15 @@
+set	genomes	inserts	genomes_with_insert	frame_breaking_inserts	genomes_with_frame_breaking_insert
+GTDB SAR11, all genomes	2274	71	59	69	58
+GTDB SAR11, species representatives	1303	57	48	56	47
+GTDB SAR11, cultured (NCBI source: isolate)	123	0	0	0	0
+GTDB SAR11, not cultured	2151	71	59	69	58
+GTDB SAR11, project PRJEB33281	1464	68	56	66	55
+GTDB SAR11, all other projects	810	3	3	3	3
+GTDB SAR11, genus Pelagibacter	1444	70	58	69	58
+GTDB SAR11, other genera	830	1	1	0	0
+GTDB SAR11, the 49 genomes the page lists	49	51	42	51	42
+GTDB SAR11, representatives the page does not list	1253	6	6	5	5
+Newer NCBI genomes, all	9424	153	151	118	117
+Newer NCBI genomes, NCBI source: isolate	46	1	1	1	1
+Newer NCBI genomes, NCBI source: metagenome	7716	107	107	74	74
+Newer NCBI genomes, NCBI source: single cell	1662	45	43	43	42

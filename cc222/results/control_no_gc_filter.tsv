@@ -1,0 +1,4 @@
+hairpins	number	inserts	frame_breaking	open	in_region_g0413_g0510
+G-C share at least half (same genomes, main search)		71	69	2	69
+G-C share at least half (search without the filter)	1257	71	69	2	69
+G-C share under half	69361	29	0	29	1

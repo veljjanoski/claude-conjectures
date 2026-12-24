@@ -1,0 +1,1506 @@
+run	role	file	read	locus	class	gene	gene_strand	edges_known	kind	read_direction	left_len	right_len	mm_left	mm_insert	mm_right	del_len	del_at	read_len	middle	locus_group	insert_shown_by_dna
+SRR32288240	rna	1	SRR32288240.487952	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	1			151	48	main	1
+SRR32288240	rna	1	SRR32288240.487984	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	1			151	48	main	1
+SRR32288240	rna	1	SRR32288240.4050204	G0173	main	g0458	+	1	retained	antisense	77	20	2	0	2			151	54	main	1
+SRR32288240	rna	1	SRR32288240.5278929	G0204	loose	g0069	-	0	retained	antisense	28	82	2	1	0			151	41	no insert shown	0
+SRR32288240	rna	1	SRR32288240.5685940	G0165	main	g0484	-	1	retained	antisense	60	43	1	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.7144972	G0162	main	g0500	+	0	retained	antisense	62	32	1	3	2			150	56	main	0
+SRR32288240	rna	1	SRR32288240.7360478	G0167	one-sided	g0484	-	0	retained	antisense	88	21	3	1	1			151	42	no insert shown	0
+SRR32288240	rna	1	SRR32288240.7677992	G0162	main	g0500	+	0	retained	antisense	69	26	0	0	0			151	56	main	0
+SRR32288240	rna	1	SRR32288240.8361359	G0095	one-sided	g0484	+	1	retained	sense	57	30	0	0	0			141	54	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.9235161	G0162	main	g0500	+	0	retained	antisense	70	25	0	0	0			151	56	main	0
+SRR32288240	rna	1	SRR32288240.9472792	G0165	main	g0484	-	1	retained	antisense	64	39	1	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.9785470	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.9944512	G0045	loose	g0484	-	1	retained	antisense	68	35	0	0	0			149	46	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.10120085	G0162	main	g0500	+	0	retained	antisense	52	37	1	3	3			145	56	main	0
+SRR32288240	rna	1	SRR32288240.10508278	G0095	one-sided	g0484	+	1	retained	antisense	26	70	2	3	2			150	54	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.10888372	G0130	one-sided	g0484	+	0	retained	sense	69	39	3	1	0			150	42	no insert shown	0
+SRR32288240	rna	1	SRR32288240.11670573	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.12768046	G0165	main	g0484	-	1	retained	antisense	66	36	2	1	1			150	48	main	1
+SRR32288240	rna	1	SRR32288240.12768067	G0165	main	g0484	-	1	retained	antisense	66	36	2	1	0			150	48	main	1
+SRR32288240	rna	1	SRR32288240.13163406	G0165	main	g0484	-	1	retained	antisense	67	35	0	0	0			150	48	main	1
+SRR32288240	rna	1	SRR32288240.13618721	G0133	one-sided	g0484	-	0	retained	antisense	27	51	0	0	0			120	42	no insert shown	0
+SRR32288240	rna	1	SRR32288240.14336295	G0162	main	g0500	+	0	retained	antisense	55	39	0	0	0			150	56	main	0
+SRR32288240	rna	1	SRR32288240.14859359	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288240	rna	1	SRR32288240.15163154	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	2			151	48	main	1
+SRR32288240	rna	1	SRR32288240.16628339	G0162	main	g0500	+	0	retained	antisense	55	39	0	0	0			150	56	main	0
+SRR32288240	rna	1	SRR32288240.17086248	G0167	one-sided	g0484	-	0	retained	antisense	88	21	3	1	1			151	42	no insert shown	0
+SRR32288240	rna	1	SRR32288240.17295829	G0165	main	g0484	-	1	retained	antisense	62	41	0	1	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.18664647	G0165	main	g0484	-	1	retained	antisense	64	39	1	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.18664670	G0165	main	g0484	-	1	retained	antisense	64	39	1	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.20502094	G0165	main	g0484	-	1	retained	antisense	47	56	0	1	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.20710333	G0173	main	g0458	+	1	retained	antisense	77	20	2	1	2			151	54	main	1
+SRR32288240	rna	1	SRR32288240.21077202	G0162	main	g0500	+	0	retained	antisense	67	28	0	0	0			151	56	main	0
+SRR32288240	rna	1	SRR32288240.21104313	G0204	loose	g0069	-	0	retained	antisense	53	32	1	2	0			151	41	no insert shown	0
+SRR32288240	rna	1	SRR32288240.23090699	G0165	main	g0484	-	1	retained	antisense	67	35	0	0	0			150	48	main	1
+SRR32288240	rna	1	SRR32288240.23988358	G0055	one-sided	g0484	+	1	retained	antisense	46	30	2	2	3			132	56	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.24481146	G0173	main	g0458	+	1	retained	antisense	77	20	3	0	2			151	54	main	1
+SRR32288240	rna	1	SRR32288240.25659860	G0165	main	g0484	-	1	retained	antisense	48	54	0	1	0			150	48	main	1
+SRR32288240	rna	1	SRR32288240.27120875	G0045	loose	g0484	-	1	retained	sense	38	46	0	1	0			130	46	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.27307173	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288240	rna	1	SRR32288240.27317461	G0130	one-sided	g0484	+	0	retained	antisense	74	22	3	1	0			138	42	no insert shown	0
+SRR32288240	rna	1	SRR32288240.27529305	G0148	main	g0484	-	1	retained	sense	30	74	0	1	0			151	47	main	1
+SRR32288240	rna	1	SRR32288240.30940358	G0162	main	g0500	+	0	retained	antisense	52	37	1	3	3			145	56	main	0
+SRR32288240	rna	1	SRR32288240.32269632	G0051	one-sided	g0484	+	1	retained	antisense	38	54	2	1	2			146	54	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.32382404	G0055	one-sided	g0484	+	1	retained	antisense	46	30	2	2	3			132	56	further, insert shown	1
+SRR32288240	rna	1	SRR32288240.33964922	G0165	main	g0484	-	1	retained	sense	62	37	3	1	0			147	48	main	1
+SRR32288240	rna	1	SRR32288240.34174389	G0204	loose	g0069	-	0	retained	antisense	29	46	2	2	0			116	41	no insert shown	0
+SRR32288240	rna	1	SRR32288240.36760536	G0165	main	g0484	-	1	retained	antisense	60	43	0	0	0			151	48	main	1
+SRR32288240	rna	1	SRR32288240.37148364	G0095	one-sided	g0484	+	1	retained	antisense	57	32	2	1	2			143	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.487952	G0165	main	g0484	-	1	retained	sense	20	83	0	0	1			151	48	main	1
+SRR32288240	rna	2	SRR32288240.487984	G0165	main	g0484	-	1	retained	sense	20	83	0	0	1			151	48	main	1
+SRR32288240	rna	2	SRR32288240.1752165	G0130	one-sided	g0484	+	0	retained	sense	72	36	0	2	1			150	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.1753431	G0130	one-sided	g0484	+	0	retained	sense	72	36	0	2	1			150	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.1898580	G0148	main	g0484	-	1	retained	sense	58	46	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.1931130	G0148	main	g0484	-	1	retained	sense	67	37	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.3356791	G0048	one-sided	g0484	-	0	retained	sense	28	61	1	0	3			151	62	no insert shown	0
+SRR32288240	rna	2	SRR32288240.6071368	G0030	main	g0492	+	1	retained	sense	41	63	0	0	3			150	46	main	1
+SRR32288240	rna	2	SRR32288240.6891390	G0133	one-sided	g0484	-	0	retained	sense	32	77	0	0	3			151	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.7142805	G0095	one-sided	g0484	+	1	retained	sense	69	26	2	3	0			149	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.7360478	G0167	one-sided	g0484	-	0	retained	sense	47	62	2	1	1			151	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.8014952	G0148	main	g0484	-	1	retained	sense	31	73	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.8361359	G0095	one-sided	g0484	+	1	retained	antisense	57	30	0	0	0			141	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.9785470	G0165	main	g0484	-	1	retained	sense	20	83	0	0	0			151	48	main	1
+SRR32288240	rna	2	SRR32288240.10120085	G0162	main	g0500	+	0	retained	sense	52	37	1	3	3			145	56	main	0
+SRR32288240	rna	2	SRR32288240.10508278	G0095	one-sided	g0484	+	1	retained	sense	48	48	3	3	1			150	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.10726275	G0148	main	g0484	-	1	retained	sense	31	73	0	1	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.11670573	G0165	main	g0484	-	1	retained	sense	20	83	0	0	0			151	48	main	1
+SRR32288240	rna	2	SRR32288240.11966170	G0162	main	g0500	+	0	retained	sense	58	37	2	4	3			151	56	main	0
+SRR32288240	rna	2	SRR32288240.13439326	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288240	rna	2	SRR32288240.13488043	G0148	main	g0484	-	1	retained	sense	44	60	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.13597411	G0095	one-sided	g0484	+	1	retained	sense	69	26	1	3	0			149	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.13618721	G0133	one-sided	g0484	-	0	retained	sense	27	51	0	0	0			120	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.14167890	G0048	one-sided	g0484	-	0	retained	sense	28	61	1	0	3			151	62	no insert shown	0
+SRR32288240	rna	2	SRR32288240.14371582	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.14859359	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288240	rna	2	SRR32288240.16988926	G0051	one-sided	g0484	+	1	retained	sense	69	26	1	3	3			149	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.17086248	G0167	one-sided	g0484	-	0	retained	sense	47	62	2	1	2			151	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.17667644	G0130	one-sided	g0484	+	0	retained	sense	69	39	0	2	1			150	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.18323117	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.18531903	G0095	one-sided	g0484	+	1	retained	sense	34	63	3	5	2			151	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.18697926	G0051	one-sided	g0484	+	1	retained	sense	69	26	0	1	0			149	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.18800717	G0148	main	g0484	-	1	retained	sense	67	37	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.21976061	G0051	one-sided	g0484	+	1	retained	sense	74	23	1	3	2			151	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.22736019	G0051	one-sided	g0484	+	1	retained	sense	74	23	1	2	2			151	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.23198532	G0048	one-sided	g0484	-	0	retained	sense	28	61	1	1	3			151	62	no insert shown	0
+SRR32288240	rna	2	SRR32288240.23988358	G0055	one-sided	g0484	+	1	retained	sense	46	30	2	2	3			132	56	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.25659860	G0165	main	g0484	-	1	retained	sense	24	79	0	1	1			151	48	main	1
+SRR32288240	rna	2	SRR32288240.26377276	G0048	one-sided	g0484	-	0	retained	sense	28	61	2	0	3			151	62	no insert shown	0
+SRR32288240	rna	2	SRR32288240.27120875	G0045	loose	g0484	-	1	retained	antisense	38	46	0	1	0			130	46	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.27307173	G0148	main	g0484	-	1	retained	sense	45	59	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.27317461	G0130	one-sided	g0484	+	0	retained	sense	74	22	3	1	0			138	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.29379733	G0133	one-sided	g0484	-	0	retained	sense	58	51	1	0	0			151	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.30583123	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288240	rna	2	SRR32288240.30940358	G0162	main	g0500	+	0	retained	sense	52	37	1	3	3			145	56	main	0
+SRR32288240	rna	2	SRR32288240.31304451	G0030	main	g0492	+	1	retained	sense	51	53	0	0	0			150	46	main	1
+SRR32288240	rna	2	SRR32288240.32269632	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	1	0			151	54	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.32382404	G0055	one-sided	g0484	+	1	retained	sense	46	30	2	2	3			132	56	further, insert shown	1
+SRR32288240	rna	2	SRR32288240.32766920	G0148	main	g0484	-	1	retained	sense	67	37	0	0	0			151	47	main	1
+SRR32288240	rna	2	SRR32288240.33234856	G0130	one-sided	g0484	+	0	retained	sense	57	51	1	2	1			150	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.33964922	G0165	main	g0484	-	1	retained	antisense	62	37	2	1	0			147	48	main	1
+SRR32288240	rna	2	SRR32288240.34174389	G0204	loose	g0069	-	0	retained	sense	29	46	2	2	0			116	41	no insert shown	0
+SRR32288240	rna	2	SRR32288240.34336560	G0048	one-sided	g0484	-	0	retained	sense	51	38	2	0	0			151	62	no insert shown	0
+SRR32288240	rna	2	SRR32288240.35713192	G0133	one-sided	g0484	-	0	retained	sense	38	69	0	0	0			149	42	no insert shown	0
+SRR32288240	rna	2	SRR32288240.37148364	G0095	one-sided	g0484	+	1	retained	sense	57	32	1	1	2			143	54	further, insert shown	1
+SRR32288241	rna	1	SRR32288241.489120	G0095	one-sided	g0484	+	1	retained	antisense	57	40	1	1	1			151	54	further, insert shown	1
+SRR32288241	rna	1	SRR32288241.4592071	G0148	main	g0484	-	1	retained	antisense	67	37	2	1	1			151	47	main	1
+SRR32288241	rna	1	SRR32288241.4897908	G0133	one-sided	g0484	-	0	retained	antisense	20	64	1	0	0			126	42	no insert shown	0
+SRR32288241	rna	1	SRR32288241.13341726	G0030	main	g0492	+	1	retained	sense	45	59	1	1	3			150	46	main	1
+SRR32288241	rna	1	SRR32288241.14072529	G0035	main	g0500	+	1	retained	sense	58	48	0	3	3			151	45	main	1
+SRR32288241	rna	1	SRR32288241.19899415	G0051	one-sided	g0484	+	1	retained	antisense	25	72	0	1	1			151	54	further, insert shown	1
+SRR32288241	rna	1	SRR32288241.20215469	G0031	main	g0475	-	1	retained	sense	68	35	0	0	1			150	47	main	1
+SRR32288241	rna	1	SRR32288241.22014518	G0142	main	g0500	-	0	retained	antisense	37	66	2	0	0			148	45	main	0
+SRR32288241	rna	1	SRR32288241.27478491	G0148	main	g0484	-	1	retained	sense	28	75	0	0	0			150	47	main	1
+SRR32288241	rna	1	SRR32288241.28313853	G0148	main	g0484	-	1	retained	antisense	69	35	0	0	0			151	47	main	1
+SRR32288241	rna	1	SRR32288241.29800879	G0165	main	g0484	-	1	retained	antisense	62	41	2	1	0			151	48	main	1
+SRR32288241	rna	1	SRR32288241.30642181	G0167	one-sided	g0484	-	0	retained	antisense	86	22	3	1	1			150	42	no insert shown	0
+SRR32288241	rna	1	SRR32288241.32902255	G0029	main	g0500	+	1	retained	antisense	52	52	1	1	2			151	47	main	1
+SRR32288241	rna	1	SRR32288241.33713413	G0178	one-sided	g0484	+	0	retained	antisense	31	58	2	2	2			151	62	no insert shown	0
+SRR32288241	rna	1	SRR32288241.34292433	G0187	main	g0500	+	1	retained	antisense	78	24	2	5	0			150	48	main	1
+SRR32288241	rna	1	SRR32288241.35821232	G0095	one-sided	g0484	+	1	retained	antisense	57	40	1	1	1			151	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.489120	G0095	one-sided	g0484	+	1	retained	sense	67	28	1	1	1			149	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.4592071	G0148	main	g0484	-	1	retained	sense	45	56	2	1	2			148	47	main	1
+SRR32288241	rna	2	SRR32288241.4639988	G0092	main	g0484	-	0	retained	sense	37	67	1	0	0			150	46	main	0
+SRR32288241	rna	2	SRR32288241.4897908	G0133	one-sided	g0484	-	0	retained	sense	20	64	1	0	0			126	42	no insert shown	0
+SRR32288241	rna	2	SRR32288241.16630672	G0204	loose	g0069	-	0	retained	sense	53	50	1	1	0			151	41	no insert shown	0
+SRR32288241	rna	2	SRR32288241.16630673	G0204	loose	g0069	-	0	retained	sense	53	50	1	1	0			151	41	no insert shown	0
+SRR32288241	rna	2	SRR32288241.19899415	G0051	one-sided	g0484	+	1	retained	sense	61	36	0	1	0			151	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.20215469	G0031	main	g0475	-	1	retained	antisense	73	30	0	0	1			150	47	main	1
+SRR32288241	rna	2	SRR32288241.21972442	G0135	main	g0500	-	1	retained	sense	39	55	0	0	1			149	55	main	1
+SRR32288241	rna	2	SRR32288241.22005499	G0030	main	g0492	+	1	retained	sense	45	59	1	1	3			150	46	main	1
+SRR32288241	rna	2	SRR32288241.22014518	G0142	main	g0500	-	0	retained	sense	37	66	2	0	0			148	45	main	0
+SRR32288241	rna	2	SRR32288241.24035365	G0095	one-sided	g0484	+	1	retained	sense	43	50	3	5	1			147	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.27192362	G0088	main	g0413	-	1	retained	sense	31	67	1	2	1			151	53	main	1
+SRR32288241	rna	2	SRR32288241.28313853	G0148	main	g0484	-	1	retained	sense	33	71	0	1	0			151	47	main	1
+SRR32288241	rna	2	SRR32288241.30516441	G0095	one-sided	g0484	+	1	retained	sense	57	40	1	1	1			151	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.30642181	G0167	one-sided	g0484	-	0	retained	sense	26	83	0	1	1			151	42	no insert shown	0
+SRR32288241	rna	2	SRR32288241.32026738	G0113	main	g0500	+	1	retained	sense	60	40	2	1	1			147	47	main	1
+SRR32288241	rna	2	SRR32288241.33713413	G0178	one-sided	g0484	+	0	retained	sense	38	49	3	2	1			149	62	no insert shown	0
+SRR32288241	rna	2	SRR32288241.35242624	G0035	main	g0500	+	1	retained	sense	64	39	0	4	2			148	45	main	1
+SRR32288241	rna	2	SRR32288241.35821232	G0095	one-sided	g0484	+	1	retained	sense	67	28	1	1	1			149	54	further, insert shown	1
+SRR32288241	rna	2	SRR32288241.36113845	G0030	main	g0492	+	1	retained	sense	77	27	0	0	0			150	46	main	1
+SRR32288241	rna	2	SRR32288241.36316893	G0204	loose	g0069	-	0	retained	sense	53	49	2	1	0			151	41	no insert shown	0
+SRR32288242	rna	1	SRR32288242.2163583	G0165	main	g0484	-	1	retained	antisense	31	72	0	2	1			151	48	main	1
+SRR32288242	rna	1	SRR32288242.3134098	G0148	main	g0484	-	1	retained	sense	59	45	0	0	0			151	47	main	1
+SRR32288242	rna	1	SRR32288242.3782639	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288242	rna	1	SRR32288242.5056567	G0165	main	g0484	-	1	retained	antisense	60	43	1	0	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.5412123	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.5412503	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.5412504	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.5557210	G0152	loose	g0280	-	0	retained	antisense	27	60	3	23	3			139	52	no insert shown	0
+SRR32288242	rna	1	SRR32288242.7203930	G0113	main	g0500	+	1	retained	antisense	42	62	1	0	2			151	47	main	1
+SRR32288242	rna	1	SRR32288242.8281455	G0095	one-sided	g0484	+	1	retained	antisense	50	46	1	1	3			150	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.9236001	G0031	main	g0475	-	1	retained	antisense	29	74	0	0	0			150	47	main	1
+SRR32288242	rna	1	SRR32288242.10190624	G0133	one-sided	g0484	-	0	retained	antisense	26	77	0	0	1			145	42	no insert shown	0
+SRR32288242	rna	1	SRR32288242.11095439	G0031	main	g0475	-	1	retained	antisense	24	79	0	0	0			150	47	main	1
+SRR32288242	rna	1	SRR32288242.12936990	G0162	main	g0500	+	0	retained	antisense	69	26	2	2	0			151	56	main	0
+SRR32288242	rna	1	SRR32288242.13088522	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288242	rna	1	SRR32288242.14602380	G0130	one-sided	g0484	+	0	retained	sense	62	47	1	3	1			151	42	no insert shown	0
+SRR32288242	rna	1	SRR32288242.14602401	G0130	one-sided	g0484	+	0	retained	sense	62	47	1	3	1			151	42	no insert shown	0
+SRR32288242	rna	1	SRR32288242.14634613	G0165	main	g0484	-	1	retained	antisense	25	76	0	1	3			149	48	main	1
+SRR32288242	rna	1	SRR32288242.15508267	G0055	one-sided	g0484	+	1	retained	antisense	70	21	1	7	2			147	56	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.16976187	G0165	main	g0484	-	1	retained	antisense	40	62	0	1	1			150	48	main	1
+SRR32288242	rna	1	SRR32288242.18266380	G0095	one-sided	g0484	+	1	retained	antisense	45	52	3	5	1			151	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.18505924	G0135	main	g0500	-	1	retained	antisense	41	55	0	0	1			151	55	main	1
+SRR32288242	rna	1	SRR32288242.20324128	G0066	one-sided	g0484	+	1	retained	antisense	69	25	3	5	3			148	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.21155993	G0051	one-sided	g0484	+	1	retained	antisense	26	70	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.21157746	G0051	one-sided	g0484	+	1	retained	antisense	26	70	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.24922094	G0031	main	g0475	-	1	retained	antisense	40	57	0	0	0			144	47	main	1
+SRR32288242	rna	1	SRR32288242.24989000	G0087	main	g0458	+	1	retained	antisense	38	30	1	0	0			115	47	main	1
+SRR32288242	rna	1	SRR32288242.26503245	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.26851047	G0051	one-sided	g0484	+	1	retained	antisense	26	70	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	1	SRR32288242.27925814	G0130	one-sided	g0484	+	0	retained	antisense	54	26	1	2	0			122	42	no insert shown	0
+SRR32288242	rna	1	SRR32288242.30108963	G0087	main	g0458	+	1	retained	antisense	80	24	2	0	0			151	47	main	1
+SRR32288242	rna	1	SRR32288242.33784972	G0165	main	g0484	-	1	retained	antisense	40	62	1	1	2			150	48	main	1
+SRR32288242	rna	1	SRR32288242.35160705	G0162	main	g0500	+	0	retained	antisense	55	39	0	0	0			150	56	main	0
+SRR32288242	rna	1	SRR32288242.35218796	G0162	main	g0500	+	0	retained	antisense	55	39	2	3	3			150	56	main	0
+SRR32288242	rna	1	SRR32288242.35270142	G0165	main	g0484	-	1	retained	antisense	64	39	3	1	0			151	48	main	1
+SRR32288242	rna	1	SRR32288242.36362349	G0065	main	g0492	+	1	retained	antisense	34	48	3	3	3			130	48	main	1
+SRR32288242	rna	1	SRR32288242.36471256	G0130	one-sided	g0484	+	0	retained	sense	62	28	1	2	1			132	42	no insert shown	0
+SRR32288242	rna	1	SRR32288242.36685053	G0165	main	g0484	-	1	retained	antisense	61	41	0	0	0			150	48	main	1
+SRR32288242	rna	2	SRR32288242.655412	G0095	one-sided	g0484	+	1	retained	sense	77	20	3	1	0			151	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.963890	G0148	main	g0484	-	1	retained	sense	42	62	2	2	3			151	47	main	1
+SRR32288242	rna	2	SRR32288242.1102965	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288242	rna	2	SRR32288242.2577575	G0130	one-sided	g0484	+	0	retained	sense	60	35	2	8	1			137	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.3953172	G0204	loose	g0069	-	0	retained	sense	53	24	2	2	0			149	41	no insert shown	0
+SRR32288242	rna	2	SRR32288242.5557210	G0152	loose	g0280	-	0	retained	sense	27	60	3	23	3			139	52	no insert shown	0
+SRR32288242	rna	2	SRR32288242.5993627	G0130	one-sided	g0484	+	0	retained	sense	60	48	0	2	3			150	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.7516925	G0165	main	g0484	-	1	retained	sense	66	37	3	1	1			151	48	main	1
+SRR32288242	rna	2	SRR32288242.7516951	G0165	main	g0484	-	1	retained	sense	66	37	3	1	1			151	48	main	1
+SRR32288242	rna	2	SRR32288242.10190624	G0133	one-sided	g0484	-	0	retained	sense	26	77	0	0	1			145	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.11032173	G0148	main	g0484	-	1	retained	sense	73	31	0	0	0			151	47	main	1
+SRR32288242	rna	2	SRR32288242.13924410	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.13943552	G0055	one-sided	g0484	+	1	retained	sense	69	26	0	1	0			151	56	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.15508267	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.15924314	G0113	main	g0500	+	1	retained	sense	60	40	1	0	1			147	47	main	1
+SRR32288242	rna	2	SRR32288242.16079281	G0055	one-sided	g0484	+	1	retained	sense	60	31	1	7	2			147	56	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.17650129	G0165	main	g0484	-	1	retained	sense	21	81	0	1	2			150	48	main	1
+SRR32288242	rna	2	SRR32288242.18266380	G0055	one-sided	g0484	+	1	retained	sense	67	26	1	7	2			149	56	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.20297654	G0197	main	g0483	-	0	retained	sense	75	30	0	0	0			151	46	main	0
+SRR32288242	rna	2	SRR32288242.20324128	G0066	one-sided	g0484	+	1	retained	sense	71	25	3	5	3			150	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.21007698	G0130	one-sided	g0484	+	0	retained	sense	60	48	0	2	3			150	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.21111979	G0095	one-sided	g0484	+	1	retained	antisense	62	30	2	2	1			146	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.21155993	G0051	one-sided	g0484	+	1	retained	sense	30	66	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.21157746	G0051	one-sided	g0484	+	1	retained	sense	30	66	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.22173764	G0165	main	g0484	-	1	retained	antisense	36	66	2	1	2			150	48	main	1
+SRR32288242	rna	2	SRR32288242.24491329	G0130	one-sided	g0484	+	0	retained	sense	81	28	1	2	1			151	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.24632119	G0153	main	g0500	-	0	retained	sense	42	52	3	3	1			150	56	main	0
+SRR32288242	rna	2	SRR32288242.24922094	G0031	main	g0475	-	1	retained	sense	40	57	0	0	0			144	47	main	1
+SRR32288242	rna	2	SRR32288242.24989000	G0087	main	g0458	+	1	retained	sense	38	30	1	0	0			115	47	main	1
+SRR32288242	rna	2	SRR32288242.26038560	G0051	one-sided	g0484	+	1	retained	sense	57	40	1	1	2			151	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.26298777	G0095	one-sided	g0484	+	1	retained	sense	36	60	3	3	1			150	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.26382187	G0133	one-sided	g0484	-	0	retained	sense	87	22	0	0	1			151	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.26851047	G0051	one-sided	g0484	+	1	retained	sense	30	66	0	1	0			150	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.26894424	G0133	one-sided	g0484	-	0	retained	sense	31	78	0	0	0			151	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.27925814	G0130	one-sided	g0484	+	0	retained	sense	54	26	1	2	0			122	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.28530535	G0113	main	g0500	+	1	retained	sense	60	40	1	0	1			147	47	main	1
+SRR32288242	rna	2	SRR32288242.30454644	G0133	one-sided	g0484	-	0	retained	sense	26	83	0	0	1			151	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.34212308	G0031	main	g0475	-	1	retained	sense	55	49	0	0	0			151	47	main	1
+SRR32288242	rna	2	SRR32288242.35922796	G0051	one-sided	g0484	+	1	retained	sense	62	31	1	3	3			147	54	further, insert shown	1
+SRR32288242	rna	2	SRR32288242.36471256	G0130	one-sided	g0484	+	0	retained	antisense	62	28	1	2	1			132	42	no insert shown	0
+SRR32288242	rna	2	SRR32288242.36806441	G0162	main	g0500	+	0	retained	sense	55	37	1	3	3			148	56	main	0
+SRR32288243	rna	1	SRR32288243.533697	G0095	one-sided	g0484	+	1	retained	antisense	46	21	3	3	0			121	54	further, insert shown	1
+SRR32288243	rna	1	SRR32288243.1005318	G0173	main	g0458	+	1	retained	sense	47	43	0	0	2			144	54	main	1
+SRR32288243	rna	1	SRR32288243.5706615	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288243	rna	1	SRR32288243.8364211	G0045	loose	g0484	-	1	retained	antisense	58	46	0	0	0			150	46	further, insert shown	1
+SRR32288243	rna	1	SRR32288243.10390039	G0133	one-sided	g0484	-	0	retained	antisense	87	22	0	0	1			151	42	no insert shown	0
+SRR32288243	rna	1	SRR32288243.11752009	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288243	rna	1	SRR32288243.11752035	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288243	rna	1	SRR32288243.17324952	G0165	main	g0484	-	1	retained	antisense	66	36	2	1	0			150	48	main	1
+SRR32288243	rna	1	SRR32288243.19019746	G0165	main	g0484	-	1	retained	antisense	66	36	2	1	0			150	48	main	1
+SRR32288243	rna	1	SRR32288243.19847369	G0031	main	g0475	-	1	retained	antisense	60	43	2	1	2			150	47	main	1
+SRR32288243	rna	1	SRR32288243.20174305	G0165	main	g0484	-	1	retained	antisense	65	38	3	1	1			151	48	main	1
+SRR32288243	rna	1	SRR32288243.20524043	G0153	main	g0500	-	0	removed	sense	41	94	0	0	2	49	93-93	150	0	main	0
+SRR32288243	rna	1	SRR32288243.23768281	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288243	rna	1	SRR32288243.27755082	G0173	main	g0458	+	1	retained	sense	47	43	0	0	2			144	54	main	1
+SRR32288243	rna	1	SRR32288243.29827594	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288243	rna	1	SRR32288243.31637245	G0165	main	g0484	-	1	retained	antisense	35	68	0	1	1			151	48	main	1
+SRR32288243	rna	1	SRR32288243.32217423	G0162	main	g0500	+	0	retained	antisense	54	41	1	3	3			151	56	main	0
+SRR32288243	rna	1	SRR32288243.33897327	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	2			151	48	main	1
+SRR32288243	rna	1	SRR32288243.35747493	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288243	rna	1	SRR32288243.35751514	G0031	main	g0475	-	1	retained	antisense	55	48	0	0	0			150	47	main	1
+SRR32288243	rna	1	SRR32288243.37222815	G0141	main	g0492	-	1	retained	antisense	24	76	0	0	2			150	50	main	1
+SRR32288243	rna	2	SRR32288243.533697	G0095	one-sided	g0484	+	1	retained	sense	46	21	3	3	0			121	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.1005318	G0173	main	g0458	+	1	retained	antisense	47	43	0	0	2			144	54	main	1
+SRR32288243	rna	2	SRR32288243.1799995	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288243	rna	2	SRR32288243.7164738	G0148	main	g0484	-	1	retained	sense	24	79	0	0	0			150	47	main	1
+SRR32288243	rna	2	SRR32288243.9558548	G0148	main	g0484	-	1	retained	sense	24	77	0	1	3			148	47	main	1
+SRR32288243	rna	2	SRR32288243.10390039	G0133	one-sided	g0484	-	0	retained	sense	38	70	0	0	3			150	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.10652942	G0046	loose	g1348	-	0	retained	sense	27	61	2	1	3			149	61	no insert shown	0
+SRR32288243	rna	2	SRR32288243.12580504	G0133	one-sided	g0484	-	0	retained	sense	27	81	1	1	3			150	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.13247300	G0148	main	g0484	-	1	retained	sense	67	37	0	0	0			151	47	main	1
+SRR32288243	rna	2	SRR32288243.13746469	G0055	one-sided	g0484	+	1	retained	sense	67	26	1	7	2			149	56	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.19297511	G0036	main	g0458	+	1	retained	sense	51	50	1	2	2			149	48	main	1
+SRR32288243	rna	2	SRR32288243.21050662	G0130	one-sided	g0484	+	0	retained	sense	58	48	1	1	0			148	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.21050692	G0130	one-sided	g0484	+	0	retained	sense	58	48	1	1	0			148	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.21512758	G0148	main	g0484	-	1	retained	sense	21	80	0	0	0			148	47	main	1
+SRR32288243	rna	2	SRR32288243.22293025	G0051	one-sided	g0484	+	1	retained	sense	74	23	0	1	0			151	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.22293049	G0051	one-sided	g0484	+	1	retained	sense	74	23	0	1	0			151	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.22293722	G0051	one-sided	g0484	+	1	retained	sense	74	23	1	1	0			151	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.23457525	G0148	main	g0484	-	1	retained	sense	24	77	0	0	1			148	47	main	1
+SRR32288243	rna	2	SRR32288243.23537157	G0030	main	g0492	+	1	retained	sense	71	34	0	0	0			151	46	main	1
+SRR32288243	rna	2	SRR32288243.23537184	G0030	main	g0492	+	1	retained	sense	71	34	0	0	0			151	46	main	1
+SRR32288243	rna	2	SRR32288243.25377060	G0148	main	g0484	-	1	retained	sense	44	60	0	0	0			151	47	main	1
+SRR32288243	rna	2	SRR32288243.25377081	G0148	main	g0484	-	1	retained	sense	44	60	0	0	0			151	47	main	1
+SRR32288243	rna	2	SRR32288243.25984151	G0055	one-sided	g0484	+	1	retained	sense	65	28	1	7	2			149	56	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.27180508	G0148	main	g0484	-	1	retained	sense	31	73	1	0	0			151	47	main	1
+SRR32288243	rna	2	SRR32288243.27755082	G0173	main	g0458	+	1	retained	antisense	47	43	0	0	2			144	54	main	1
+SRR32288243	rna	2	SRR32288243.28658448	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288243	rna	2	SRR32288243.30058933	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288243	rna	2	SRR32288243.31233441	G0133	one-sided	g0484	-	0	retained	sense	64	45	0	0	0			151	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.31233464	G0133	one-sided	g0484	-	0	retained	sense	64	45	0	0	0			151	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.31347420	G0056	main	g0458	+	1	retained	sense	38	65	0	0	1			150	47	main	1
+SRR32288243	rna	2	SRR32288243.31379380	G0148	main	g0484	-	1	retained	sense	74	29	0	0	0			150	47	main	1
+SRR32288243	rna	2	SRR32288243.32886459	G0036	main	g0458	+	1	retained	sense	51	50	1	3	2			149	48	main	1
+SRR32288243	rna	2	SRR32288243.33499979	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288243	rna	2	SRR32288243.33699665	G0055	one-sided	g0484	+	1	retained	sense	69	26	2	4	2			151	56	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.33773436	G0148	main	g0484	-	1	retained	sense	65	39	1	0	1			151	47	main	1
+SRR32288243	rna	2	SRR32288243.35751514	G0031	main	g0475	-	1	retained	sense	46	56	0	0	0			149	47	main	1
+SRR32288243	rna	2	SRR32288243.36372639	G0130	one-sided	g0484	+	0	retained	sense	80	28	0	2	1			150	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.36725602	G0056	main	g0458	+	1	retained	sense	38	65	1	0	0			150	47	main	1
+SRR32288243	rna	2	SRR32288243.36787937	G0133	one-sided	g0484	-	0	retained	sense	27	81	0	0	3			150	42	no insert shown	0
+SRR32288243	rna	2	SRR32288243.37182444	G0095	one-sided	g0484	+	1	retained	sense	65	31	1	3	1			150	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.37182470	G0095	one-sided	g0484	+	1	retained	sense	65	31	3	4	2			150	54	further, insert shown	1
+SRR32288243	rna	2	SRR32288243.37182471	G0095	one-sided	g0484	+	1	retained	sense	65	31	1	3	1			150	54	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.1826280	G0165	main	g0484	-	1	retained	antisense	37	66	3	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.1904734	G0165	main	g0484	-	1	retained	antisense	39	62	0	1	0			149	48	main	1
+SRR32288244	rna	1	SRR32288244.2056640	G0055	one-sided	g0484	+	1	retained	antisense	35	32	0	3	3			123	56	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.3181729	G0165	main	g0484	-	1	retained	antisense	64	39	3	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.4691350	G0087	main	g0458	+	1	retained	antisense	74	29	1	0	0			150	47	main	1
+SRR32288244	rna	1	SRR32288244.4701147	G0165	main	g0484	-	1	retained	antisense	64	39	3	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.4993478	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.5835500	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.5886289	G0095	one-sided	g0484	+	1	retained	antisense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.5915672	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288244	rna	1	SRR32288244.6129383	G0065	main	g0492	+	1	retained	antisense	34	39	3	3	2			121	48	main	1
+SRR32288244	rna	1	SRR32288244.6434643	G0162	main	g0500	+	0	retained	sense	53	41	0	0	0			150	56	main	0
+SRR32288244	rna	1	SRR32288244.6752150	G0152	loose	g0280	-	0	retained	antisense	27	54	3	23	2			133	52	no insert shown	0
+SRR32288244	rna	1	SRR32288244.7830448	G0031	main	g0475	-	1	retained	antisense	76	28	1	0	2			151	47	main	1
+SRR32288244	rna	1	SRR32288244.7830460	G0031	main	g0475	-	1	retained	antisense	76	28	1	0	2			151	47	main	1
+SRR32288244	rna	1	SRR32288244.9315976	G0045	loose	g0484	-	1	retained	antisense	22	83	1	0	2			151	46	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.9698928	G0095	one-sided	g0484	+	1	retained	antisense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.10952128	G0165	main	g0484	-	1	retained	antisense	34	69	2	1	2			151	48	main	1
+SRR32288244	rna	1	SRR32288244.10957871	G0165	main	g0484	-	1	retained	antisense	35	68	0	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.10963694	G0065	main	g0492	+	1	retained	antisense	34	39	3	3	2			121	48	main	1
+SRR32288244	rna	1	SRR32288244.11091143	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288244	rna	1	SRR32288244.13425255	G0165	main	g0484	-	1	retained	antisense	30	73	0	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.13425270	G0165	main	g0484	-	1	retained	antisense	30	73	0	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.13574693	G0165	main	g0484	-	1	retained	antisense	34	69	2	1	2			151	48	main	1
+SRR32288244	rna	1	SRR32288244.18238015	G0148	main	g0484	-	1	retained	antisense	67	37	0	0	0			151	47	main	1
+SRR32288244	rna	1	SRR32288244.18327655	G0148	main	g0484	-	1	retained	antisense	65	39	0	1	0			151	47	main	1
+SRR32288244	rna	1	SRR32288244.22049754	G0065	main	g0492	+	1	retained	antisense	34	39	3	3	2			121	48	main	1
+SRR32288244	rna	1	SRR32288244.22266059	G0165	main	g0484	-	1	retained	antisense	63	40	0	0	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.22468947	G0165	main	g0484	-	1	retained	antisense	64	39	3	1	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.23188207	G0031	main	g0475	-	1	retained	antisense	76	28	1	0	1			151	47	main	1
+SRR32288244	rna	1	SRR32288244.23708186	G0055	one-sided	g0484	+	1	retained	antisense	75	20	3	5	2			151	56	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.24846239	G0165	main	g0484	-	1	retained	antisense	62	25	3	1	0			135	48	main	1
+SRR32288244	rna	1	SRR32288244.25171941	G0095	one-sided	g0484	+	1	retained	antisense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.25283472	G0051	one-sided	g0484	+	1	retained	antisense	67	20	3	7	0			141	54	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.25425906	G0087	main	g0458	+	1	retained	antisense	74	29	1	0	0			150	47	main	1
+SRR32288244	rna	1	SRR32288244.25652088	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.26014405	G0045	loose	g0484	-	1	retained	antisense	22	83	1	0	2			151	46	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.27272189	G0055	one-sided	g0484	+	1	retained	antisense	60	21	1	7	2			137	56	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.27967422	G0165	main	g0484	-	1	retained	antisense	37	66	3	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.28904573	G0133	one-sided	g0484	-	0	retained	antisense	23	64	0	1	0			129	42	no insert shown	0
+SRR32288244	rna	1	SRR32288244.28951467	G0133	one-sided	g0484	-	0	retained	antisense	25	80	0	0	3			147	42	no insert shown	0
+SRR32288244	rna	1	SRR32288244.29055576	G0135	main	g0500	-	1	retained	antisense	41	52	2	1	1			148	55	main	1
+SRR32288244	rna	1	SRR32288244.29399868	G0055	one-sided	g0484	+	1	retained	antisense	60	21	1	7	2			137	56	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.32866070	G0045	loose	g0484	-	1	retained	antisense	43	62	0	0	2			151	46	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.33343168	G0162	main	g0500	+	0	retained	antisense	55	40	1	3	3			151	56	main	0
+SRR32288244	rna	1	SRR32288244.34306766	G0165	main	g0484	-	1	retained	antisense	37	66	3	1	2			151	48	main	1
+SRR32288244	rna	1	SRR32288244.34539116	G0162	main	g0500	+	0	removed	antisense	94	53	2	0	2	48	94-98	151	4	main	0
+SRR32288244	rna	1	SRR32288244.34727111	G0045	loose	g0484	-	1	retained	antisense	22	83	0	0	0			151	46	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.34727120	G0045	loose	g0484	-	1	retained	antisense	22	83	0	0	0			151	46	further, insert shown	1
+SRR32288244	rna	1	SRR32288244.35741638	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.37403853	G0165	main	g0484	-	1	retained	antisense	31	72	0	1	1			151	48	main	1
+SRR32288244	rna	1	SRR32288244.37887656	G0165	main	g0484	-	1	retained	antisense	31	72	0	1	0			151	48	main	1
+SRR32288244	rna	1	SRR32288244.38194688	G0162	main	g0500	+	0	retained	sense	53	41	0	0	1			150	56	main	0
+SRR32288244	rna	2	SRR32288244.803178	G0163	one-sided	g0114	+	0	retained	sense	36	53	2	3	1			150	61	no insert shown	0
+SRR32288244	rna	2	SRR32288244.2056640	G0055	one-sided	g0484	+	1	retained	sense	35	32	0	3	3			123	56	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.2648856	G0113	main	g0500	+	1	retained	sense	66	35	1	0	1			148	47	main	1
+SRR32288244	rna	2	SRR32288244.5426367	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.5886289	G0095	one-sided	g0484	+	1	retained	sense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.6129383	G0065	main	g0492	+	1	retained	sense	34	39	3	3	3			121	48	main	1
+SRR32288244	rna	2	SRR32288244.6752150	G0152	loose	g0280	-	0	retained	sense	27	54	3	23	2			133	52	no insert shown	0
+SRR32288244	rna	2	SRR32288244.7830448	G0031	main	g0475	-	1	retained	sense	58	46	0	0	2			151	47	main	1
+SRR32288244	rna	2	SRR32288244.7830460	G0031	main	g0475	-	1	retained	sense	58	46	0	0	2			151	47	main	1
+SRR32288244	rna	2	SRR32288244.8651573	G0173	main	g0458	+	1	retained	sense	36	61	0	0	3			151	54	main	1
+SRR32288244	rna	2	SRR32288244.8913081	G0165	main	g0484	-	1	retained	sense	20	83	0	1	2			151	48	main	1
+SRR32288244	rna	2	SRR32288244.9018645	G0051	one-sided	g0484	+	1	retained	sense	71	26	1	1	2			151	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.9239515	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288244	rna	2	SRR32288244.9698928	G0095	one-sided	g0484	+	1	retained	sense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.10509288	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.10963694	G0065	main	g0492	+	1	retained	sense	34	39	3	4	2			121	48	main	1
+SRR32288244	rna	2	SRR32288244.11532028	G0165	main	g0484	-	1	retained	sense	66	36	3	1	1			150	48	main	1
+SRR32288244	rna	2	SRR32288244.13312201	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288244	rna	2	SRR32288244.13360134	G0165	main	g0484	-	1	retained	sense	21	81	0	1	2			150	48	main	1
+SRR32288244	rna	2	SRR32288244.14492842	G0165	main	g0484	-	1	retained	sense	64	38	2	1	0			150	48	main	1
+SRR32288244	rna	2	SRR32288244.15028769	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	3			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.15542410	G0165	main	g0484	-	1	retained	sense	64	38	2	1	0			150	48	main	1
+SRR32288244	rna	2	SRR32288244.15763476	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	1	3			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.16009901	G0133	one-sided	g0484	-	0	retained	sense	31	78	1	0	1			151	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.16426690	G0148	main	g0484	-	1	retained	sense	73	31	0	0	0			151	47	main	1
+SRR32288244	rna	2	SRR32288244.16436258	G0148	main	g0484	-	1	retained	sense	67	37	0	0	0			151	47	main	1
+SRR32288244	rna	2	SRR32288244.17254998	G0148	main	g0484	-	1	retained	sense	65	38	1	1	0			150	47	main	1
+SRR32288244	rna	2	SRR32288244.17816052	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288244	rna	2	SRR32288244.18238015	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288244	rna	2	SRR32288244.18327655	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288244	rna	2	SRR32288244.19022378	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.21550554	G0113	main	g0500	+	1	retained	antisense	66	38	3	1	0			151	47	main	1
+SRR32288244	rna	2	SRR32288244.22049754	G0065	main	g0492	+	1	retained	sense	34	39	3	5	3			121	48	main	1
+SRR32288244	rna	2	SRR32288244.23188207	G0031	main	g0475	-	1	retained	sense	58	46	0	0	1			151	47	main	1
+SRR32288244	rna	2	SRR32288244.23610793	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.23708186	G0055	one-sided	g0484	+	1	retained	sense	75	20	3	5	2			151	56	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.24639706	G0113	main	g0500	+	1	retained	sense	66	35	1	0	1			148	47	main	1
+SRR32288244	rna	2	SRR32288244.25154788	G0055	one-sided	g0484	+	1	retained	sense	60	31	1	7	2			147	56	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.25169437	G0165	main	g0484	-	1	retained	sense	77	25	0	0	0			150	48	main	1
+SRR32288244	rna	2	SRR32288244.25171941	G0095	one-sided	g0484	+	1	retained	sense	53	29	1	2	1			136	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.25283472	G0051	one-sided	g0484	+	1	retained	sense	67	20	3	7	0			141	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.26728102	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288244	rna	2	SRR32288244.27272189	G0055	one-sided	g0484	+	1	retained	sense	60	21	1	7	2			137	56	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.28195578	G0165	main	g0484	-	1	retained	sense	64	38	3	1	0			150	48	main	1
+SRR32288244	rna	2	SRR32288244.28195591	G0165	main	g0484	-	1	retained	sense	64	38	2	1	0			150	48	main	1
+SRR32288244	rna	2	SRR32288244.28904573	G0133	one-sided	g0484	-	0	retained	sense	23	64	3	2	0			129	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.28951467	G0133	one-sided	g0484	-	0	retained	sense	25	80	0	0	3			147	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.28967267	G0165	main	g0484	-	1	retained	sense	20	83	1	2	2			151	48	main	1
+SRR32288244	rna	2	SRR32288244.29040127	G0130	one-sided	g0484	+	0	retained	sense	60	48	2	1	0			150	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.29055576	G0135	main	g0500	-	1	retained	sense	41	52	0	0	1			148	55	main	1
+SRR32288244	rna	2	SRR32288244.29399868	G0055	one-sided	g0484	+	1	retained	sense	60	21	1	7	2			137	56	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.29847593	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288244	rna	2	SRR32288244.29847601	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288244	rna	2	SRR32288244.30478780	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288244	rna	2	SRR32288244.31439668	G0197	main	g0483	-	0	retained	sense	69	35	1	1	0			150	46	main	0
+SRR32288244	rna	2	SRR32288244.32360493	G0130	one-sided	g0484	+	0	retained	sense	61	48	2	1	0			151	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.33959454	G0173	main	g0458	+	1	retained	sense	38	58	0	0	3			150	54	main	1
+SRR32288244	rna	2	SRR32288244.34354521	G0204	loose	g0069	-	0	retained	sense	53	39	2	2	0			149	41	no insert shown	0
+SRR32288244	rna	2	SRR32288244.34438234	G0165	main	g0484	-	1	retained	sense	30	69	0	1	1			147	48	main	1
+SRR32288244	rna	2	SRR32288244.34539116	G0153	main	g0500	-	0	removed	sense	34	94	0	0	2	49	93-93	150	0	main	0
+SRR32288244	rna	2	SRR32288244.34798162	G0051	one-sided	g0484	+	1	retained	sense	73	24	1	2	2			151	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.35055666	G0051	one-sided	g0484	+	1	retained	sense	71	26	1	2	2			151	54	further, insert shown	1
+SRR32288244	rna	2	SRR32288244.35223493	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.35596526	G0113	main	g0500	+	1	retained	sense	66	35	1	0	1			148	47	main	1
+SRR32288244	rna	2	SRR32288244.36471182	G0030	main	g0492	+	1	retained	sense	41	63	0	0	0			150	46	main	1
+SRR32288244	rna	2	SRR32288244.37709304	G0130	one-sided	g0484	+	0	retained	sense	60	48	2	1	0			150	42	no insert shown	0
+SRR32288244	rna	2	SRR32288244.38596260	G0064	main	g0475	+	1	retained	sense	79	23	1	0	0			151	49	main	1
+SRR32288245	rna	1	SRR32288245.2947980	G0095	one-sided	g0484	+	1	retained	antisense	62	31	1	3	1			147	54	further, insert shown	1
+SRR32288245	rna	1	SRR32288245.4166749	G0082	one-sided	g0045	+	0	retained	antisense	43	55	0	5	3			150	52	no insert shown	0
+SRR32288245	rna	1	SRR32288245.7654307	G0055	one-sided	g0484	+	1	retained	antisense	65	30	3	4	2			151	56	further, insert shown	1
+SRR32288245	rna	1	SRR32288245.8035184	G0031	main	g0475	-	1	retained	antisense	41	63	2	0	3			151	47	main	1
+SRR32288245	rna	1	SRR32288245.11075238	G0165	main	g0484	-	1	retained	antisense	66	36	2	3	1			150	48	main	1
+SRR32288245	rna	1	SRR32288245.12500178	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288245	rna	1	SRR32288245.12890094	G0031	main	g0475	-	1	retained	antisense	30	73	2	0	3			150	47	main	1
+SRR32288245	rna	1	SRR32288245.13587041	G0030	main	g0492	+	1	retained	antisense	59	46	2	0	2			151	46	main	1
+SRR32288245	rna	1	SRR32288245.13881244	G0031	main	g0475	-	1	retained	antisense	53	46	0	0	1			146	47	main	1
+SRR32288245	rna	1	SRR32288245.18791080	G0029	main	g0500	+	1	retained	antisense	49	55	1	0	2			151	47	main	1
+SRR32288245	rna	1	SRR32288245.19106772	G0045	loose	g0484	-	1	retained	antisense	67	38	0	0	0			151	46	further, insert shown	1
+SRR32288245	rna	1	SRR32288245.20930717	G0165	main	g0484	-	1	retained	antisense	49	54	1	1	1			151	48	main	1
+SRR32288245	rna	1	SRR32288245.21704442	G0148	main	g0484	-	1	retained	antisense	67	35	0	0	0			149	47	main	1
+SRR32288245	rna	1	SRR32288245.23270505	G0082	one-sided	g0045	+	0	retained	antisense	43	55	0	5	3			150	52	no insert shown	0
+SRR32288245	rna	1	SRR32288245.23326329	G0173	main	g0458	+	1	retained	antisense	24	22	0	0	2			100	54	main	1
+SRR32288245	rna	1	SRR32288245.23510486	G0048	one-sided	g0484	-	0	retained	antisense	33	56	0	0	2			151	62	no insert shown	0
+SRR32288245	rna	1	SRR32288245.24897580	G0031	main	g0475	-	1	retained	antisense	53	51	2	1	2			151	47	main	1
+SRR32288245	rna	1	SRR32288245.24915654	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288245	rna	1	SRR32288245.28230222	G0052	main	g0458	-	1	retained	sense	50	47	0	3	0			148	51	main	1
+SRR32288245	rna	1	SRR32288245.29170493	G0035	main	g0500	+	1	retained	antisense	83	22	0	3	0			150	45	main	1
+SRR32288245	rna	1	SRR32288245.29552885	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288245	rna	1	SRR32288245.30760518	G0095	one-sided	g0484	+	1	retained	antisense	62	31	1	3	1			147	54	further, insert shown	1
+SRR32288245	rna	1	SRR32288245.31235050	G0143	main	g0458	-	1	retained	antisense	64	40	2	2	0			151	47	main	1
+SRR32288245	rna	1	SRR32288245.31698603	G0035	main	g0500	+	1	retained	antisense	83	22	0	3	0			150	45	main	1
+SRR32288245	rna	2	SRR32288245.954515	G0143	main	g0458	-	1	retained	sense	47	56	1	5	0			150	47	main	1
+SRR32288245	rna	2	SRR32288245.2173489	G0030	main	g0492	+	1	retained	sense	49	56	1	1	0			151	46	main	1
+SRR32288245	rna	2	SRR32288245.2838169	G0190	main	g0446	-	1	retained	sense	67	34	3	3	1			150	49	main	1
+SRR32288245	rna	2	SRR32288245.2947980	G0095	one-sided	g0484	+	1	retained	sense	62	31	1	3	1			147	54	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.4349845	G0030	main	g0492	+	1	retained	sense	39	65	0	1	3			150	46	main	1
+SRR32288245	rna	2	SRR32288245.4560214	G0095	one-sided	g0484	+	1	retained	sense	68	26	1	3	1			148	54	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.5830930	G0190	main	g0446	-	1	retained	sense	69	31	3	2	1			149	49	main	1
+SRR32288245	rna	2	SRR32288245.6870360	G0035	main	g0500	+	1	retained	sense	63	42	0	3	3			150	45	main	1
+SRR32288245	rna	2	SRR32288245.6938358	G0030	main	g0492	+	1	retained	sense	49	56	2	0	1			151	46	main	1
+SRR32288245	rna	2	SRR32288245.7289648	G0048	one-sided	g0484	-	0	retained	sense	20	65	1	1	1			147	62	no insert shown	0
+SRR32288245	rna	2	SRR32288245.7654307	G0055	one-sided	g0484	+	1	retained	sense	65	28	3	4	2			149	56	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.8770255	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288245	rna	2	SRR32288245.10827706	G0035	main	g0500	+	1	retained	sense	70	35	0	3	1			150	45	main	1
+SRR32288245	rna	2	SRR32288245.11945666	G0204	loose	g0069	-	0	retained	sense	53	49	1	2	0			151	41	no insert shown	0
+SRR32288245	rna	2	SRR32288245.12440333	G0200	loose	g1335	+	0	retained	sense	20	52	3	13	3			151	79	no insert shown	0
+SRR32288245	rna	2	SRR32288245.13665906	G0006	loose	g1179	+	0	retained	sense	47	37	3	15	3			151	67	no insert shown	0
+SRR32288245	rna	2	SRR32288245.13695753	G0057	loose	g0762	-	0	retained	sense	40	46	1	4	3			151	65	no insert shown	0
+SRR32288245	rna	2	SRR32288245.13881244	G0031	main	g0475	-	1	retained	sense	53	46	1	0	1			146	47	main	1
+SRR32288245	rna	2	SRR32288245.16087317	G0138	main	g0475	+	1	retained	sense	20	74	0	1	2			150	56	main	1
+SRR32288245	rna	2	SRR32288245.16272971	G0031	main	g0475	-	1	retained	sense	44	58	0	1	2			149	47	main	1
+SRR32288245	rna	2	SRR32288245.18791080	G0029	main	g0500	+	1	retained	sense	60	44	1	0	1			151	47	main	1
+SRR32288245	rna	2	SRR32288245.19090806	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288245	rna	2	SRR32288245.19191117	G0030	main	g0492	+	1	retained	sense	49	56	2	0	1			151	46	main	1
+SRR32288245	rna	2	SRR32288245.20070361	G0133	one-sided	g0484	-	0	retained	sense	24	60	2	6	0			126	42	no insert shown	0
+SRR32288245	rna	2	SRR32288245.21408755	G0055	one-sided	g0484	+	1	retained	sense	55	38	2	2	3			149	56	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.21704442	G0148	main	g0484	-	1	retained	sense	45	56	0	0	1			148	47	main	1
+SRR32288245	rna	2	SRR32288245.22015611	G0139	one-sided	g0484	+	1	retained	sense	78	24	0	0	0			151	49	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.22445626	G0064	main	g0475	+	1	retained	sense	50	52	1	0	0			151	49	main	1
+SRR32288245	rna	2	SRR32288245.22565661	G0148	main	g0484	-	1	retained	sense	32	72	0	0	0			151	47	main	1
+SRR32288245	rna	2	SRR32288245.22890287	G0031	main	g0475	-	1	retained	sense	53	51	1	1	2			151	47	main	1
+SRR32288245	rna	2	SRR32288245.23326329	G0173	main	g0458	+	1	retained	sense	24	22	0	0	2			100	54	main	1
+SRR32288245	rna	2	SRR32288245.24931399	G0192	one-sided	g0484	+	1	retained	sense	25	76	0	0	2			150	49	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.25693461	G0148	main	g0484	-	1	retained	sense	20	84	0	0	1			151	47	main	1
+SRR32288245	rna	2	SRR32288245.25958506	G0006	loose	g1179	+	0	retained	sense	47	37	3	15	3			151	67	no insert shown	0
+SRR32288245	rna	2	SRR32288245.26201946	G0190	main	g0446	-	1	retained	sense	66	36	3	2	3			151	49	main	1
+SRR32288245	rna	2	SRR32288245.28230222	G0052	main	g0458	-	1	retained	antisense	50	47	0	3	0			148	51	main	1
+SRR32288245	rna	2	SRR32288245.28457018	G0200	loose	g1335	+	0	retained	sense	20	52	3	13	3			151	79	no insert shown	0
+SRR32288245	rna	2	SRR32288245.28493506	G0031	main	g0475	-	1	retained	sense	53	51	2	1	2			151	47	main	1
+SRR32288245	rna	2	SRR32288245.28986172	G0135	main	g0500	-	1	retained	sense	44	52	0	0	1			151	55	main	1
+SRR32288245	rna	2	SRR32288245.30760518	G0095	one-sided	g0484	+	1	retained	sense	62	31	1	3	1			147	54	further, insert shown	1
+SRR32288245	rna	2	SRR32288245.31235050	G0036	main	g0458	+	1	retained	sense	54	49	1	2	2			151	48	main	1
+SRR32288245	rna	2	SRR32288245.31441236	G0006	loose	g1179	+	0	retained	sense	47	37	3	15	3			151	67	no insert shown	0
+SRR32288246	rna	1	SRR32288246.1006363	G0133	one-sided	g0484	-	0	retained	antisense	87	22	0	0	1			151	42	no insert shown	0
+SRR32288246	rna	1	SRR32288246.1964118	G0065	main	g0492	+	1	retained	antisense	40	40	2	3	2			128	48	main	1
+SRR32288246	rna	1	SRR32288246.2917176	G0187	main	g0500	+	1	retained	antisense	59	42	1	5	2			149	48	main	1
+SRR32288246	rna	1	SRR32288246.4583892	G0055	one-sided	g0484	+	1	retained	antisense	56	24	3	2	3			136	56	further, insert shown	1
+SRR32288246	rna	1	SRR32288246.6900094	G0130	one-sided	g0484	+	0	retained	antisense	77	27	1	2	0			146	42	no insert shown	0
+SRR32288246	rna	1	SRR32288246.8316883	G0152	loose	g0280	-	0	retained	antisense	24	55	2	25	3			131	52	no insert shown	0
+SRR32288246	rna	1	SRR32288246.8634089	G0095	one-sided	g0484	+	1	retained	antisense	52	31	3	6	0			137	54	further, insert shown	1
+SRR32288246	rna	1	SRR32288246.9037937	G0148	main	g0484	-	1	retained	antisense	76	28	2	1	1			151	47	main	1
+SRR32288246	rna	1	SRR32288246.10215118	G0095	one-sided	g0484	+	1	retained	antisense	64	24	1	3	2			142	54	further, insert shown	1
+SRR32288246	rna	1	SRR32288246.12679834	G0101	loose	g1335	+	0	retained	antisense	41	30	3	3	0			150	79	no insert shown	0
+SRR32288246	rna	1	SRR32288246.18470913	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288246	rna	1	SRR32288246.19378980	G0133	one-sided	g0484	-	0	retained	antisense	25	60	0	0	3			127	42	no insert shown	0
+SRR32288246	rna	1	SRR32288246.20297238	G0152	loose	g0280	-	0	retained	antisense	24	55	2	25	3			131	52	no insert shown	0
+SRR32288246	rna	1	SRR32288246.24301001	G0095	one-sided	g0484	+	1	retained	antisense	52	31	3	6	0			137	54	further, insert shown	1
+SRR32288246	rna	2	SRR32288246.1006363	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	3			149	42	no insert shown	0
+SRR32288246	rna	2	SRR32288246.1964118	G0065	main	g0492	+	1	retained	sense	40	40	2	2	2			128	48	main	1
+SRR32288246	rna	2	SRR32288246.2917176	G0187	main	g0500	+	1	retained	sense	59	42	1	5	2			149	48	main	1
+SRR32288246	rna	2	SRR32288246.3532587	G0035	main	g0500	+	1	retained	sense	63	42	0	2	2			150	45	main	1
+SRR32288246	rna	2	SRR32288246.4583892	G0055	one-sided	g0484	+	1	retained	sense	56	24	3	2	3			136	56	further, insert shown	1
+SRR32288246	rna	2	SRR32288246.5790896	G0048	one-sided	g0484	-	0	retained	sense	23	65	0	0	0			150	62	no insert shown	0
+SRR32288246	rna	2	SRR32288246.6783568	G0113	main	g0500	+	1	retained	sense	60	40	2	1	0			147	47	main	1
+SRR32288246	rna	2	SRR32288246.6900094	G0130	one-sided	g0484	+	0	retained	sense	77	27	1	2	2			146	42	no insert shown	0
+SRR32288246	rna	2	SRR32288246.7479115	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288246	rna	2	SRR32288246.8316883	G0152	loose	g0280	-	0	retained	sense	24	55	2	25	3			131	52	no insert shown	0
+SRR32288246	rna	2	SRR32288246.8634089	G0095	one-sided	g0484	+	1	retained	sense	52	31	3	6	0			137	54	further, insert shown	1
+SRR32288246	rna	2	SRR32288246.9037937	G0148	main	g0484	-	1	retained	sense	44	60	2	1	2			151	47	main	1
+SRR32288246	rna	2	SRR32288246.9917930	G0133	one-sided	g0484	-	0	retained	sense	26	83	0	0	1			151	42	no insert shown	0
+SRR32288246	rna	2	SRR32288246.10215118	G0095	one-sided	g0484	+	1	retained	sense	64	24	1	3	2			142	54	further, insert shown	1
+SRR32288246	rna	2	SRR32288246.13242630	G0191	main	g0500	-	0	retained	sense	76	31	3	0	1			151	44	main	0
+SRR32288246	rna	2	SRR32288246.14558033	G0113	main	g0500	+	1	retained	sense	83	21	0	0	0			151	47	main	1
+SRR32288246	rna	2	SRR32288246.18246695	G0191	main	g0500	-	0	retained	sense	76	31	3	0	0			151	44	main	0
+SRR32288246	rna	2	SRR32288246.19336527	G0035	main	g0500	+	1	retained	sense	63	42	0	2	2			150	45	main	1
+SRR32288246	rna	2	SRR32288246.19378980	G0133	one-sided	g0484	-	0	retained	sense	25	60	1	1	3			127	42	no insert shown	0
+SRR32288246	rna	2	SRR32288246.20040748	G0113	main	g0500	+	1	retained	sense	83	21	0	0	0			151	47	main	1
+SRR32288246	rna	2	SRR32288246.20297238	G0152	loose	g0280	-	0	retained	sense	24	55	2	25	3			131	52	no insert shown	0
+SRR32288246	rna	2	SRR32288246.22271854	G0148	main	g0484	-	1	retained	sense	63	40	2	1	2			150	47	main	1
+SRR32288246	rna	2	SRR32288246.24301001	G0095	one-sided	g0484	+	1	retained	sense	52	31	3	6	0			137	54	further, insert shown	1
+SRR32288246	rna	2	SRR32288246.29783692	G0031	main	g0475	-	1	retained	sense	53	50	1	1	2			150	47	main	1
+SRR32288247	rna	1	SRR32288247.2610300	G0029	main	g0500	+	1	retained	antisense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	1	SRR32288247.3136916	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288247	rna	1	SRR32288247.3619868	G0029	main	g0500	+	1	retained	antisense	59	43	0	0	1			149	47	main	1
+SRR32288247	rna	1	SRR32288247.5136412	G0029	main	g0500	+	1	retained	antisense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	1	SRR32288247.8463858	G0029	main	g0500	+	1	retained	antisense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	1	SRR32288247.10735743	G0148	main	g0484	-	1	retained	antisense	83	21	0	1	0			151	47	main	1
+SRR32288247	rna	1	SRR32288247.11121151	G0148	main	g0484	-	1	retained	antisense	83	21	0	1	0			151	47	main	1
+SRR32288247	rna	1	SRR32288247.13590437	G0055	one-sided	g0484	+	1	retained	antisense	46	35	1	6	3			137	56	further, insert shown	1
+SRR32288247	rna	1	SRR32288247.15699187	G0178	one-sided	g0484	+	0	retained	antisense	23	64	2	2	3			149	62	no insert shown	0
+SRR32288247	rna	1	SRR32288247.17333365	G0035	main	g0500	+	1	retained	sense	63	23	0	3	0			131	45	main	1
+SRR32288247	rna	1	SRR32288247.17365999	G0178	one-sided	g0484	+	0	retained	antisense	23	64	2	2	3			149	62	no insert shown	0
+SRR32288247	rna	1	SRR32288247.18062854	G0029	main	g0500	+	1	retained	antisense	52	39	0	1	0			138	47	main	1
+SRR32288247	rna	1	SRR32288247.18823935	G0162	main	g0500	+	0	retained	antisense	40	55	0	0	0			151	56	main	0
+SRR32288247	rna	1	SRR32288247.19601200	G0148	main	g0484	-	1	retained	antisense	77	27	0	1	0			151	47	main	1
+SRR32288247	rna	1	SRR32288247.20016308	G0135	main	g0500	-	1	retained	antisense	28	68	1	0	1			151	55	main	1
+SRR32288247	rna	1	SRR32288247.23025052	G0148	main	g0484	-	1	retained	antisense	67	37	0	0	0			151	47	main	1
+SRR32288247	rna	1	SRR32288247.25019026	G0162	main	g0500	+	0	retained	antisense	40	55	0	0	0			151	56	main	0
+SRR32288247	rna	1	SRR32288247.25429378	G0165	main	g0484	-	1	retained	antisense	63	40	3	1	1			151	48	main	1
+SRR32288247	rna	2	SRR32288247.2610300	G0029	main	g0500	+	1	retained	sense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	2	SRR32288247.3610523	G0035	main	g0500	+	1	retained	sense	54	52	0	3	3			151	45	main	1
+SRR32288247	rna	2	SRR32288247.3619868	G0029	main	g0500	+	1	retained	sense	59	43	0	0	1			149	47	main	1
+SRR32288247	rna	2	SRR32288247.4665782	G0148	main	g0484	-	1	retained	sense	28	74	0	0	0			149	47	main	1
+SRR32288247	rna	2	SRR32288247.5136412	G0029	main	g0500	+	1	retained	sense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	2	SRR32288247.8463858	G0029	main	g0500	+	1	retained	sense	61	26	1	0	1			134	47	main	1
+SRR32288247	rna	2	SRR32288247.9686936	G0035	main	g0500	+	1	retained	sense	54	52	0	3	3			151	45	main	1
+SRR32288247	rna	2	SRR32288247.10735743	G0148	main	g0484	-	1	retained	sense	28	74	0	0	0			149	47	main	1
+SRR32288247	rna	2	SRR32288247.11121151	G0148	main	g0484	-	1	retained	sense	24	79	0	1	1			150	47	main	1
+SRR32288247	rna	2	SRR32288247.13348653	G0148	main	g0484	-	1	retained	sense	45	59	0	0	0			151	47	main	1
+SRR32288247	rna	2	SRR32288247.13452838	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288247	rna	2	SRR32288247.13590437	G0055	one-sided	g0484	+	1	retained	sense	46	35	1	6	3			137	56	further, insert shown	1
+SRR32288247	rna	2	SRR32288247.14272321	G0148	main	g0484	-	1	retained	sense	28	75	0	0	0			150	47	main	1
+SRR32288247	rna	2	SRR32288247.17333365	G0035	main	g0500	+	1	retained	antisense	63	23	0	3	0			131	45	main	1
+SRR32288247	rna	2	SRR32288247.18062854	G0029	main	g0500	+	1	retained	sense	52	39	0	1	0			138	47	main	1
+SRR32288247	rna	2	SRR32288247.19601200	G0148	main	g0484	-	1	retained	sense	28	75	1	1	0			150	47	main	1
+SRR32288247	rna	2	SRR32288247.20460777	G0162	main	g0500	+	0	retained	sense	57	37	2	4	3			150	56	main	0
+SRR32288247	rna	2	SRR32288247.23025052	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288247	rna	2	SRR32288247.23662087	G0148	main	g0484	-	1	retained	sense	20	84	0	0	1			151	47	main	1
+SRR32288247	rna	2	SRR32288247.27114624	G0035	main	g0500	+	1	retained	sense	64	41	0	2	2			150	45	main	1
+SRR32288247	rna	2	SRR32288247.27627208	G0035	main	g0500	+	1	retained	sense	35	69	0	0	0			149	45	main	1
+SRR32288248	rna	1	SRR32288248.5053499	G0029	main	g0500	+	1	retained	antisense	54	50	0	4	1			151	47	main	1
+SRR32288248	rna	1	SRR32288248.6346346	G0103	one-sided	g0492	-	0	retained	antisense	29	43	3	7	1			151	79	no insert shown	0
+SRR32288248	rna	1	SRR32288248.7179299	G0148	main	g0484	-	1	retained	sense	21	83	0	0	1			151	47	main	1
+SRR32288248	rna	1	SRR32288248.7626584	G0038	one-sided	g0492	+	0	retained	antisense	48	23	1	1	1			150	79	no insert shown	0
+SRR32288248	rna	1	SRR32288248.7683288	G0029	main	g0500	+	1	retained	antisense	51	53	0	1	1			151	47	main	1
+SRR32288248	rna	1	SRR32288248.9009705	G0029	main	g0500	+	1	retained	antisense	51	53	0	1	1			151	47	main	1
+SRR32288248	rna	1	SRR32288248.14726547	G0133	one-sided	g0484	-	0	retained	antisense	24	80	1	0	1			146	42	no insert shown	0
+SRR32288248	rna	1	SRR32288248.15972398	G0038	one-sided	g0492	+	0	retained	antisense	48	23	1	1	1			150	79	no insert shown	0
+SRR32288248	rna	1	SRR32288248.16155775	G0113	main	g0500	+	1	retained	antisense	62	42	2	1	0			151	47	main	1
+SRR32288248	rna	1	SRR32288248.16963659	G0057	loose	g0762	-	0	retained	antisense	44	21	1	4	2			130	65	no insert shown	0
+SRR32288248	rna	1	SRR32288248.18496921	G0064	main	g0475	+	1	retained	antisense	30	72	0	0	0			151	49	main	1
+SRR32288248	rna	1	SRR32288248.18617227	G0030	main	g0492	+	1	retained	sense	41	46	1	1	2			133	46	main	1
+SRR32288248	rna	1	SRR32288248.19654674	G0135	main	g0500	-	1	retained	antisense	41	55	0	0	1			151	55	main	1
+SRR32288248	rna	1	SRR32288248.19704095	G0165	main	g0484	-	1	retained	antisense	62	41	2	1	0			151	48	main	1
+SRR32288248	rna	1	SRR32288248.20310280	G0135	main	g0500	-	1	retained	antisense	41	55	0	0	1			151	55	main	1
+SRR32288248	rna	1	SRR32288248.23509424	G0148	main	g0484	-	1	retained	antisense	61	43	1	0	0			151	47	main	1
+SRR32288248	rna	1	SRR32288248.24045059	G0064	main	g0475	+	1	retained	antisense	30	72	0	0	0			151	49	main	1
+SRR32288248	rna	1	SRR32288248.27086141	G0082	one-sided	g0045	+	0	retained	antisense	43	55	0	5	2			150	52	no insert shown	0
+SRR32288248	rna	1	SRR32288248.27376795	G0030	main	g0492	+	1	retained	antisense	41	46	2	1	2			133	46	main	1
+SRR32288248	rna	1	SRR32288248.29497548	G0029	main	g0500	+	1	retained	antisense	21	83	0	1	1			151	47	main	1
+SRR32288248	rna	1	SRR32288248.29609694	G0148	main	g0484	-	1	retained	antisense	84	20	0	0	0			151	47	main	1
+SRR32288248	rna	1	SRR32288248.29769860	G0165	main	g0484	-	1	retained	antisense	59	44	1	1	0			151	48	main	1
+SRR32288248	rna	1	SRR32288248.30334389	G0148	main	g0484	-	1	retained	antisense	84	20	0	0	0			151	47	main	1
+SRR32288248	rna	1	SRR32288248.31491581	G0030	main	g0492	+	1	retained	antisense	41	46	1	1	2			133	46	main	1
+SRR32288248	rna	1	SRR32288248.32878988	G0136	one-sided	g0492	+	0	retained	sense	47	24	3	6	2			150	79	no insert shown	0
+SRR32288248	rna	1	SRR32288248.33553527	G0130	one-sided	g0484	+	0	retained	antisense	78	31	1	3	0			151	42	no insert shown	0
+SRR32288248	rna	1	SRR32288248.33875185	G0173	main	g0458	+	1	retained	antisense	77	20	2	1	2			151	54	main	1
+SRR32288248	rna	1	SRR32288248.35414254	G0113	main	g0500	+	1	retained	antisense	62	42	2	1	0			151	47	main	1
+SRR32288248	rna	1	SRR32288248.36416728	G0207	one-sided	g0492	+	0	retained	sense	36	35	1	0	0			150	79	no insert shown	0
+SRR32288248	rna	2	SRR32288248.512314	G0133	one-sided	g0484	-	0	retained	sense	26	83	0	0	1			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.3210479	G0190	main	g0446	-	1	retained	sense	66	36	3	3	2			151	49	main	1
+SRR32288248	rna	2	SRR32288248.3210480	G0190	main	g0446	-	1	retained	sense	66	36	3	3	2			151	49	main	1
+SRR32288248	rna	2	SRR32288248.3210500	G0190	main	g0446	-	1	retained	sense	66	36	3	3	2			151	49	main	1
+SRR32288248	rna	2	SRR32288248.3781111	G0055	one-sided	g0484	+	1	retained	sense	65	28	1	7	2			149	56	further, insert shown	1
+SRR32288248	rna	2	SRR32288248.5317718	G0095	one-sided	g0484	+	1	retained	sense	45	50	3	5	1			149	54	further, insert shown	1
+SRR32288248	rna	2	SRR32288248.7179299	G0148	main	g0484	-	1	retained	antisense	84	20	0	0	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.9168560	G0029	main	g0500	+	1	retained	sense	60	44	0	0	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.11774680	G0130	one-sided	g0484	+	0	retained	sense	69	39	0	2	1			150	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.14517719	G0207	one-sided	g0492	+	0	retained	sense	36	35	1	0	0			150	79	no insert shown	0
+SRR32288248	rna	2	SRR32288248.14726547	G0133	one-sided	g0484	-	0	retained	sense	24	80	1	0	1			146	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.15594173	G0133	one-sided	g0484	-	0	retained	sense	42	67	0	0	1			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.16963659	G0057	loose	g0762	-	0	retained	sense	44	21	1	4	2			130	65	no insert shown	0
+SRR32288248	rna	2	SRR32288248.18372476	G0087	main	g0458	+	1	retained	sense	45	59	1	0	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.18496921	G0064	main	g0475	+	1	retained	sense	82	20	1	0	0			151	49	main	1
+SRR32288248	rna	2	SRR32288248.18617227	G0030	main	g0492	+	1	retained	antisense	41	46	1	1	2			133	46	main	1
+SRR32288248	rna	2	SRR32288248.19474533	G0133	one-sided	g0484	-	0	retained	sense	26	83	0	0	1			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.19655425	G0048	one-sided	g0484	-	0	retained	sense	29	60	1	0	0			151	62	no insert shown	0
+SRR32288248	rna	2	SRR32288248.19704095	G0165	main	g0484	-	1	retained	sense	24	78	0	1	1			150	48	main	1
+SRR32288248	rna	2	SRR32288248.20289498	G0130	one-sided	g0484	+	0	retained	sense	82	27	1	2	0			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.23465812	G0178	one-sided	g0484	+	0	retained	sense	65	23	2	1	0			150	62	no insert shown	0
+SRR32288248	rna	2	SRR32288248.23465839	G0178	one-sided	g0484	+	0	retained	sense	65	24	2	1	0			151	62	no insert shown	0
+SRR32288248	rna	2	SRR32288248.23509424	G0148	main	g0484	-	1	retained	sense	61	43	1	0	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.23598836	G0135	main	g0500	-	1	retained	sense	39	54	0	0	1			148	55	main	1
+SRR32288248	rna	2	SRR32288248.24045059	G0064	main	g0475	+	1	retained	sense	82	20	1	0	0			151	49	main	1
+SRR32288248	rna	2	SRR32288248.27376795	G0030	main	g0492	+	1	retained	sense	41	46	1	1	2			133	46	main	1
+SRR32288248	rna	2	SRR32288248.27746239	G0031	main	g0475	-	1	retained	antisense	46	58	3	0	3			151	47	main	1
+SRR32288248	rna	2	SRR32288248.28709862	G0107	main	g0500	+	1	retained	antisense	43	57	0	1	2			151	51	main	1
+SRR32288248	rna	2	SRR32288248.28757732	G0148	main	g0484	-	1	retained	sense	63	39	0	0	0			149	47	main	1
+SRR32288248	rna	2	SRR32288248.28757733	G0148	main	g0484	-	1	retained	sense	65	39	0	0	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.28989800	G0030	main	g0492	+	1	retained	sense	39	65	0	1	1			150	46	main	1
+SRR32288248	rna	2	SRR32288248.29497548	G0029	main	g0500	+	1	retained	sense	59	45	0	1	0			151	47	main	1
+SRR32288248	rna	2	SRR32288248.29609694	G0148	main	g0484	-	1	retained	sense	21	83	0	0	1			151	47	main	1
+SRR32288248	rna	2	SRR32288248.30334389	G0148	main	g0484	-	1	retained	sense	80	23	0	0	0			150	47	main	1
+SRR32288248	rna	2	SRR32288248.30747689	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288248	rna	2	SRR32288248.30943207	G0162	main	g0500	+	0	retained	sense	62	32	2	3	2			150	56	main	0
+SRR32288248	rna	2	SRR32288248.31367037	G0148	main	g0484	-	1	retained	sense	21	81	0	0	1			149	47	main	1
+SRR32288248	rna	2	SRR32288248.31491581	G0030	main	g0492	+	1	retained	sense	41	46	1	1	2			133	46	main	1
+SRR32288248	rna	2	SRR32288248.32688378	G0130	one-sided	g0484	+	0	retained	sense	49	60	1	2	1			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.33553527	G0130	one-sided	g0484	+	0	retained	sense	78	31	1	3	0			151	42	no insert shown	0
+SRR32288248	rna	2	SRR32288248.35056224	G0055	one-sided	g0484	+	1	retained	sense	72	23	1	8	2			151	56	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.3654949	G0055	one-sided	g0484	+	1	retained	antisense	56	25	2	5	2			137	56	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.4383546	G0051	one-sided	g0484	+	1	retained	antisense	67	20	1	2	0			141	54	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.5309239	G0152	loose	g0280	-	0	retained	antisense	27	57	3	23	2			136	52	no insert shown	0
+SRR32288249	rna	1	SRR32288249.5483444	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288249	rna	1	SRR32288249.7090468	G0031	main	g0475	-	1	retained	sense	32	51	2	0	2			130	47	main	1
+SRR32288249	rna	1	SRR32288249.7091774	G0031	main	g0475	-	1	retained	sense	32	51	2	0	2			130	47	main	1
+SRR32288249	rna	1	SRR32288249.7105319	G0100	one-sided	g0492	+	1	retained	sense	35	74	0	1	1			151	42	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.7188192	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288249	rna	1	SRR32288249.7747650	G0029	main	g0500	+	1	retained	antisense	53	51	0	1	1			151	47	main	1
+SRR32288249	rna	1	SRR32288249.9558498	G0165	main	g0484	-	1	retained	antisense	61	41	3	1	1			150	48	main	1
+SRR32288249	rna	1	SRR32288249.10807919	G0051	one-sided	g0484	+	1	retained	antisense	45	52	1	1	3			151	54	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.11258615	G0055	one-sided	g0484	+	1	retained	antisense	65	30	1	7	2			151	56	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.11434237	G0047	one-sided	g0492	+	0	retained	antisense	51	21	0	1	0			151	79	no insert shown	0
+SRR32288249	rna	1	SRR32288249.14248700	G0152	loose	g0280	-	0	retained	antisense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	1	SRR32288249.14839202	G0030	main	g0492	+	1	retained	antisense	49	56	1	0	1			151	46	main	1
+SRR32288249	rna	1	SRR32288249.16250152	G0031	main	g0475	-	1	retained	antisense	43	60	3	0	3			150	47	main	1
+SRR32288249	rna	1	SRR32288249.16311383	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288249	rna	1	SRR32288249.17494810	G0100	one-sided	g0492	+	1	retained	sense	35	74	0	1	1			151	42	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.18275611	G0055	one-sided	g0484	+	1	retained	antisense	60	29	1	7	2			145	56	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.20527362	G0148	main	g0484	-	1	retained	antisense	83	21	0	1	0			151	47	main	1
+SRR32288249	rna	1	SRR32288249.20941037	G0152	loose	g0280	-	0	retained	antisense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	1	SRR32288249.21448342	G0152	loose	g0280	-	0	retained	antisense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	1	SRR32288249.22480006	G0103	one-sided	g0492	-	0	retained	sense	28	43	1	4	2			150	79	no insert shown	0
+SRR32288249	rna	1	SRR32288249.22767947	G0146	main	g0500	+	1	retained	sense	37	65	0	0	3			151	49	main	1
+SRR32288249	rna	1	SRR32288249.22913646	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288249	rna	1	SRR32288249.23327998	G0031	main	g0475	-	1	retained	antisense	75	29	2	2	2			151	47	main	1
+SRR32288249	rna	1	SRR32288249.24962623	G0095	one-sided	g0484	+	1	retained	antisense	45	52	3	5	1			151	54	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.26841612	G0031	main	g0475	-	1	retained	sense	28	63	0	1	2			138	47	main	1
+SRR32288249	rna	1	SRR32288249.26863643	G0152	loose	g0280	-	0	retained	sense	28	49	3	24	2			129	52	no insert shown	0
+SRR32288249	rna	1	SRR32288249.27718504	G0100	one-sided	g0492	+	1	retained	antisense	84	24	3	29	3			150	42	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.27949651	G0031	main	g0475	-	1	retained	antisense	53	51	0	1	0			151	47	main	1
+SRR32288249	rna	1	SRR32288249.28179722	G0165	main	g0484	-	1	retained	antisense	61	41	3	2	0			150	48	main	1
+SRR32288249	rna	1	SRR32288249.28179723	G0165	main	g0484	-	1	retained	antisense	61	41	2	1	0			150	48	main	1
+SRR32288249	rna	1	SRR32288249.28520020	G0031	main	g0475	-	1	retained	sense	22	82	0	1	3			151	47	main	1
+SRR32288249	rna	1	SRR32288249.31843581	G0133	one-sided	g0484	-	0	retained	antisense	23	62	0	0	0			127	42	no insert shown	0
+SRR32288249	rna	1	SRR32288249.31947298	G0057	loose	g0762	-	0	retained	antisense	55	30	1	4	3			150	65	no insert shown	0
+SRR32288249	rna	1	SRR32288249.32226587	G0029	main	g0500	+	1	retained	antisense	51	53	1	1	3			151	47	main	1
+SRR32288249	rna	1	SRR32288249.32645828	G0148	main	g0484	-	1	retained	sense	61	42	0	0	0			150	47	main	1
+SRR32288249	rna	1	SRR32288249.33720374	G0100	one-sided	g0492	+	1	retained	sense	73	24	3	28	3			139	42	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.34081108	G0055	one-sided	g0484	+	1	retained	antisense	75	20	3	3	3			151	56	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.35845410	G0047	one-sided	g0492	+	0	retained	antisense	51	21	0	1	0			151	79	no insert shown	0
+SRR32288249	rna	1	SRR32288249.38164044	G0066	one-sided	g0484	+	1	retained	antisense	45	52	3	8	1			151	54	further, insert shown	1
+SRR32288249	rna	1	SRR32288249.38983383	G0100	one-sided	g0492	+	1	retained	sense	35	74	0	1	1			151	42	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.245713	G0055	one-sided	g0484	+	1	retained	sense	60	35	1	5	2			151	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.627105	G0029	main	g0500	+	1	retained	sense	60	44	0	3	0			151	47	main	1
+SRR32288249	rna	2	SRR32288249.1990463	G0130	one-sided	g0484	+	0	retained	sense	45	64	0	2	3			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.2144453	G0148	main	g0484	-	1	retained	sense	80	23	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.2378198	G0204	loose	g0069	-	0	retained	sense	53	29	2	1	0			149	41	no insert shown	0
+SRR32288249	rna	2	SRR32288249.2510848	G0148	main	g0484	-	1	retained	sense	45	58	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.3654949	G0055	one-sided	g0484	+	1	retained	sense	56	25	2	5	2			137	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.4383546	G0051	one-sided	g0484	+	1	retained	sense	67	20	0	2	0			141	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.5185110	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288249	rna	2	SRR32288249.7090468	G0031	main	g0475	-	1	retained	antisense	32	51	2	0	2			130	47	main	1
+SRR32288249	rna	2	SRR32288249.7091774	G0031	main	g0475	-	1	retained	antisense	32	51	2	0	2			130	47	main	1
+SRR32288249	rna	2	SRR32288249.7590195	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.9882095	G0029	main	g0500	+	1	retained	sense	60	44	0	3	0			151	47	main	1
+SRR32288249	rna	2	SRR32288249.10312438	G0092	main	g0484	-	0	retained	sense	31	74	0	0	0			151	46	main	0
+SRR32288249	rna	2	SRR32288249.10807919	G0051	one-sided	g0484	+	1	retained	sense	71	26	2	1	3			151	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.11258615	G0055	one-sided	g0484	+	1	retained	sense	68	26	1	7	2			150	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.11720112	G0165	main	g0484	-	1	retained	sense	54	48	2	1	2			150	48	main	1
+SRR32288249	rna	2	SRR32288249.12349598	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288249	rna	2	SRR32288249.12349599	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288249	rna	2	SRR32288249.12510812	G0135	main	g0500	-	1	retained	sense	39	56	0	0	1			150	55	main	1
+SRR32288249	rna	2	SRR32288249.13023217	G0135	main	g0500	-	1	retained	sense	39	56	0	1	1			150	55	main	1
+SRR32288249	rna	2	SRR32288249.14248700	G0152	loose	g0280	-	0	retained	sense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	2	SRR32288249.14463091	G0204	loose	g0069	-	0	retained	sense	30	80	3	3	1			151	41	no insert shown	0
+SRR32288249	rna	2	SRR32288249.17053880	G0133	one-sided	g0484	-	0	retained	sense	47	61	0	0	0			150	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.17287921	G0165	main	g0484	-	1	retained	sense	54	48	2	1	2			150	48	main	1
+SRR32288249	rna	2	SRR32288249.18194572	G0064	main	g0475	+	1	retained	sense	33	68	0	0	0			150	49	main	1
+SRR32288249	rna	2	SRR32288249.18275611	G0055	one-sided	g0484	+	1	retained	sense	60	29	1	7	2			145	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.18740685	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288249	rna	2	SRR32288249.19575753	G0148	main	g0484	-	1	retained	sense	45	58	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.20321298	G0092	main	g0484	-	0	retained	sense	40	62	0	0	0			148	46	main	0
+SRR32288249	rna	2	SRR32288249.20527362	G0148	main	g0484	-	1	retained	sense	60	43	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.20703117	G0036	main	g0458	+	1	retained	sense	49	54	1	1	2			151	48	main	1
+SRR32288249	rna	2	SRR32288249.20703146	G0036	main	g0458	+	1	retained	sense	49	54	1	1	2			151	48	main	1
+SRR32288249	rna	2	SRR32288249.20941037	G0152	loose	g0280	-	0	retained	sense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	2	SRR32288249.21448342	G0152	loose	g0280	-	0	retained	sense	27	59	3	23	2			138	52	no insert shown	0
+SRR32288249	rna	2	SRR32288249.21711696	G0130	one-sided	g0484	+	0	retained	sense	52	57	1	1	0			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.22724648	G0051	one-sided	g0484	+	1	retained	antisense	65	32	0	2	2			151	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.23327998	G0031	main	g0475	-	1	retained	sense	44	58	0	1	2			149	47	main	1
+SRR32288249	rna	2	SRR32288249.23739616	G0135	main	g0500	-	1	retained	sense	39	56	0	0	1			150	55	main	1
+SRR32288249	rna	2	SRR32288249.24280736	G0070	one-sided	g0492	-	1	retained	sense	23	20	0	2	0			151	108	no insert shown	0
+SRR32288249	rna	2	SRR32288249.24962623	G0095	one-sided	g0484	+	1	retained	sense	45	50	3	5	1			149	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.26413696	G0148	main	g0484	-	1	retained	sense	27	76	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.26841612	G0031	main	g0475	-	1	retained	antisense	28	63	0	0	1			138	47	main	1
+SRR32288249	rna	2	SRR32288249.26863643	G0152	loose	g0280	-	0	retained	antisense	28	49	3	24	2			129	52	no insert shown	0
+SRR32288249	rna	2	SRR32288249.27383858	G0148	main	g0484	-	1	retained	sense	21	81	0	1	0			149	47	main	1
+SRR32288249	rna	2	SRR32288249.27949651	G0031	main	g0475	-	1	retained	sense	44	57	0	1	0			148	47	main	1
+SRR32288249	rna	2	SRR32288249.27956121	G0165	main	g0484	-	1	retained	sense	53	48	3	1	3			149	48	main	1
+SRR32288249	rna	2	SRR32288249.28117860	G0092	main	g0484	-	0	retained	sense	31	74	0	0	0			151	46	main	0
+SRR32288249	rna	2	SRR32288249.28157146	G0162	main	g0500	+	0	retained	sense	53	41	1	3	3			150	56	main	0
+SRR32288249	rna	2	SRR32288249.28167896	G0162	main	g0500	+	0	retained	sense	54	41	1	3	3			151	56	main	0
+SRR32288249	rna	2	SRR32288249.28432308	G0148	main	g0484	-	1	retained	sense	80	23	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.28432328	G0148	main	g0484	-	1	retained	sense	80	23	0	0	0			150	47	main	1
+SRR32288249	rna	2	SRR32288249.28816592	G0162	main	g0500	+	0	retained	sense	53	41	1	3	3			150	56	main	0
+SRR32288249	rna	2	SRR32288249.29595324	G0031	main	g0475	-	1	retained	sense	53	51	2	1	2			151	47	main	1
+SRR32288249	rna	2	SRR32288249.29595354	G0031	main	g0475	-	1	retained	sense	53	51	2	1	2			151	47	main	1
+SRR32288249	rna	2	SRR32288249.31588717	G0051	one-sided	g0484	+	1	retained	sense	62	31	1	2	2			147	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.31717443	G0130	one-sided	g0484	+	0	retained	sense	77	32	1	2	1			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.31843581	G0133	one-sided	g0484	-	0	retained	sense	23	62	0	0	0			127	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.31886795	G0130	one-sided	g0484	+	0	retained	sense	77	32	0	2	1			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.32226587	G0029	main	g0500	+	1	retained	sense	65	39	1	1	2			151	47	main	1
+SRR32288249	rna	2	SRR32288249.32382811	G0051	one-sided	g0484	+	1	retained	sense	64	32	2	1	1			150	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.32645828	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288249	rna	2	SRR32288249.32807877	G0148	main	g0484	-	1	retained	sense	20	84	0	0	1			151	47	main	1
+SRR32288249	rna	2	SRR32288249.33720374	G0100	one-sided	g0492	+	1	retained	antisense	73	24	3	28	3			139	42	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.34081108	G0055	one-sided	g0484	+	1	retained	sense	75	20	3	3	3			151	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.34742099	G0130	one-sided	g0484	+	0	retained	sense	77	32	0	2	1			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.35010121	G0064	main	g0475	+	1	retained	sense	33	68	0	0	0			150	49	main	1
+SRR32288249	rna	2	SRR32288249.35384857	G0055	one-sided	g0484	+	1	retained	sense	60	35	1	4	2			151	56	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.35966317	G0165	main	g0484	-	1	retained	sense	54	48	2	1	2			150	48	main	1
+SRR32288249	rna	2	SRR32288249.36395368	G0204	loose	g0069	-	0	retained	sense	53	29	2	1	0			149	41	no insert shown	0
+SRR32288249	rna	2	SRR32288249.36395398	G0204	loose	g0069	-	0	retained	sense	53	29	2	1	0			149	41	no insert shown	0
+SRR32288249	rna	2	SRR32288249.38164044	G0066	one-sided	g0484	+	1	retained	sense	45	50	3	8	1			149	54	further, insert shown	1
+SRR32288249	rna	2	SRR32288249.38638743	G0130	one-sided	g0484	+	0	retained	sense	78	31	0	2	1			151	42	no insert shown	0
+SRR32288249	rna	2	SRR32288249.40045100	G0051	one-sided	g0484	+	1	retained	sense	77	20	1	2	1			151	54	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.2052032	G0165	main	g0484	-	1	retained	antisense	37	66	3	1	1			151	48	main	1
+SRR32288250	rna	1	SRR32288250.7013069	G0005	main	g0458	+	1	retained	antisense	62	38	3	1	1			150	50	main	1
+SRR32288250	rna	1	SRR32288250.10645262	G0197	main	g0483	-	0	retained	antisense	76	29	0	0	0			151	46	main	0
+SRR32288250	rna	1	SRR32288250.11091651	G0046	loose	g1348	-	0	retained	sense	47	43	0	2	1			151	61	no insert shown	0
+SRR32288250	rna	1	SRR32288250.11294742	G0133	one-sided	g0484	-	0	retained	antisense	82	24	1	4	3			148	42	no insert shown	0
+SRR32288250	rna	1	SRR32288250.11762194	G0051	one-sided	g0484	+	1	retained	antisense	67	21	1	3	3			142	54	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.13113940	G0031	main	g0475	-	1	retained	antisense	53	51	1	1	2			151	47	main	1
+SRR32288250	rna	1	SRR32288250.24682348	G0031	main	g0475	-	1	retained	antisense	51	53	0	0	1			151	47	main	1
+SRR32288250	rna	1	SRR32288250.25774654	G0133	one-sided	g0484	-	0	retained	sense	27	61	0	0	0			130	42	no insert shown	0
+SRR32288250	rna	1	SRR32288250.27038743	G0030	main	g0492	+	1	retained	antisense	57	48	2	1	3			151	46	main	1
+SRR32288250	rna	1	SRR32288250.29458843	G0087	main	g0458	+	1	retained	antisense	73	31	2	1	1			151	47	main	1
+SRR32288250	rna	1	SRR32288250.30810849	G0035	main	g0500	+	1	retained	antisense	56	50	0	3	3			151	45	main	1
+SRR32288250	rna	1	SRR32288250.31113536	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288250	rna	1	SRR32288250.32523707	G0051	one-sided	g0484	+	1	retained	antisense	54	43	0	1	0			151	54	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.32581246	G0058	one-sided	g0492	-	0	retained	sense	22	49	0	1	1			150	79	no insert shown	0
+SRR32288250	rna	1	SRR32288250.32703661	G0051	one-sided	g0484	+	1	retained	antisense	67	21	1	3	3			142	54	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.32740230	G0165	main	g0484	-	1	retained	antisense	61	41	3	1	0			150	48	main	1
+SRR32288250	rna	1	SRR32288250.32931562	G0187	main	g0500	+	1	retained	antisense	60	20	1	0	1			128	48	main	1
+SRR32288250	rna	1	SRR32288250.33705000	G0031	main	g0475	-	1	retained	antisense	68	36	1	1	2			151	47	main	1
+SRR32288250	rna	1	SRR32288250.33714407	G0055	one-sided	g0484	+	1	retained	sense	56	30	3	2	3			142	56	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.34785036	G0055	one-sided	g0484	+	1	retained	sense	56	30	3	2	3			142	56	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.35044933	G0095	one-sided	g0484	+	1	retained	antisense	52	45	1	2	2			151	54	further, insert shown	1
+SRR32288250	rna	1	SRR32288250.38761019	G0035	main	g0500	+	1	retained	sense	53	53	0	4	3			151	45	main	1
+SRR32288250	rna	1	SRR32288250.39610822	G0046	loose	g1348	-	0	retained	antisense	65	24	1	2	1			150	61	no insert shown	0
+SRR32288250	rna	1	SRR32288250.40887214	G0038	one-sided	g0492	+	0	retained	antisense	27	45	2	2	2			151	79	no insert shown	0
+SRR32288250	rna	1	SRR32288250.41508997	G0133	one-sided	g0484	-	0	retained	antisense	87	22	0	0	0			151	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.90047	G0030	main	g0492	+	1	retained	sense	22	83	1	0	2			151	46	main	1
+SRR32288250	rna	2	SRR32288250.140433	G0031	main	g0475	-	1	retained	sense	44	58	0	1	0			149	47	main	1
+SRR32288250	rna	2	SRR32288250.5584172	G0135	main	g0500	-	1	retained	antisense	36	60	0	0	1			151	55	main	1
+SRR32288250	rna	2	SRR32288250.11091651	G0046	loose	g1348	-	0	retained	antisense	65	24	1	2	1			150	61	no insert shown	0
+SRR32288250	rna	2	SRR32288250.11294742	G0133	one-sided	g0484	-	0	retained	sense	82	24	1	4	3			148	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.11762194	G0051	one-sided	g0484	+	1	retained	sense	67	21	1	3	3			142	54	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.14253788	G0092	main	g0484	-	0	retained	sense	37	67	1	0	0			150	46	main	0
+SRR32288250	rna	2	SRR32288250.16815048	G0048	one-sided	g0484	-	0	retained	sense	39	50	0	0	1			151	62	no insert shown	0
+SRR32288250	rna	2	SRR32288250.16995444	G0204	loose	g0069	-	0	retained	sense	53	40	2	2	0			150	41	no insert shown	0
+SRR32288250	rna	2	SRR32288250.21697318	G0133	one-sided	g0484	-	0	retained	sense	32	77	0	0	1			151	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.21697338	G0133	one-sided	g0484	-	0	retained	sense	32	77	0	0	1			151	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.21943184	G0148	main	g0484	-	1	retained	sense	21	83	0	0	1			151	47	main	1
+SRR32288250	rna	2	SRR32288250.24682348	G0031	main	g0475	-	1	retained	sense	44	58	0	0	2			149	47	main	1
+SRR32288250	rna	2	SRR32288250.24732388	G0165	main	g0484	-	1	retained	sense	44	58	3	1	1			150	48	main	1
+SRR32288250	rna	2	SRR32288250.25774654	G0133	one-sided	g0484	-	0	retained	antisense	27	61	0	0	0			130	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.30810849	G0035	main	g0500	+	1	retained	sense	56	50	0	3	3			151	45	main	1
+SRR32288250	rna	2	SRR32288250.31318160	G0130	one-sided	g0484	+	0	retained	sense	60	48	0	2	3			150	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.32523707	G0051	one-sided	g0484	+	1	retained	sense	56	40	0	1	0			150	54	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.32703661	G0051	one-sided	g0484	+	1	retained	sense	67	21	1	3	3			142	54	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.32740230	G0165	main	g0484	-	1	retained	sense	38	64	0	1	1			150	48	main	1
+SRR32288250	rna	2	SRR32288250.32931562	G0187	main	g0500	+	1	retained	sense	60	20	1	0	1			128	48	main	1
+SRR32288250	rna	2	SRR32288250.33072617	G0031	main	g0475	-	1	retained	sense	61	43	1	1	2			151	47	main	1
+SRR32288250	rna	2	SRR32288250.33274850	G0163	one-sided	g0114	+	0	retained	sense	39	51	1	2	0			151	61	no insert shown	0
+SRR32288250	rna	2	SRR32288250.33527208	G0148	main	g0484	-	1	retained	sense	20	84	0	0	1			151	47	main	1
+SRR32288250	rna	2	SRR32288250.33705000	G0031	main	g0475	-	1	retained	sense	44	58	0	1	2			149	47	main	1
+SRR32288250	rna	2	SRR32288250.33714407	G0055	one-sided	g0484	+	1	retained	antisense	56	30	3	2	3			142	56	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.34186077	G0178	one-sided	g0484	+	0	retained	sense	65	24	3	2	0			151	62	no insert shown	0
+SRR32288250	rna	2	SRR32288250.34186078	G0178	one-sided	g0484	+	0	retained	sense	65	24	3	2	0			151	62	no insert shown	0
+SRR32288250	rna	2	SRR32288250.34785036	G0055	one-sided	g0484	+	1	retained	antisense	56	30	3	2	3			142	56	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.35058494	G0190	main	g0446	-	1	retained	sense	69	31	3	3	0			149	49	main	1
+SRR32288250	rna	2	SRR32288250.35242077	G0148	main	g0484	-	1	retained	sense	34	70	0	0	0			151	47	main	1
+SRR32288250	rna	2	SRR32288250.37222865	G0095	one-sided	g0484	+	1	retained	sense	49	48	3	3	1			151	54	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.37889601	G0133	one-sided	g0484	-	0	retained	sense	27	82	3	2	3			151	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.38761019	G0035	main	g0500	+	1	retained	antisense	42	64	0	4	3			151	45	main	1
+SRR32288250	rna	2	SRR32288250.39610822	G0046	loose	g1348	-	0	retained	sense	47	43	0	2	1			151	61	no insert shown	0
+SRR32288250	rna	2	SRR32288250.41132521	G0055	one-sided	g0484	+	1	retained	sense	67	26	2	3	3			149	56	further, insert shown	1
+SRR32288250	rna	2	SRR32288250.41508997	G0133	one-sided	g0484	-	0	retained	sense	45	64	0	0	0			151	42	no insert shown	0
+SRR32288250	rna	2	SRR32288250.41968894	G0030	main	g0492	+	1	retained	sense	22	83	1	0	2			151	46	main	1
+SRR32288250	rna	2	SRR32288250.41968922	G0030	main	g0492	+	1	retained	sense	22	83	1	0	2			151	46	main	1
+SRR32288250	rna	2	SRR32288250.42009431	G0163	one-sided	g0114	+	0	retained	sense	39	51	1	2	0			151	61	no insert shown	0
+SRR32288251	rna	1	SRR32288251.593971	G0162	main	g0500	+	0	retained	antisense	69	26	0	0	0			151	56	main	0
+SRR32288251	rna	1	SRR32288251.1758871	G0133	one-sided	g0484	-	0	retained	antisense	26	62	0	0	0			130	42	no insert shown	0
+SRR32288251	rna	1	SRR32288251.2720111	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288251	rna	1	SRR32288251.2814563	G0095	one-sided	g0484	+	1	retained	sense	67	28	1	1	1			149	54	further, insert shown	1
+SRR32288251	rna	1	SRR32288251.4291820	G0133	one-sided	g0484	-	0	retained	antisense	78	31	0	0	0			151	42	no insert shown	0
+SRR32288251	rna	1	SRR32288251.4291847	G0133	one-sided	g0484	-	0	retained	antisense	78	31	0	0	0			151	42	no insert shown	0
+SRR32288251	rna	1	SRR32288251.5263421	G0162	main	g0500	+	0	retained	antisense	54	41	0	0	0			151	56	main	0
+SRR32288251	rna	1	SRR32288251.6930284	G0029	main	g0500	+	1	retained	antisense	56	48	1	0	1			151	47	main	1
+SRR32288251	rna	1	SRR32288251.7351595	G0162	main	g0500	+	0	retained	antisense	67	28	0	0	0			151	56	main	0
+SRR32288251	rna	1	SRR32288251.7351596	G0162	main	g0500	+	0	retained	antisense	67	28	0	0	0			151	56	main	0
+SRR32288251	rna	1	SRR32288251.7829194	G0029	main	g0500	+	1	retained	antisense	56	48	1	0	1			151	47	main	1
+SRR32288251	rna	1	SRR32288251.7853353	G0031	main	g0475	-	1	retained	antisense	41	63	0	0	2			151	47	main	1
+SRR32288251	rna	1	SRR32288251.10440490	G0162	main	g0500	+	0	retained	antisense	67	28	0	0	0			151	56	main	0
+SRR32288251	rna	1	SRR32288251.11109131	G0087	main	g0458	+	1	retained	antisense	74	30	1	0	0			151	47	main	1
+SRR32288251	rna	1	SRR32288251.11729555	G0029	main	g0500	+	1	retained	antisense	74	28	2	0	1			149	47	main	1
+SRR32288251	rna	1	SRR32288251.11832347	G0148	main	g0484	-	1	retained	antisense	83	21	0	1	0			151	47	main	1
+SRR32288251	rna	1	SRR32288251.13199297	G0031	main	g0475	-	1	retained	antisense	78	25	3	1	1			150	47	main	1
+SRR32288251	rna	1	SRR32288251.13203785	G0031	main	g0475	-	1	retained	antisense	78	25	3	1	1			150	47	main	1
+SRR32288251	rna	1	SRR32288251.13680067	G0148	main	g0484	-	1	retained	antisense	83	21	0	0	0			151	47	main	1
+SRR32288251	rna	1	SRR32288251.17404397	G0165	main	g0484	-	1	retained	antisense	59	44	1	1	0			151	48	main	1
+SRR32288251	rna	1	SRR32288251.19116681	G0031	main	g0475	-	1	retained	antisense	41	63	0	0	3			151	47	main	1
+SRR32288251	rna	1	SRR32288251.19504391	G0121	one-sided	g0484	+	0	retained	sense	24	70	0	1	1			150	56	no insert shown	0
+SRR32288251	rna	1	SRR32288251.20042080	G0062	main	g0045	-	0	retained	sense	42	27	0	1	0			145	76	main	0
+SRR32288251	rna	1	SRR32288251.20325268	G0133	one-sided	g0484	-	0	retained	antisense	27	62	1	0	0			131	42	no insert shown	0
+SRR32288251	rna	1	SRR32288251.20881677	G0133	one-sided	g0484	-	0	retained	antisense	78	31	0	0	0			151	42	no insert shown	0
+SRR32288251	rna	1	SRR32288251.21345329	G0031	main	g0475	-	1	retained	sense	41	62	2	0	3			150	47	main	1
+SRR32288251	rna	1	SRR32288251.22014497	G0095	one-sided	g0484	+	1	retained	antisense	38	30	1	1	1			122	54	further, insert shown	1
+SRR32288251	rna	1	SRR32288251.23217043	G0204	loose	g0069	-	0	retained	antisense	53	21	1	1	0			150	41	no insert shown	0
+SRR32288251	rna	1	SRR32288251.23981691	G0031	main	g0475	-	1	retained	antisense	75	29	0	1	1			151	47	main	1
+SRR32288251	rna	1	SRR32288251.24765294	G0162	main	g0500	+	0	retained	antisense	58	37	2	4	3			151	56	main	0
+SRR32288251	rna	1	SRR32288251.26171134	G0087	main	g0458	+	1	retained	antisense	38	24	1	0	0			109	47	main	1
+SRR32288251	rna	1	SRR32288251.26526113	G0204	loose	g0069	-	0	retained	antisense	53	55	1	1	0			151	41	no insert shown	0
+SRR32288251	rna	1	SRR32288251.27171356	G0029	main	g0500	+	1	retained	antisense	56	48	1	0	1			151	47	main	1
+SRR32288251	rna	1	SRR32288251.28599055	G0031	main	g0475	-	1	retained	sense	53	51	1	0	2			151	47	main	1
+SRR32288251	rna	1	SRR32288251.28607400	G0031	main	g0475	-	1	retained	antisense	50	54	0	0	0			151	47	main	1
+SRR32288251	rna	1	SRR32288251.29716453	G0162	main	g0500	+	0	retained	sense	25	26	0	0	0			107	56	main	0
+SRR32288251	rna	1	SRR32288251.30505217	G0031	main	g0475	-	1	retained	antisense	53	51	2	0	3			151	47	main	1
+SRR32288251	rna	1	SRR32288251.30822703	G0029	main	g0500	+	1	retained	antisense	56	48	1	0	1			151	47	main	1
+SRR32288251	rna	1	SRR32288251.31439944	G0087	main	g0458	+	1	retained	antisense	74	30	3	0	0			151	47	main	1
+SRR32288251	rna	1	SRR32288251.31715286	G0030	main	g0492	+	1	retained	antisense	21	84	1	0	3			151	46	main	1
+SRR32288251	rna	1	SRR32288251.32029344	G0165	main	g0484	-	1	retained	antisense	62	41	2	1	0			151	48	main	1
+SRR32288251	rna	1	SRR32288251.34533107	G0149	main	g0483	-	1	removed	antisense	64	84	3	0	3	49	80-83	151	3	main	1
+SRR32288251	rna	1	SRR32288251.34592522	G0162	main	g0500	+	0	retained	antisense	58	37	2	4	3			151	56	main	0
+SRR32288251	rna	1	SRR32288251.34630826	G0031	main	g0475	-	1	retained	antisense	75	29	2	0	2			151	47	main	1
+SRR32288251	rna	1	SRR32288251.34630852	G0031	main	g0475	-	1	retained	antisense	75	29	2	0	2			151	47	main	1
+SRR32288251	rna	1	SRR32288251.34914182	G0107	main	g0500	+	1	retained	antisense	43	57	0	0	0			151	51	main	1
+SRR32288251	rna	2	SRR32288251.1758871	G0133	one-sided	g0484	-	0	retained	sense	26	62	0	0	0			130	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.3108057	G0030	main	g0492	+	1	retained	sense	45	59	1	1	1			150	46	main	1
+SRR32288251	rna	2	SRR32288251.3932320	G0204	loose	g0069	-	0	retained	sense	53	49	1	1	0			151	41	no insert shown	0
+SRR32288251	rna	2	SRR32288251.4291820	G0133	one-sided	g0484	-	0	retained	sense	38	69	0	0	0			149	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.4291847	G0133	one-sided	g0484	-	0	retained	sense	38	69	0	0	0			149	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.5383658	G0130	one-sided	g0484	+	0	retained	sense	82	27	1	2	0			151	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.5383659	G0130	one-sided	g0484	+	0	retained	sense	82	27	1	2	0			151	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.5644105	G0031	main	g0475	-	1	retained	sense	53	51	2	0	1			151	47	main	1
+SRR32288251	rna	2	SRR32288251.5943017	G0178	one-sided	g0484	+	0	retained	sense	39	49	1	2	1			150	62	no insert shown	0
+SRR32288251	rna	2	SRR32288251.6109288	G0031	main	g0475	-	1	retained	sense	53	51	1	0	2			151	47	main	1
+SRR32288251	rna	2	SRR32288251.6441958	G0066	one-sided	g0484	+	1	retained	sense	57	40	3	6	1			151	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.7500497	G0165	main	g0484	-	1	retained	sense	38	64	3	1	2			150	48	main	1
+SRR32288251	rna	2	SRR32288251.8881094	G0031	main	g0475	-	1	retained	sense	53	51	1	1	2			151	47	main	1
+SRR32288251	rna	2	SRR32288251.9356562	G0148	main	g0484	-	1	retained	sense	31	73	0	0	0			151	47	main	1
+SRR32288251	rna	2	SRR32288251.9656047	G0031	main	g0475	-	1	retained	sense	44	58	0	1	2			149	47	main	1
+SRR32288251	rna	2	SRR32288251.10416151	G0051	one-sided	g0484	+	1	retained	sense	61	36	1	3	3			151	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.11729555	G0029	main	g0500	+	1	retained	sense	74	28	2	0	1			149	47	main	1
+SRR32288251	rna	2	SRR32288251.11901230	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288251	rna	2	SRR32288251.11984838	G0064	main	g0475	+	1	retained	sense	81	21	1	0	0			151	49	main	1
+SRR32288251	rna	2	SRR32288251.14006431	G0051	one-sided	g0484	+	1	retained	sense	67	28	1	2	2			149	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.16548322	G0095	one-sided	g0484	+	1	retained	sense	67	28	1	1	1			149	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.17391669	G0127	main	g0413	+	1	retained	sense	57	40	3	4	3			151	54	main	1
+SRR32288251	rna	2	SRR32288251.17771323	G0066	one-sided	g0484	+	1	retained	sense	57	40	3	6	1			151	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.18087936	G0087	main	g0458	+	1	retained	sense	37	67	1	0	0			151	47	main	1
+SRR32288251	rna	2	SRR32288251.18380144	G0133	one-sided	g0484	-	0	retained	sense	27	82	0	0	3			151	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.18812992	G0148	main	g0484	-	1	retained	sense	20	84	0	1	1			151	47	main	1
+SRR32288251	rna	2	SRR32288251.19312906	G0130	one-sided	g0484	+	0	retained	sense	82	27	0	3	0			151	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.19422220	G0133	one-sided	g0484	-	0	retained	sense	37	71	0	1	0			150	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.20042080	G0062	main	g0045	-	0	retained	antisense	42	27	0	1	0			145	76	main	0
+SRR32288251	rna	2	SRR32288251.20325268	G0133	one-sided	g0484	-	0	retained	sense	27	62	1	0	0			131	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.20657369	G0029	main	g0500	+	1	retained	sense	38	66	0	1	1			151	47	main	1
+SRR32288251	rna	2	SRR32288251.20802067	G0055	one-sided	g0484	+	1	retained	sense	55	40	1	4	3			151	56	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.20881677	G0133	one-sided	g0484	-	0	retained	sense	38	69	0	0	0			149	42	no insert shown	0
+SRR32288251	rna	2	SRR32288251.20958965	G0148	main	g0484	-	1	retained	sense	45	59	0	0	0			151	47	main	1
+SRR32288251	rna	2	SRR32288251.20958979	G0148	main	g0484	-	1	retained	sense	45	59	0	0	0			151	47	main	1
+SRR32288251	rna	2	SRR32288251.21914091	G0096	main	g0500	+	0	retained	sense	79	28	0	0	1			151	44	main	0
+SRR32288251	rna	2	SRR32288251.22014497	G0095	one-sided	g0484	+	1	retained	sense	38	30	1	1	1			122	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.22491803	G0204	loose	g0069	-	0	retained	sense	53	29	1	1	0			149	41	no insert shown	0
+SRR32288251	rna	2	SRR32288251.23181383	G0007	one-sided	g0492	-	1	retained	sense	71	32	0	0	0			151	48	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.23981691	G0031	main	g0475	-	1	retained	sense	23	81	0	1	1			151	47	main	1
+SRR32288251	rna	2	SRR32288251.24601279	G0051	one-sided	g0484	+	1	retained	sense	67	28	1	2	2			149	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.25754728	G0148	main	g0484	-	1	retained	sense	28	75	0	0	0			150	47	main	1
+SRR32288251	rna	2	SRR32288251.26171134	G0087	main	g0458	+	1	retained	sense	38	24	1	0	0			109	47	main	1
+SRR32288251	rna	2	SRR32288251.29089592	G0051	one-sided	g0484	+	1	retained	sense	62	31	0	1	0			147	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.29716453	G0162	main	g0500	+	0	retained	antisense	25	26	0	0	0			107	56	main	0
+SRR32288251	rna	2	SRR32288251.30186329	G0005	main	g0458	+	1	retained	sense	20	80	0	0	1			150	50	main	1
+SRR32288251	rna	2	SRR32288251.31477048	G0178	one-sided	g0484	+	0	retained	sense	45	44	0	0	1			151	62	no insert shown	0
+SRR32288251	rna	2	SRR32288251.32014969	G0029	main	g0500	+	1	retained	sense	38	66	0	1	1			151	47	main	1
+SRR32288251	rna	2	SRR32288251.32776649	G0148	main	g0484	-	1	retained	sense	28	75	0	0	0			150	47	main	1
+SRR32288251	rna	2	SRR32288251.33588534	G0007	one-sided	g0492	-	1	retained	sense	71	32	0	0	0			151	48	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.33708504	G0066	one-sided	g0484	+	1	retained	sense	57	40	0	2	0			151	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.33882698	G0031	main	g0475	-	1	retained	sense	53	51	1	2	2			151	47	main	1
+SRR32288251	rna	2	SRR32288251.33882718	G0031	main	g0475	-	1	retained	sense	53	51	1	1	2			151	47	main	1
+SRR32288251	rna	2	SRR32288251.34062405	G0051	one-sided	g0484	+	1	retained	sense	62	31	0	2	1			147	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.35044214	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288251	rna	2	SRR32288251.35967645	G0031	main	g0475	-	1	retained	antisense	31	73	1	0	3			151	47	main	1
+SRR32288251	rna	2	SRR32288251.36265418	G0051	one-sided	g0484	+	1	retained	sense	66	31	1	3	3			151	54	further, insert shown	1
+SRR32288251	rna	2	SRR32288251.36285072	G0162	main	g0500	+	0	retained	sense	58	37	2	3	3			151	56	main	0
+SRR32288252	rna	1	SRR32288252.2748	G0055	one-sided	g0484	+	1	retained	antisense	63	32	1	7	2			151	56	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.28721	G0148	main	g0484	-	1	retained	antisense	75	28	0	0	0			150	47	main	1
+SRR32288252	rna	1	SRR32288252.654021	G0055	one-sided	g0484	+	1	retained	antisense	61	34	2	5	3			151	56	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.1061303	G0031	main	g0475	-	1	retained	antisense	75	29	0	0	0			151	47	main	1
+SRR32288252	rna	1	SRR32288252.1061335	G0031	main	g0475	-	1	retained	antisense	75	29	1	0	0			151	47	main	1
+SRR32288252	rna	1	SRR32288252.1584013	G0116	one-sided	g0492	+	0	retained	antisense	42	30	2	0	2			151	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.1649589	G0058	one-sided	g0492	-	0	retained	antisense	27	44	1	1	1			150	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.1805213	G0029	main	g0500	+	1	retained	sense	59	45	1	0	1			151	47	main	1
+SRR32288252	rna	1	SRR32288252.2370869	G0162	main	g0500	+	0	retained	antisense	30	41	1	3	3			127	56	main	0
+SRR32288252	rna	1	SRR32288252.3090013	G0031	main	g0475	-	1	retained	antisense	55	25	0	0	0			127	47	main	1
+SRR32288252	rna	1	SRR32288252.6087840	G0035	main	g0500	+	1	retained	antisense	70	23	0	3	0			138	45	main	1
+SRR32288252	rna	1	SRR32288252.7895514	G0124	one-sided	g0492	+	0	retained	antisense	49	23	2	1	1			151	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.8614246	G0124	one-sided	g0492	+	0	retained	antisense	49	23	2	1	1			151	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.11887189	G0130	one-sided	g0484	+	0	retained	antisense	78	24	3	3	1			144	42	no insert shown	0
+SRR32288252	rna	1	SRR32288252.12442700	G0058	one-sided	g0492	-	0	retained	antisense	27	44	1	1	1			150	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.13535168	G0029	main	g0500	+	1	retained	antisense	44	59	1	0	1			150	47	main	1
+SRR32288252	rna	1	SRR32288252.14217585	G0058	one-sided	g0492	-	0	retained	sense	27	42	1	1	2			148	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.14306057	G0045	loose	g0484	-	1	retained	antisense	44	60	1	1	0			150	46	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.14946862	G0055	one-sided	g0484	+	1	retained	antisense	60	24	1	3	3			140	56	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.15820859	G0035	main	g0500	+	1	retained	antisense	39	67	0	2	3			151	45	main	1
+SRR32288252	rna	1	SRR32288252.15821894	G0035	main	g0500	+	1	retained	antisense	39	67	0	2	3			151	45	main	1
+SRR32288252	rna	1	SRR32288252.16103349	G0035	main	g0500	+	1	retained	antisense	58	48	0	2	2			151	45	main	1
+SRR32288252	rna	1	SRR32288252.16103376	G0035	main	g0500	+	1	retained	antisense	58	48	0	2	2			151	45	main	1
+SRR32288252	rna	1	SRR32288252.16146377	G0057	loose	g0762	-	0	retained	antisense	29	57	1	7	3			151	65	no insert shown	0
+SRR32288252	rna	1	SRR32288252.16650425	G0051	one-sided	g0484	+	1	retained	antisense	64	33	3	7	1			151	54	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.16785384	G0030	main	g0492	+	1	retained	antisense	49	56	3	0	1			151	46	main	1
+SRR32288252	rna	1	SRR32288252.18468284	G0204	loose	g0069	-	0	retained	antisense	53	50	3	2	0			151	41	no insert shown	0
+SRR32288252	rna	1	SRR32288252.19735109	G0162	main	g0500	+	0	retained	antisense	67	28	0	0	1			151	56	main	0
+SRR32288252	rna	1	SRR32288252.20185178	G0031	main	g0475	-	1	retained	antisense	46	58	3	0	3			151	47	main	1
+SRR32288252	rna	1	SRR32288252.20641659	G0051	one-sided	g0484	+	1	retained	antisense	64	33	3	7	1			151	54	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.22039380	G0148	main	g0484	-	1	retained	antisense	46	58	1	0	0			151	47	main	1
+SRR32288252	rna	1	SRR32288252.22087412	G0165	main	g0484	-	1	retained	antisense	28	74	0	1	1			150	48	main	1
+SRR32288252	rna	1	SRR32288252.22204136	G0035	main	g0500	+	1	retained	antisense	39	67	0	2	3			151	45	main	1
+SRR32288252	rna	1	SRR32288252.24368563	G0051	one-sided	g0484	+	1	retained	antisense	64	33	3	7	2			151	54	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.24763437	G0029	main	g0500	+	1	retained	antisense	44	59	1	0	1			150	47	main	1
+SRR32288252	rna	1	SRR32288252.24850982	G0048	one-sided	g0484	-	0	retained	antisense	33	56	1	0	3			151	62	no insert shown	0
+SRR32288252	rna	1	SRR32288252.25043889	G0133	one-sided	g0484	-	0	retained	antisense	23	81	0	0	1			146	42	no insert shown	0
+SRR32288252	rna	1	SRR32288252.25359713	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288252	rna	1	SRR32288252.25359744	G0165	main	g0484	-	1	retained	antisense	63	40	2	2	0			151	48	main	1
+SRR32288252	rna	1	SRR32288252.26342830	G0162	main	g0500	+	0	retained	antisense	30	41	1	3	3			127	56	main	0
+SRR32288252	rna	1	SRR32288252.26580213	G0045	loose	g0484	-	1	retained	antisense	74	31	1	0	0			151	46	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.26900673	G0178	one-sided	g0484	+	0	retained	antisense	30	59	2	2	2			151	62	no insert shown	0
+SRR32288252	rna	1	SRR32288252.27390568	G0095	one-sided	g0484	+	1	retained	antisense	49	48	3	5	1			151	54	further, insert shown	1
+SRR32288252	rna	1	SRR32288252.29243966	G0148	main	g0484	-	1	retained	antisense	75	28	0	0	0			150	47	main	1
+SRR32288252	rna	1	SRR32288252.30277765	G0124	one-sided	g0492	+	0	retained	antisense	49	23	2	1	1			151	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.31811328	G0030	main	g0492	+	1	retained	antisense	49	56	3	0	1			151	46	main	1
+SRR32288252	rna	1	SRR32288252.32208961	G0165	main	g0484	-	1	retained	antisense	62	41	2	1	0			151	48	main	1
+SRR32288252	rna	1	SRR32288252.32799733	G0165	main	g0484	-	1	retained	antisense	38	62	3	1	1			148	48	main	1
+SRR32288252	rna	1	SRR32288252.32799734	G0165	main	g0484	-	1	retained	antisense	38	62	3	1	1			148	48	main	1
+SRR32288252	rna	1	SRR32288252.32853868	G0035	main	g0500	+	1	retained	antisense	58	48	0	2	2			151	45	main	1
+SRR32288252	rna	1	SRR32288252.33825043	G0162	main	g0500	+	0	retained	antisense	50	45	0	0	1			151	56	main	0
+SRR32288252	rna	1	SRR32288252.33906036	G0173	main	g0458	+	1	retained	antisense	39	58	0	0	3			151	54	main	1
+SRR32288252	rna	1	SRR32288252.34329554	G0173	main	g0458	+	1	retained	antisense	39	58	0	1	3			151	54	main	1
+SRR32288252	rna	1	SRR32288252.35007522	G0031	main	g0475	-	1	retained	antisense	46	58	3	0	3			151	47	main	1
+SRR32288252	rna	1	SRR32288252.36147503	G0061	one-sided	g0492	-	0	retained	antisense	21	51	0	2	2			151	79	no insert shown	0
+SRR32288252	rna	1	SRR32288252.36190253	G0153	main	g0500	-	0	retained	antisense	73	20	1	0	0			149	56	main	0
+SRR32288252	rna	1	SRR32288252.36910806	G0035	main	g0500	+	1	retained	antisense	39	67	0	2	3			151	45	main	1
+SRR32288252	rna	1	SRR32288252.39011766	G0030	main	g0492	+	1	retained	antisense	49	56	3	0	1			151	46	main	1
+SRR32288252	rna	1	SRR32288252.39133723	G0165	main	g0484	-	1	retained	antisense	38	62	3	1	1			148	48	main	1
+SRR32288252	rna	2	SRR32288252.28721	G0148	main	g0484	-	1	retained	sense	34	70	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.654021	G0055	one-sided	g0484	+	1	retained	sense	74	21	2	5	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.844997	G0148	main	g0484	-	1	retained	sense	57	47	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.1061303	G0031	main	g0475	-	1	retained	sense	58	45	0	0	0			150	47	main	1
+SRR32288252	rna	2	SRR32288252.1061335	G0031	main	g0475	-	1	retained	sense	58	45	1	0	0			150	47	main	1
+SRR32288252	rna	2	SRR32288252.1395187	G0048	one-sided	g0484	-	0	retained	sense	24	64	1	0	3			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.1805213	G0029	main	g0500	+	1	retained	antisense	53	51	1	0	1			151	47	main	1
+SRR32288252	rna	2	SRR32288252.2084281	G0148	main	g0484	-	1	retained	sense	30	74	0	2	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.2315145	G0048	one-sided	g0484	-	0	retained	sense	41	48	0	0	0			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.2370869	G0162	main	g0500	+	0	retained	sense	30	41	1	3	3			127	56	main	0
+SRR32288252	rna	2	SRR32288252.2680201	G0055	one-sided	g0484	+	1	retained	sense	72	23	1	7	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.2697469	G0096	main	g0500	+	0	retained	sense	62	43	1	0	0			149	44	main	0
+SRR32288252	rna	2	SRR32288252.3090013	G0031	main	g0475	-	1	retained	sense	55	25	0	0	0			127	47	main	1
+SRR32288252	rna	2	SRR32288252.3627357	G0048	one-sided	g0484	-	0	retained	sense	51	38	3	0	0			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.3812829	G0055	one-sided	g0484	+	1	retained	sense	66	26	1	8	2			148	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.4529144	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288252	rna	2	SRR32288252.4766175	G0148	main	g0484	-	1	retained	sense	57	47	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.5262832	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.5704723	G0055	one-sided	g0484	+	1	retained	sense	71	24	2	5	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.5727007	G0133	one-sided	g0484	-	0	retained	sense	47	62	1	0	0			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.6087840	G0035	main	g0500	+	1	retained	sense	70	23	0	3	0			138	45	main	1
+SRR32288252	rna	2	SRR32288252.7465906	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.8205740	G0048	one-sided	g0484	-	0	retained	sense	24	64	1	0	3			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.9429266	G0148	main	g0484	-	1	retained	sense	21	80	0	0	0			148	47	main	1
+SRR32288252	rna	2	SRR32288252.11887189	G0130	one-sided	g0484	+	0	retained	sense	78	24	3	2	2			144	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.13535168	G0029	main	g0500	+	1	retained	sense	61	43	1	0	1			151	47	main	1
+SRR32288252	rna	2	SRR32288252.14306057	G0045	loose	g0484	-	1	retained	sense	43	62	1	2	0			151	46	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.14446515	G0130	one-sided	g0484	+	0	retained	sense	61	48	2	1	0			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.14946862	G0055	one-sided	g0484	+	1	retained	sense	60	24	1	3	3			140	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.15820859	G0035	main	g0500	+	1	retained	sense	61	44	1	2	2			150	45	main	1
+SRR32288252	rna	2	SRR32288252.15821894	G0035	main	g0500	+	1	retained	sense	61	44	1	2	2			150	45	main	1
+SRR32288252	rna	2	SRR32288252.16520689	G0035	main	g0500	+	1	retained	sense	64	41	0	2	1			150	45	main	1
+SRR32288252	rna	2	SRR32288252.16650425	G0055	one-sided	g0484	+	1	retained	sense	69	26	1	7	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.16693520	G0048	one-sided	g0484	-	0	retained	sense	54	35	1	0	0			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.17809612	G0130	one-sided	g0484	+	0	retained	sense	61	48	2	1	1			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.17934136	G0178	one-sided	g0484	+	0	retained	sense	21	68	1	2	1			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.17934163	G0178	one-sided	g0484	+	0	retained	sense	21	68	1	2	1			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.18526579	G0113	main	g0500	+	1	retained	sense	61	40	2	1	0			148	47	main	1
+SRR32288252	rna	2	SRR32288252.18931524	G0148	main	g0484	-	1	retained	sense	21	81	0	0	1			149	47	main	1
+SRR32288252	rna	2	SRR32288252.19641637	G0048	one-sided	g0484	-	0	retained	sense	24	64	1	0	3			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.19751349	G0148	main	g0484	-	1	retained	sense	24	77	0	0	0			148	47	main	1
+SRR32288252	rna	2	SRR32288252.20264161	G0130	one-sided	g0484	+	0	retained	sense	67	42	1	2	1			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.20641659	G0055	one-sided	g0484	+	1	retained	sense	69	26	1	7	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.21065685	G0048	one-sided	g0484	-	0	retained	sense	23	65	0	0	0			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.21133873	G0048	one-sided	g0484	-	0	retained	sense	24	64	2	0	3			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.21443940	G0204	loose	g0069	-	0	retained	sense	53	40	2	1	0			150	41	no insert shown	0
+SRR32288252	rna	2	SRR32288252.21451032	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.21530771	G0148	main	g0484	-	1	retained	sense	44	60	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.22039380	G0148	main	g0484	-	1	retained	sense	31	73	0	0	1			151	47	main	1
+SRR32288252	rna	2	SRR32288252.22204136	G0035	main	g0500	+	1	retained	sense	61	44	1	2	2			150	45	main	1
+SRR32288252	rna	2	SRR32288252.22740072	G0148	main	g0484	-	1	retained	sense	20	84	0	1	1			151	47	main	1
+SRR32288252	rna	2	SRR32288252.24098445	G0148	main	g0484	-	1	retained	sense	44	60	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.24350747	G0031	main	g0475	-	1	retained	sense	46	58	3	0	3			151	47	main	1
+SRR32288252	rna	2	SRR32288252.24368563	G0055	one-sided	g0484	+	1	retained	sense	72	23	1	7	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.24763437	G0029	main	g0500	+	1	retained	sense	61	43	1	0	1			151	47	main	1
+SRR32288252	rna	2	SRR32288252.25043889	G0133	one-sided	g0484	-	0	retained	sense	23	81	0	0	1			146	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.25179942	G0055	one-sided	g0484	+	1	retained	sense	75	20	3	4	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.26342830	G0162	main	g0500	+	0	retained	sense	30	41	1	3	3			127	56	main	0
+SRR32288252	rna	2	SRR32288252.26850301	G0146	main	g0500	+	1	retained	sense	79	23	3	0	0			151	49	main	1
+SRR32288252	rna	2	SRR32288252.27316949	G0055	one-sided	g0484	+	1	retained	sense	56	38	3	2	3			150	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.27390568	G0095	one-sided	g0484	+	1	retained	sense	57	40	3	5	1			151	54	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.28363340	G0048	one-sided	g0484	-	0	retained	sense	48	40	1	1	1			150	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.29243966	G0148	main	g0484	-	1	retained	sense	34	70	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.30375124	G0030	main	g0492	+	1	retained	sense	46	58	1	1	1			150	46	main	1
+SRR32288252	rna	2	SRR32288252.30573269	G0148	main	g0484	-	1	retained	sense	30	74	1	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.30848992	G0031	main	g0475	-	1	retained	sense	46	58	3	0	3			151	47	main	1
+SRR32288252	rna	2	SRR32288252.31142972	G0178	one-sided	g0484	+	0	retained	sense	21	68	1	2	1			151	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.31327120	G0096	main	g0500	+	0	retained	sense	62	43	1	0	0			149	44	main	0
+SRR32288252	rna	2	SRR32288252.31994118	G0148	main	g0484	-	1	retained	sense	57	47	0	0	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.33175981	G0055	one-sided	g0484	+	1	retained	sense	75	20	3	4	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.33945664	G0096	main	g0500	+	0	retained	sense	62	43	1	0	0			149	44	main	0
+SRR32288252	rna	2	SRR32288252.36910806	G0035	main	g0500	+	1	retained	sense	61	44	1	2	2			150	45	main	1
+SRR32288252	rna	2	SRR32288252.37045235	G0178	one-sided	g0484	+	0	retained	sense	38	49	1	3	3			149	62	no insert shown	0
+SRR32288252	rna	2	SRR32288252.38841683	G0035	main	g0500	+	1	retained	sense	64	41	0	2	1			150	45	main	1
+SRR32288252	rna	2	SRR32288252.38870968	G0130	one-sided	g0484	+	0	retained	sense	67	42	1	2	1			151	42	no insert shown	0
+SRR32288252	rna	2	SRR32288252.39717442	G0148	main	g0484	-	1	retained	sense	30	74	0	1	0			151	47	main	1
+SRR32288252	rna	2	SRR32288252.40199530	G0055	one-sided	g0484	+	1	retained	sense	71	24	2	5	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.40199531	G0055	one-sided	g0484	+	1	retained	sense	71	24	2	5	2			151	56	further, insert shown	1
+SRR32288252	rna	2	SRR32288252.40209310	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	0			151	42	no insert shown	0
+SRR32288253	rna	1	SRR32288253.422626	G0162	main	g0500	+	0	retained	antisense	55	39	0	0	0			150	56	main	0
+SRR32288253	rna	1	SRR32288253.2052303	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	0			151	48	main	1
+SRR32288253	rna	1	SRR32288253.2089018	G0031	main	g0475	-	1	retained	antisense	48	55	0	1	0			150	47	main	1
+SRR32288253	rna	1	SRR32288253.2718245	G0178	one-sided	g0484	+	0	retained	antisense	41	24	0	4	3			127	62	no insert shown	0
+SRR32288253	rna	1	SRR32288253.3938954	G0165	main	g0484	-	1	retained	antisense	46	56	0	1	0			150	48	main	1
+SRR32288253	rna	1	SRR32288253.4279225	G0152	loose	g0280	-	0	retained	sense	28	66	3	23	3			146	52	no insert shown	0
+SRR32288253	rna	1	SRR32288253.6704534	G0162	main	g0500	+	0	retained	antisense	20	73	0	0	1			149	56	main	0
+SRR32288253	rna	1	SRR32288253.8834192	G0051	one-sided	g0484	+	1	retained	antisense	64	33	3	7	1			151	54	further, insert shown	1
+SRR32288253	rna	1	SRR32288253.10325410	G0087	main	g0458	+	1	retained	antisense	84	20	1	3	0			151	47	main	1
+SRR32288253	rna	1	SRR32288253.11615048	G0165	main	g0484	-	1	retained	antisense	46	56	0	1	0			150	48	main	1
+SRR32288253	rna	1	SRR32288253.12097927	G0165	main	g0484	-	1	retained	antisense	59	44	0	0	0			151	48	main	1
+SRR32288253	rna	1	SRR32288253.12204410	G0162	main	g0500	+	0	retained	antisense	52	39	1	3	3			147	56	main	0
+SRR32288253	rna	1	SRR32288253.12204426	G0162	main	g0500	+	0	retained	antisense	52	39	1	3	3			147	56	main	0
+SRR32288253	rna	1	SRR32288253.13046201	G0133	one-sided	g0484	-	0	retained	antisense	30	77	0	0	1			149	42	no insert shown	0
+SRR32288253	rna	1	SRR32288253.13597901	G0130	one-sided	g0484	+	0	retained	sense	43	31	0	2	1			116	42	no insert shown	0
+SRR32288253	rna	1	SRR32288253.14811563	G0051	one-sided	g0484	+	1	retained	antisense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	1	SRR32288253.14834241	G0051	one-sided	g0484	+	1	retained	antisense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	1	SRR32288253.15048799	G0148	main	g0484	-	1	retained	sense	30	74	0	0	0			151	47	main	1
+SRR32288253	rna	1	SRR32288253.15384332	G0178	one-sided	g0484	+	0	retained	antisense	41	24	0	4	3			127	62	no insert shown	0
+SRR32288253	rna	1	SRR32288253.16459391	G0035	main	g0500	+	1	retained	antisense	63	43	0	3	3			151	45	main	1
+SRR32288253	rna	1	SRR32288253.16887526	G0095	one-sided	g0484	+	1	retained	antisense	66	31	1	3	1			151	54	further, insert shown	1
+SRR32288253	rna	1	SRR32288253.17143725	G0031	main	g0475	-	1	retained	antisense	53	51	1	0	2			151	47	main	1
+SRR32288253	rna	1	SRR32288253.17728035	G0162	main	g0500	+	0	retained	antisense	55	39	0	0	0			150	56	main	0
+SRR32288253	rna	1	SRR32288253.20081614	G0148	main	g0484	-	1	retained	sense	45	59	0	0	0			151	47	main	1
+SRR32288253	rna	1	SRR32288253.20616178	G0029	main	g0500	+	1	retained	sense	60	42	1	0	2			149	47	main	1
+SRR32288253	rna	1	SRR32288253.22579378	G0057	loose	g0762	-	0	retained	antisense	54	32	1	3	2			151	65	no insert shown	0
+SRR32288253	rna	1	SRR32288253.23056936	G0162	main	g0500	+	0	retained	antisense	63	31	0	0	0			150	56	main	0
+SRR32288253	rna	1	SRR32288253.23658506	G0165	main	g0484	-	1	retained	antisense	35	68	0	1	1			151	48	main	1
+SRR32288253	rna	1	SRR32288253.23899170	G0162	main	g0500	+	0	retained	antisense	63	31	0	0	0			150	56	main	0
+SRR32288253	rna	1	SRR32288253.24240328	G0031	main	g0475	-	1	retained	sense	41	51	0	0	2			139	47	main	1
+SRR32288253	rna	1	SRR32288253.24622373	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	2			151	48	main	1
+SRR32288253	rna	1	SRR32288253.24654278	G0178	one-sided	g0484	+	0	retained	antisense	26	61	2	2	2			149	62	no insert shown	0
+SRR32288253	rna	1	SRR32288253.25512649	G0029	main	g0500	+	1	retained	antisense	66	38	1	0	1			151	47	main	1
+SRR32288253	rna	1	SRR32288253.27055459	G0130	one-sided	g0484	+	0	retained	antisense	74	24	0	1	1			140	42	no insert shown	0
+SRR32288253	rna	1	SRR32288253.29430535	G0051	one-sided	g0484	+	1	retained	antisense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	1	SRR32288253.29724208	G0057	loose	g0762	-	0	retained	antisense	54	32	1	3	2			151	65	no insert shown	0
+SRR32288253	rna	1	SRR32288253.33280156	G0152	loose	g0280	-	0	retained	antisense	27	56	3	25	3			135	52	no insert shown	0
+SRR32288253	rna	1	SRR32288253.34066468	G0162	main	g0500	+	0	retained	antisense	63	31	0	0	0			150	56	main	0
+SRR32288253	rna	1	SRR32288253.34266724	G0130	one-sided	g0484	+	0	retained	antisense	62	24	1	2	0			128	42	no insert shown	0
+SRR32288253	rna	1	SRR32288253.34865783	G0031	main	g0475	-	1	retained	antisense	45	58	0	1	2			150	47	main	1
+SRR32288253	rna	1	SRR32288253.34865813	G0031	main	g0475	-	1	retained	antisense	45	58	0	1	2			150	47	main	1
+SRR32288253	rna	2	SRR32288253.422626	G0162	main	g0500	+	0	retained	sense	62	32	1	0	0			150	56	main	0
+SRR32288253	rna	2	SRR32288253.1264381	G0055	one-sided	g0484	+	1	retained	sense	72	23	1	7	3			151	56	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.1704677	G0148	main	g0484	-	1	retained	sense	45	58	2	1	2			150	47	main	1
+SRR32288253	rna	2	SRR32288253.1704704	G0148	main	g0484	-	1	retained	sense	45	58	2	1	2			150	47	main	1
+SRR32288253	rna	2	SRR32288253.2718245	G0178	one-sided	g0484	+	0	retained	sense	41	24	0	4	3			127	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.3506228	G0030	main	g0492	+	1	retained	sense	76	29	1	0	1			151	46	main	1
+SRR32288253	rna	2	SRR32288253.3562629	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.3562630	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.3562648	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	1	0			149	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.4279225	G0152	loose	g0280	-	0	retained	antisense	28	66	3	23	3			146	52	no insert shown	0
+SRR32288253	rna	2	SRR32288253.7817873	G0048	one-sided	g0484	-	0	retained	sense	28	61	0	0	0			151	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.8834192	G0055	one-sided	g0484	+	1	retained	sense	65	28	1	7	2			149	56	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.9683979	G0048	one-sided	g0484	-	0	retained	sense	31	56	0	0	0			149	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.12204410	G0162	main	g0500	+	0	retained	sense	52	39	1	3	3			147	56	main	0
+SRR32288253	rna	2	SRR32288253.12204426	G0162	main	g0500	+	0	retained	sense	52	39	1	3	3			147	56	main	0
+SRR32288253	rna	2	SRR32288253.13046201	G0133	one-sided	g0484	-	0	retained	sense	30	77	0	0	1			149	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.13597901	G0130	one-sided	g0484	+	0	retained	antisense	43	31	0	2	1			116	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.13709043	G0130	one-sided	g0484	+	0	retained	sense	62	47	0	2	3			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.13914654	G0130	one-sided	g0484	+	0	retained	sense	69	39	0	2	1			150	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.14522767	G0055	one-sided	g0484	+	1	retained	sense	72	23	2	4	2			151	56	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.14811563	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.14834241	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.14899363	G0048	one-sided	g0484	-	0	retained	sense	43	46	0	0	0			151	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.15384332	G0178	one-sided	g0484	+	0	retained	sense	41	24	0	4	3			127	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.16887526	G0095	one-sided	g0484	+	1	retained	sense	69	26	2	3	1			149	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.19146446	G0178	one-sided	g0484	+	0	retained	sense	36	49	2	2	1			147	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.19373451	G0197	main	g0483	-	0	retained	sense	81	23	1	0	0			150	46	main	0
+SRR32288253	rna	2	SRR32288253.20081614	G0148	main	g0484	-	1	retained	antisense	77	27	0	0	0			151	47	main	1
+SRR32288253	rna	2	SRR32288253.20260130	G0051	one-sided	g0484	+	1	retained	sense	57	40	1	1	2			151	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.20580900	G0030	main	g0492	+	1	retained	sense	76	29	1	0	1			151	46	main	1
+SRR32288253	rna	2	SRR32288253.20616178	G0029	main	g0500	+	1	retained	antisense	60	42	1	0	2			149	47	main	1
+SRR32288253	rna	2	SRR32288253.21560486	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.21560508	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.21818072	G0133	one-sided	g0484	-	0	retained	sense	38	69	0	0	0			149	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.21932613	G0148	main	g0484	-	1	retained	sense	45	58	2	1	2			150	47	main	1
+SRR32288253	rna	2	SRR32288253.23594285	G0051	one-sided	g0484	+	1	retained	sense	74	23	1	3	3			151	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.23967933	G0148	main	g0484	-	1	retained	sense	21	83	0	1	2			151	47	main	1
+SRR32288253	rna	2	SRR32288253.23967934	G0148	main	g0484	-	1	retained	sense	21	83	1	1	3			151	47	main	1
+SRR32288253	rna	2	SRR32288253.24087634	G0048	one-sided	g0484	-	0	retained	sense	43	46	0	0	0			151	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.24240328	G0031	main	g0475	-	1	retained	antisense	41	51	0	0	2			139	47	main	1
+SRR32288253	rna	2	SRR32288253.24654278	G0178	one-sided	g0484	+	0	retained	sense	36	49	2	2	1			147	62	no insert shown	0
+SRR32288253	rna	2	SRR32288253.25082070	G0165	main	g0484	-	1	retained	sense	79	23	0	0	0			150	48	main	1
+SRR32288253	rna	2	SRR32288253.25512649	G0029	main	g0500	+	1	retained	sense	78	24	1	0	1			149	47	main	1
+SRR32288253	rna	2	SRR32288253.27055459	G0130	one-sided	g0484	+	0	retained	sense	74	24	0	1	1			140	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.28406909	G0064	main	g0475	+	1	retained	sense	79	23	1	0	0			151	49	main	1
+SRR32288253	rna	2	SRR32288253.29430535	G0051	one-sided	g0484	+	1	retained	sense	77	20	3	7	0			151	54	further, insert shown	1
+SRR32288253	rna	2	SRR32288253.31230739	G0148	main	g0484	-	1	retained	sense	27	70	3	16	1			144	47	main	1
+SRR32288253	rna	2	SRR32288253.31764939	G0130	one-sided	g0484	+	0	retained	sense	54	55	3	1	3			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.31764959	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.31764980	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.33280156	G0152	loose	g0280	-	0	retained	sense	27	56	3	25	3			135	52	no insert shown	0
+SRR32288253	rna	2	SRR32288253.34266724	G0130	one-sided	g0484	+	0	retained	sense	62	24	1	2	0			128	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.35274452	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.35274453	G0130	one-sided	g0484	+	0	retained	sense	54	55	1	1	0			151	42	no insert shown	0
+SRR32288253	rna	2	SRR32288253.35363984	G0057	loose	g0762	-	0	retained	sense	61	25	1	4	2			151	65	no insert shown	0
+SRR32288254	rna	1	SRR32288254.571629	G0133	one-sided	g0484	-	0	retained	antisense	23	58	0	0	1			123	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.3038115	G0162	main	g0500	+	0	retained	antisense	65	30	0	0	1			151	56	main	0
+SRR32288254	rna	1	SRR32288254.3111849	G0045	loose	g0484	-	1	retained	antisense	71	34	1	1	0			151	46	further, insert shown	1
+SRR32288254	rna	1	SRR32288254.3382620	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288254	rna	1	SRR32288254.6378270	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288254	rna	1	SRR32288254.6645800	G0152	loose	g0280	-	0	retained	antisense	28	63	3	23	3			143	52	no insert shown	0
+SRR32288254	rna	1	SRR32288254.6687656	G0148	main	g0484	-	1	retained	antisense	70	34	1	0	0			151	47	main	1
+SRR32288254	rna	1	SRR32288254.7357525	G0165	main	g0484	-	1	retained	antisense	67	35	0	0	0			150	48	main	1
+SRR32288254	rna	1	SRR32288254.8089828	G0030	main	g0492	+	1	retained	antisense	20	85	0	0	0			151	46	main	1
+SRR32288254	rna	1	SRR32288254.11516401	G0165	main	g0484	-	1	retained	antisense	37	66	0	1	1			151	48	main	1
+SRR32288254	rna	1	SRR32288254.13907182	G0165	main	g0484	-	1	retained	antisense	62	41	0	0	0			151	48	main	1
+SRR32288254	rna	1	SRR32288254.16439662	G0165	main	g0484	-	1	retained	antisense	51	51	1	1	0			150	48	main	1
+SRR32288254	rna	1	SRR32288254.17155365	G0133	one-sided	g0484	-	0	retained	antisense	23	56	0	0	1			121	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.17355387	G0133	one-sided	g0484	-	0	retained	antisense	30	72	0	0	0			144	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.17365796	G0165	main	g0484	-	1	retained	antisense	37	66	0	1	1			151	48	main	1
+SRR32288254	rna	1	SRR32288254.18049542	G0165	main	g0484	-	1	retained	antisense	70	32	1	0	0			150	48	main	1
+SRR32288254	rna	1	SRR32288254.18953974	G0133	one-sided	g0484	-	0	retained	antisense	30	72	0	0	1			144	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.19127744	G0133	one-sided	g0484	-	0	retained	antisense	23	56	0	0	1			121	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.22326929	G0165	main	g0484	-	1	retained	antisense	70	32	1	0	0			150	48	main	1
+SRR32288254	rna	1	SRR32288254.23299057	G0055	one-sided	g0484	+	1	retained	antisense	34	33	0	3	3			123	56	further, insert shown	1
+SRR32288254	rna	1	SRR32288254.23596050	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288254	rna	1	SRR32288254.24912679	G0204	loose	g0069	-	0	retained	antisense	27	83	2	2	0			151	41	no insert shown	0
+SRR32288254	rna	1	SRR32288254.25336909	G0030	main	g0492	+	1	retained	antisense	20	85	0	0	0			151	46	main	1
+SRR32288254	rna	1	SRR32288254.25734625	G0165	main	g0484	-	1	retained	antisense	37	66	0	1	1			151	48	main	1
+SRR32288254	rna	1	SRR32288254.28027282	G0133	one-sided	g0484	-	0	retained	antisense	23	58	0	0	1			123	42	no insert shown	0
+SRR32288254	rna	1	SRR32288254.28300813	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288254	rna	1	SRR32288254.29325782	G0058	one-sided	g0492	-	0	retained	antisense	46	26	2	0	1			151	79	no insert shown	0
+SRR32288254	rna	1	SRR32288254.29847245	G0204	loose	g0069	-	0	retained	antisense	53	24	1	3	0			151	41	no insert shown	0
+SRR32288254	rna	1	SRR32288254.31992599	G0148	main	g0484	-	1	retained	antisense	82	21	3	1	1			150	47	main	1
+SRR32288254	rna	1	SRR32288254.32550855	G0148	main	g0484	-	1	retained	antisense	82	21	3	1	1			150	47	main	1
+SRR32288254	rna	1	SRR32288254.33298832	G0130	one-sided	g0484	+	0	retained	antisense	71	25	1	3	1			138	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.7351	G0051	one-sided	g0484	+	1	retained	sense	65	31	1	2	2			150	54	further, insert shown	1
+SRR32288254	rna	2	SRR32288254.245609	G0162	main	g0500	+	0	retained	sense	63	31	0	0	0			150	56	main	0
+SRR32288254	rna	2	SRR32288254.533992	G0204	loose	g0069	-	0	retained	sense	53	43	2	2	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.571629	G0133	one-sided	g0484	-	0	retained	sense	23	58	0	0	1			123	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.2685767	G0130	one-sided	g0484	+	0	retained	sense	67	42	1	3	0			151	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.3613640	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288254	rna	2	SRR32288254.6645800	G0152	loose	g0280	-	0	retained	sense	28	63	3	23	3			143	52	no insert shown	0
+SRR32288254	rna	2	SRR32288254.7357525	G0165	main	g0484	-	1	retained	sense	20	83	0	0	0			151	48	main	1
+SRR32288254	rna	2	SRR32288254.7661849	G0165	main	g0484	-	1	retained	sense	34	69	2	1	1			151	48	main	1
+SRR32288254	rna	2	SRR32288254.8089828	G0030	main	g0492	+	1	retained	sense	67	38	0	0	0			151	46	main	1
+SRR32288254	rna	2	SRR32288254.9491569	G0133	one-sided	g0484	-	0	retained	sense	47	60	1	0	0			149	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.10159672	G0133	one-sided	g0484	-	0	retained	sense	37	71	0	0	0			150	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.10821934	G0165	main	g0484	-	1	retained	sense	69	34	3	1	0			151	48	main	1
+SRR32288254	rna	2	SRR32288254.11011001	G0133	one-sided	g0484	-	0	retained	sense	42	67	0	0	0			151	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.11072490	G0133	one-sided	g0484	-	0	retained	sense	37	71	0	0	0			150	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.12850040	G0051	one-sided	g0484	+	1	retained	sense	65	31	1	2	2			150	54	further, insert shown	1
+SRR32288254	rna	2	SRR32288254.13907182	G0165	main	g0484	-	1	retained	sense	28	75	0	0	1			151	48	main	1
+SRR32288254	rna	2	SRR32288254.14231229	G0204	loose	g0069	-	0	retained	sense	53	43	2	2	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.14231249	G0204	loose	g0069	-	0	retained	sense	53	43	2	2	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.14410936	G0048	one-sided	g0484	-	0	retained	sense	45	39	2	3	0			146	62	no insert shown	0
+SRR32288254	rna	2	SRR32288254.16738742	G0048	one-sided	g0484	-	0	retained	sense	48	39	1	1	0			149	62	no insert shown	0
+SRR32288254	rna	2	SRR32288254.17155365	G0133	one-sided	g0484	-	0	retained	sense	23	56	0	0	1			121	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.17355387	G0133	one-sided	g0484	-	0	retained	sense	30	72	0	0	0			144	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.18319157	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288254	rna	2	SRR32288254.18953974	G0133	one-sided	g0484	-	0	retained	sense	30	72	0	1	0			144	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.19127744	G0133	one-sided	g0484	-	0	retained	sense	23	56	0	2	1			121	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.21234232	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288254	rna	2	SRR32288254.22572641	G0148	main	g0484	-	1	retained	sense	38	65	0	1	0			150	47	main	1
+SRR32288254	rna	2	SRR32288254.23299057	G0055	one-sided	g0484	+	1	retained	sense	34	33	0	3	3			123	56	further, insert shown	1
+SRR32288254	rna	2	SRR32288254.23919854	G0197	main	g0483	-	0	retained	sense	71	34	1	0	0			151	46	main	0
+SRR32288254	rna	2	SRR32288254.25220744	G0133	one-sided	g0484	-	0	retained	sense	47	60	0	0	0			149	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.25336909	G0030	main	g0492	+	1	retained	sense	67	38	0	0	0			151	46	main	1
+SRR32288254	rna	2	SRR32288254.26926131	G0148	main	g0484	-	1	retained	sense	84	20	0	1	0			151	47	main	1
+SRR32288254	rna	2	SRR32288254.27114738	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288254	rna	2	SRR32288254.27836028	G0204	loose	g0069	-	0	retained	sense	53	50	1	1	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.27836035	G0204	loose	g0069	-	0	retained	sense	53	50	1	1	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.28027282	G0133	one-sided	g0484	-	0	retained	sense	23	58	0	0	1			123	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.29522327	G0204	loose	g0069	-	0	retained	sense	53	46	1	1	0			151	41	no insert shown	0
+SRR32288254	rna	2	SRR32288254.30646035	G0095	one-sided	g0484	+	1	retained	sense	36	60	1	1	1			150	54	further, insert shown	1
+SRR32288254	rna	2	SRR32288254.30705266	G0197	main	g0483	-	0	retained	sense	71	34	1	0	0			151	46	main	0
+SRR32288254	rna	2	SRR32288254.31213922	G0197	main	g0483	-	0	retained	sense	71	34	2	0	0			151	46	main	0
+SRR32288254	rna	2	SRR32288254.32523996	G0133	one-sided	g0484	-	0	retained	sense	43	66	0	0	3			151	42	no insert shown	0
+SRR32288254	rna	2	SRR32288254.32636233	G0052	main	g0458	-	1	retained	sense	56	43	0	0	0			150	51	main	1
+SRR32288254	rna	2	SRR32288254.33298832	G0130	one-sided	g0484	+	0	retained	sense	71	25	1	3	1			138	42	no insert shown	0
+SRR32288255	rna	1	SRR32288255.612790	G0133	one-sided	g0484	-	0	retained	sense	36	72	0	0	0			150	42	no insert shown	0
+SRR32288255	rna	1	SRR32288255.1395589	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	2			151	48	main	1
+SRR32288255	rna	1	SRR32288255.1598269	G0055	one-sided	g0484	+	1	retained	antisense	36	59	0	4	2			151	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.4480763	G0165	main	g0484	-	1	retained	antisense	66	36	2	1	0			150	48	main	1
+SRR32288255	rna	1	SRR32288255.5470393	G0148	main	g0484	-	1	retained	antisense	67	37	0	0	0			151	47	main	1
+SRR32288255	rna	1	SRR32288255.6440795	G0055	one-sided	g0484	+	1	retained	antisense	70	23	2	5	3			149	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.6753109	G0031	main	g0475	-	1	retained	antisense	29	73	1	0	3			149	47	main	1
+SRR32288255	rna	1	SRR32288255.7145662	G0148	main	g0484	-	1	retained	antisense	69	35	0	0	0			151	47	main	1
+SRR32288255	rna	1	SRR32288255.7569950	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	2			151	48	main	1
+SRR32288255	rna	1	SRR32288255.9842618	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288255	rna	1	SRR32288255.10185450	G0165	main	g0484	-	1	retained	antisense	36	66	0	1	1			150	48	main	1
+SRR32288255	rna	1	SRR32288255.11507247	G0133	one-sided	g0484	-	0	retained	antisense	87	21	0	0	0			150	42	no insert shown	0
+SRR32288255	rna	1	SRR32288255.13401022	G0055	one-sided	g0484	+	1	retained	antisense	36	59	0	4	2			151	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.13906082	G0055	one-sided	g0484	+	1	retained	antisense	36	59	0	4	2			151	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.14255639	G0029	main	g0500	+	1	retained	antisense	61	43	0	0	1			151	47	main	1
+SRR32288255	rna	1	SRR32288255.15055049	G0055	one-sided	g0484	+	1	retained	antisense	58	35	2	7	3			149	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.15346635	G0148	main	g0484	-	1	retained	antisense	67	37	0	0	0			151	47	main	1
+SRR32288255	rna	1	SRR32288255.16191832	G0095	one-sided	g0484	+	1	retained	antisense	59	23	3	5	1			136	54	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.18165183	G0133	one-sided	g0484	-	0	retained	sense	36	72	0	0	0			150	42	no insert shown	0
+SRR32288255	rna	1	SRR32288255.18715624	G0065	main	g0492	+	1	retained	antisense	79	24	0	0	1			151	48	main	1
+SRR32288255	rna	1	SRR32288255.19157612	G0095	one-sided	g0484	+	1	retained	antisense	59	23	3	5	1			136	54	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.19583693	G0055	one-sided	g0484	+	1	retained	antisense	70	23	2	5	3			149	56	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.23207429	G0165	main	g0484	-	1	retained	antisense	58	45	1	1	0			151	48	main	1
+SRR32288255	rna	1	SRR32288255.24340248	G0045	loose	g0484	-	1	retained	antisense	70	35	0	1	0			151	46	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.25942180	G0045	loose	g0484	-	1	retained	antisense	70	35	0	1	0			151	46	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.27933170	G0003	one-sided	g0492	-	0	retained	antisense	50	55	3	2	2			151	46	no insert shown	0
+SRR32288255	rna	1	SRR32288255.27934886	G0095	one-sided	g0484	+	1	retained	antisense	49	48	0	0	0			151	54	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.30589381	G0165	main	g0484	-	1	retained	antisense	62	41	2	1	0			151	48	main	1
+SRR32288255	rna	1	SRR32288255.31103182	G0003	one-sided	g0492	-	0	retained	antisense	50	55	3	2	2			151	46	no insert shown	0
+SRR32288255	rna	1	SRR32288255.31430542	G0162	main	g0500	+	0	retained	antisense	55	39	1	3	3			150	56	main	0
+SRR32288255	rna	1	SRR32288255.32034141	G0045	loose	g0484	-	1	retained	antisense	70	35	0	1	0			151	46	further, insert shown	1
+SRR32288255	rna	1	SRR32288255.32214630	G0165	main	g0484	-	1	retained	antisense	58	45	1	1	0			151	48	main	1
+SRR32288255	rna	1	SRR32288255.32576897	G0087	main	g0458	+	1	retained	antisense	77	27	1	0	0			151	47	main	1
+SRR32288255	rna	1	SRR32288255.32680476	G0133	one-sided	g0484	-	0	retained	antisense	28	81	0	0	1			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.27049	G0204	loose	g0069	-	0	retained	sense	53	53	1	1	0			150	41	no insert shown	0
+SRR32288255	rna	2	SRR32288255.995361	G0130	one-sided	g0484	+	0	retained	sense	82	27	0	2	0			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.1590910	G0133	one-sided	g0484	-	0	retained	sense	32	77	0	0	1			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.1598269	G0055	one-sided	g0484	+	1	retained	sense	63	31	1	4	2			150	56	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.2678402	G0148	main	g0484	-	1	retained	sense	65	39	0	0	0			151	47	main	1
+SRR32288255	rna	2	SRR32288255.2691470	G0165	main	g0484	-	1	retained	sense	43	59	0	3	1			150	48	main	1
+SRR32288255	rna	2	SRR32288255.3120400	G0130	one-sided	g0484	+	0	retained	sense	69	39	0	1	2			150	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.3980370	G0130	one-sided	g0484	+	0	retained	sense	82	27	3	1	0			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.5470393	G0148	main	g0484	-	1	retained	sense	32	72	0	0	0			151	47	main	1
+SRR32288255	rna	2	SRR32288255.5986646	G0133	one-sided	g0484	-	0	retained	sense	42	67	0	0	1			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.7145662	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288255	rna	2	SRR32288255.7561677	G0051	one-sided	g0484	+	1	retained	sense	32	65	1	2	1			151	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.9641570	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288255	rna	2	SRR32288255.10009979	G0051	one-sided	g0484	+	1	retained	sense	77	20	0	1	0			151	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.10615707	G0162	main	g0500	+	0	retained	sense	57	37	2	3	3			150	56	main	0
+SRR32288255	rna	2	SRR32288255.11507247	G0133	one-sided	g0484	-	0	retained	sense	47	62	0	0	1			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.11961269	G0130	one-sided	g0484	+	0	retained	sense	69	39	0	1	2			150	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.12175784	G0130	one-sided	g0484	+	0	retained	sense	56	52	1	1	0			150	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.13401022	G0055	one-sided	g0484	+	1	retained	sense	63	31	1	4	2			150	56	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.13451993	G0148	main	g0484	-	1	retained	sense	48	55	0	0	0			150	47	main	1
+SRR32288255	rna	2	SRR32288255.13886805	G0148	main	g0484	-	1	retained	sense	21	81	0	0	0			149	47	main	1
+SRR32288255	rna	2	SRR32288255.13906082	G0055	one-sided	g0484	+	1	retained	sense	63	31	1	4	2			150	56	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.15346635	G0148	main	g0484	-	1	retained	sense	32	72	0	0	1			151	47	main	1
+SRR32288255	rna	2	SRR32288255.16191832	G0095	one-sided	g0484	+	1	retained	sense	59	23	3	5	1			136	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.16935487	G0051	one-sided	g0484	+	1	retained	sense	32	65	1	2	1			151	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.18327706	G0162	main	g0500	+	0	retained	sense	57	37	2	3	3			150	56	main	0
+SRR32288255	rna	2	SRR32288255.18932195	G0048	one-sided	g0484	-	0	retained	sense	26	63	1	1	3			151	62	no insert shown	0
+SRR32288255	rna	2	SRR32288255.19157612	G0095	one-sided	g0484	+	1	retained	sense	59	23	3	5	1			136	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.20204863	G0204	loose	g0069	-	0	retained	sense	53	48	1	1	0			151	41	no insert shown	0
+SRR32288255	rna	2	SRR32288255.20630264	G0051	one-sided	g0484	+	1	retained	sense	63	33	2	1	2			150	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.21805089	G0162	main	g0500	+	0	retained	sense	55	37	2	4	3			148	56	main	0
+SRR32288255	rna	2	SRR32288255.23405301	G0148	main	g0484	-	1	retained	sense	27	76	0	1	0			150	47	main	1
+SRR32288255	rna	2	SRR32288255.24267190	G0130	one-sided	g0484	+	0	retained	sense	83	26	1	2	0			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.24642049	G0148	main	g0484	-	1	retained	sense	72	32	2	1	0			151	47	main	1
+SRR32288255	rna	2	SRR32288255.24984771	G0162	main	g0500	+	0	retained	sense	53	41	0	0	0			150	56	main	0
+SRR32288255	rna	2	SRR32288255.25209936	G0051	one-sided	g0484	+	1	retained	sense	65	31	1	3	3			150	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.27803315	G0162	main	g0500	+	0	retained	sense	71	24	3	4	1			151	56	main	0
+SRR32288255	rna	2	SRR32288255.27934886	G0095	one-sided	g0484	+	1	retained	sense	67	26	0	0	0			147	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.28429956	G0165	main	g0484	-	1	retained	sense	20	83	0	0	1			151	48	main	1
+SRR32288255	rna	2	SRR32288255.28651360	G0162	main	g0500	+	0	retained	sense	71	24	3	4	1			151	56	main	0
+SRR32288255	rna	2	SRR32288255.30404282	G0087	main	g0458	+	1	retained	sense	37	67	1	0	0			151	47	main	1
+SRR32288255	rna	2	SRR32288255.30554021	G0165	main	g0484	-	1	retained	sense	66	36	3	1	1			150	48	main	1
+SRR32288255	rna	2	SRR32288255.31640372	G0095	one-sided	g0484	+	1	retained	sense	50	43	3	3	3			147	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.32247465	G0095	one-sided	g0484	+	1	retained	sense	50	43	3	3	3			147	54	further, insert shown	1
+SRR32288255	rna	2	SRR32288255.32272969	G0130	one-sided	g0484	+	0	retained	sense	82	27	0	2	0			151	42	no insert shown	0
+SRR32288255	rna	2	SRR32288255.32504514	G0165	main	g0484	-	1	retained	sense	20	83	0	1	1			151	48	main	1
+SRR32288256	rna	1	SRR32288256.174237	G0095	one-sided	g0484	+	1	retained	antisense	71	21	2	1	1			146	54	further, insert shown	1
+SRR32288256	rna	1	SRR32288256.1170894	G0031	main	g0475	-	1	retained	antisense	78	25	1	1	2			150	47	main	1
+SRR32288256	rna	1	SRR32288256.3434449	G0165	main	g0484	-	1	retained	antisense	70	32	0	0	0			150	48	main	1
+SRR32288256	rna	1	SRR32288256.7137516	G0031	main	g0475	-	1	retained	antisense	75	29	1	1	2			151	47	main	1
+SRR32288256	rna	1	SRR32288256.8183340	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288256	rna	1	SRR32288256.12897181	G0030	main	g0492	+	1	retained	antisense	20	85	0	0	0			151	46	main	1
+SRR32288256	rna	1	SRR32288256.16009870	G0165	main	g0484	-	1	retained	antisense	63	37	2	1	0			148	48	main	1
+SRR32288256	rna	1	SRR32288256.20503493	G0163	one-sided	g0114	+	0	retained	antisense	45	44	0	6	0			150	61	no insert shown	0
+SRR32288256	rna	1	SRR32288256.20641471	G0031	main	g0475	-	1	retained	antisense	78	25	1	1	2			150	47	main	1
+SRR32288256	rna	1	SRR32288256.23143944	G0065	main	g0492	+	1	retained	antisense	40	40	3	3	2			128	48	main	1
+SRR32288256	rna	1	SRR32288256.23445034	G0165	main	g0484	-	1	retained	antisense	63	37	2	1	0			148	48	main	1
+SRR32288256	rna	1	SRR32288256.28840029	G0030	main	g0492	+	1	retained	antisense	20	85	0	0	0			151	46	main	1
+SRR32288256	rna	2	SRR32288256.174237	G0095	one-sided	g0484	+	1	retained	sense	71	21	2	1	1			146	54	further, insert shown	1
+SRR32288256	rna	2	SRR32288256.572086	G0187	main	g0500	+	1	retained	sense	65	37	1	0	3			150	48	main	1
+SRR32288256	rna	2	SRR32288256.1170894	G0031	main	g0475	-	1	retained	sense	68	35	1	1	2			150	47	main	1
+SRR32288256	rna	2	SRR32288256.3738163	G0035	main	g0500	+	1	retained	sense	64	39	0	3	2			148	45	main	1
+SRR32288256	rna	2	SRR32288256.4284444	G0187	main	g0500	+	1	retained	sense	65	37	1	0	3			150	48	main	1
+SRR32288256	rna	2	SRR32288256.4568998	G0133	one-sided	g0484	-	0	retained	sense	70	39	0	0	0			151	42	no insert shown	0
+SRR32288256	rna	2	SRR32288256.6587525	G0057	loose	g0762	-	0	retained	sense	55	30	3	5	0			150	65	no insert shown	0
+SRR32288256	rna	2	SRR32288256.7137516	G0031	main	g0475	-	1	retained	sense	53	51	1	1	2			151	47	main	1
+SRR32288256	rna	2	SRR32288256.10283068	G0135	main	g0500	-	1	retained	sense	45	51	2	1	2			151	55	main	1
+SRR32288256	rna	2	SRR32288256.12897181	G0030	main	g0492	+	1	retained	sense	39	65	0	0	0			150	46	main	1
+SRR32288256	rna	2	SRR32288256.13613661	G0187	main	g0500	+	1	retained	sense	77	24	1	0	2			149	48	main	1
+SRR32288256	rna	2	SRR32288256.15808756	G0035	main	g0500	+	1	retained	sense	64	39	0	3	2			148	45	main	1
+SRR32288256	rna	2	SRR32288256.15988245	G0095	one-sided	g0484	+	1	retained	sense	74	23	3	3	1			151	54	further, insert shown	1
+SRR32288256	rna	2	SRR32288256.16009870	G0165	main	g0484	-	1	retained	sense	63	37	2	1	0			148	48	main	1
+SRR32288256	rna	2	SRR32288256.18999986	G0082	one-sided	g0045	+	0	retained	sense	49	50	1	3	2			151	52	no insert shown	0
+SRR32288256	rna	2	SRR32288256.19159686	G0187	main	g0500	+	1	retained	sense	59	44	0	2	3			151	48	main	1
+SRR32288256	rna	2	SRR32288256.20641471	G0031	main	g0475	-	1	retained	sense	68	35	1	1	2			150	47	main	1
+SRR32288256	rna	2	SRR32288256.21263558	G0165	main	g0484	-	1	retained	sense	30	71	1	1	1			149	48	main	1
+SRR32288256	rna	2	SRR32288256.23143944	G0065	main	g0492	+	1	retained	sense	40	40	3	3	2			128	48	main	1
+SRR32288256	rna	2	SRR32288256.23335418	G0187	main	g0500	+	1	retained	sense	59	44	0	2	3			151	48	main	1
+SRR32288256	rna	2	SRR32288256.23445034	G0165	main	g0484	-	1	retained	sense	63	37	2	1	0			148	48	main	1
+SRR32288256	rna	2	SRR32288256.24600788	G0035	main	g0500	+	1	retained	sense	62	43	0	2	1			150	45	main	1
+SRR32288256	rna	2	SRR32288256.26456692	G0187	main	g0500	+	1	retained	sense	77	24	1	0	3			149	48	main	1
+SRR32288256	rna	2	SRR32288256.27810620	G0029	main	g0500	+	1	retained	sense	32	70	1	0	1			149	47	main	1
+SRR32288256	rna	2	SRR32288256.28840029	G0030	main	g0492	+	1	retained	sense	39	65	0	0	0			150	46	main	1
+SRR32288257	rna	1	SRR32288257.1303095	G0162	main	g0500	+	0	retained	antisense	66	29	0	0	0			151	56	main	0
+SRR32288257	rna	1	SRR32288257.1338350	G0133	one-sided	g0484	-	0	retained	antisense	88	21	0	0	0			151	42	no insert shown	0
+SRR32288257	rna	1	SRR32288257.3963715	G0031	main	g0475	-	1	retained	antisense	75	29	1	1	2			151	47	main	1
+SRR32288257	rna	1	SRR32288257.11179060	G0165	main	g0484	-	1	retained	antisense	66	36	3	1	1			150	48	main	1
+SRR32288257	rna	1	SRR32288257.11405976	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	1			151	48	main	1
+SRR32288257	rna	1	SRR32288257.12735055	G0165	main	g0484	-	1	retained	antisense	32	71	0	1	1			151	48	main	1
+SRR32288257	rna	1	SRR32288257.14018156	G0029	main	g0500	+	1	retained	antisense	61	43	0	1	0			151	47	main	1
+SRR32288257	rna	1	SRR32288257.14132477	G0165	main	g0484	-	1	retained	antisense	31	72	0	1	1			151	48	main	1
+SRR32288257	rna	1	SRR32288257.14844675	G0055	one-sided	g0484	+	1	retained	antisense	70	25	1	0	1			151	56	further, insert shown	1
+SRR32288257	rna	1	SRR32288257.16134055	G0165	main	g0484	-	1	retained	antisense	61	41	2	1	1			150	48	main	1
+SRR32288257	rna	1	SRR32288257.19968377	G0135	main	g0500	-	1	retained	antisense	36	60	0	0	1			151	55	main	1
+SRR32288257	rna	1	SRR32288257.22304059	G0045	loose	g0484	-	1	retained	antisense	66	39	0	0	0			151	46	further, insert shown	1
+SRR32288257	rna	1	SRR32288257.23239189	G0035	main	g0500	+	1	retained	antisense	57	49	0	3	3			151	45	main	1
+SRR32288257	rna	1	SRR32288257.23279600	G0035	main	g0500	+	1	retained	antisense	65	25	0	2	1			135	45	main	1
+SRR32288257	rna	1	SRR32288257.27578453	G0165	main	g0484	-	1	retained	antisense	63	40	2	1	0			151	48	main	1
+SRR32288257	rna	2	SRR32288257.1338350	G0133	one-sided	g0484	-	0	retained	sense	42	67	0	0	0			151	42	no insert shown	0
+SRR32288257	rna	2	SRR32288257.3036595	G0055	one-sided	g0484	+	1	retained	sense	27	67	0	4	3			150	56	further, insert shown	1
+SRR32288257	rna	2	SRR32288257.3963715	G0031	main	g0475	-	1	retained	sense	75	29	1	1	2			151	47	main	1
+SRR32288257	rna	2	SRR32288257.10805136	G0051	one-sided	g0484	+	1	retained	sense	37	60	0	2	1			151	54	further, insert shown	1
+SRR32288257	rna	2	SRR32288257.15330954	G0035	main	g0500	+	1	retained	sense	55	50	0	3	3			150	45	main	1
+SRR32288257	rna	2	SRR32288257.15474863	G0035	main	g0500	+	1	retained	sense	55	50	0	3	3			150	45	main	1
+SRR32288257	rna	2	SRR32288257.15786653	G0096	main	g0500	+	0	removed	sense	90	35	1	0	3	45	90-92	149	2	main	0
+SRR32288257	rna	2	SRR32288257.18741896	G0148	main	g0484	-	1	retained	sense	45	56	0	0	0			148	47	main	1
+SRR32288257	rna	2	SRR32288257.19467805	G0035	main	g0500	+	1	retained	sense	64	41	0	2	3			150	45	main	1
+SRR32288257	rna	2	SRR32288257.23279600	G0035	main	g0500	+	1	retained	sense	65	25	0	2	2			135	45	main	1
+SRR32288257	rna	2	SRR32288257.25508050	G0133	one-sided	g0484	-	0	retained	sense	37	71	0	0	0			150	42	no insert shown	0
+SRR32288257	rna	2	SRR32288257.27835069	G0051	one-sided	g0484	+	1	retained	sense	37	60	0	2	1			151	54	further, insert shown	1
+SRR32288257	rna	2	SRR32288257.29897746	G0113	main	g0500	+	1	retained	sense	61	40	1	0	1			148	47	main	1
+SRR31156214	dna	1	SRR31156214.577845	G0164	one-sided	g0492	+	1	retained	sense	88	38	3	11	1			300	100	no insert shown	0
+SRR31156214	dna	1	SRR31156214.1694916	G0094	one-sided	g0492	-	1	retained	antisense	33	95	1	0	2			300	131	no insert shown	0
+SRR31156214	dna	1	SRR31156214.2417524	G0163	one-sided	g0114	+	0	retained	antisense	20	90	0	2	0			300	61	no insert shown	0
+SRR31156214	dna	1	SRR31156214.3056239	G0163	one-sided	g0114	+	0	retained	antisense	81	90	1	2	0			300	61	no insert shown	0
+SRR31156214	dna	1	SRR31156214.3741662	G0163	one-sided	g0114	+	0	retained	antisense	90	72	1	2	1			300	61	no insert shown	0
+SRR31156214	dna	1	SRR31156214.4072896	G0051	one-sided	g0484	+	1	retained	sense	25	84	0	3	0			300	54	further, insert shown	1
+SRR31156214	dna	1	SRR31156214.4100060	G0094	one-sided	g0492	-	1	retained	antisense	33	95	1	0	2			300	131	no insert shown	0
+SRR31156214	dna	1	SRR31156214.4132811	G0029	main	g0500	+	1	retained	antisense	88	26	0	1	0			300	47	main	1
+SRR31156214	dna	1	SRR31156214.4134836	G0163	one-sided	g0114	+	0	retained	antisense	53	90	0	5	2			300	61	no insert shown	0
+SRR31156214	dna	2	SRR31156214.407362	G0163	one-sided	g0114	+	0	retained	antisense	90	41	0	2	2			300	61	no insert shown	0
+SRR31156214	dna	2	SRR31156214.543747	G0051	one-sided	g0484	+	1	retained	sense	68	84	0	3	0			300	54	further, insert shown	1
+SRR31156214	dna	2	SRR31156214.567946	G0057	loose	g0762	-	0	retained	antisense	90	32	3	5	3			300	65	no insert shown	0
+SRR31156214	dna	2	SRR31156214.577845	G0164	one-sided	g0492	+	1	retained	antisense	33	38	2	11	1			300	100	no insert shown	0
+SRR31156214	dna	2	SRR31156214.2379256	G0163	one-sided	g0114	+	0	retained	sense	66	90	0	2	0			300	61	no insert shown	0
+SRR31156214	dna	2	SRR31156214.2417524	G0163	one-sided	g0114	+	0	retained	sense	90	43	0	2	0			300	61	no insert shown	0
+SRR31156214	dna	2	SRR31156214.3874688	G0029	main	g0500	+	1	retained	antisense	88	31	1	1	2			300	47	main	1
+SRR31156214	dna	2	SRR31156214.3940625	G0094	one-sided	g0492	-	1	retained	sense	33	47	1	3	1			300	131	no insert shown	0
+SRR31156214	dna	2	SRR31156214.4004374	G0094	one-sided	g0492	-	1	retained	sense	33	21	1	0	1			300	131	no insert shown	0
+SRR31156231	dna	1	SRR31156231.1303232	G0122	main	g0510	+	1	removed	sense	91	23	1	0	0	45	91-93	300	2	main	1
+SRR31156231	dna	1	SRR31156231.5280337	G0090	main	g0483	-	1	removed	sense	79	31	2	0	3	50	79-82	300	3	main	1
+SRR31156231	dna	2	SRR31156231.1303232	G0122	main	g0510	+	1	removed	antisense	60	86	2	0	0	45	91-93	300	2	main	1
+SRR31156237	dna	1	SRR31156237.3155325	G0163	one-sided	g0114	+	0	retained	sense	90	49	1	3	3			300	61	no insert shown	0
+SRR31156237	dna	2	SRR31156237.977680	G0193	one-sided	g0492	+	1	retained	antisense	51	44	1	2	1			300	116	no insert shown	0
+SRR31156237	dna	2	SRR31156237.3535428	G0164	one-sided	g0492	+	1	retained	antisense	25	38	2	8	0			300	100	no insert shown	0
+SRR31156240	dna	1	SRR31156240.91965	G0163	one-sided	g0114	+	0	retained	antisense	90	37	1	2	2			300	61	no insert shown	0
+SRR31156240	dna	1	SRR31156240.1077106	G0181	loose	g0420	-	0	retained	sense	90	40	0	0	0			300	65	no insert shown	0
+SRR31156240	dna	1	SRR31156240.2318223	G0048	one-sided	g0484	-	0	retained	antisense	62	90	0	0	0			300	62	no insert shown	0
+SRR31156240	dna	1	SRR31156240.2687832	G0181	loose	g0420	-	0	retained	sense	48	90	1	0	1			300	65	no insert shown	0
+SRR31156240	dna	1	SRR31156240.3246224	G0036	main	g0458	+	1	retained	sense	92	71	3	1	2			300	48	main	1
+SRR31156240	dna	1	SRR31156240.3751345	G0029	main	g0500	+	1	retained	antisense	72	86	2	2	3			300	47	main	1
+SRR31156240	dna	1	SRR31156240.4552426	G0163	one-sided	g0114	+	0	retained	sense	90	90	2	2	2			300	61	no insert shown	0
+SRR31156240	dna	2	SRR31156240.91965	G0163	one-sided	g0114	+	0	retained	sense	90	23	1	4	2			300	61	no insert shown	0
+SRR31156240	dna	2	SRR31156240.512745	G0181	loose	g0420	-	0	retained	sense	90	28	2	0	0			300	65	no insert shown	0
+SRR31156240	dna	2	SRR31156240.1662175	G0181	loose	g0420	-	0	retained	antisense	88	90	0	0	1			300	65	no insert shown	0
+SRR31156240	dna	2	SRR31156240.2318223	G0048	one-sided	g0484	-	0	retained	sense	28	90	0	0	0			300	62	no insert shown	0
+SRR31156240	dna	2	SRR31156240.2649591	G0163	one-sided	g0114	+	0	retained	antisense	90	45	2	2	0			300	61	no insert shown	0
+SRR31156240	dna	2	SRR31156240.2842416	G0181	loose	g0420	-	0	retained	antisense	20	90	0	1	0			300	65	no insert shown	0
+SRR31156240	dna	2	SRR31156240.3751345	G0029	main	g0500	+	1	retained	sense	88	86	2	2	3			300	47	main	1
+SRR31156240	dna	2	SRR31156240.4128629	G0030	main	g0492	+	1	removed	sense	94	54	3	0	3	46	94-94	300	0	main	1
+SRR26945608	dna	1	SRR26945608.177664	G0191	main	g0500	-	0	retained	sense	87	20	1	1	0			151	44	main	0
+SRR26945608	dna	1	SRR26945608.3759290	G0048	one-sided	g0484	-	0	retained	antisense	61	28	2	1	1			151	62	no insert shown	0
+SRR26945608	dna	1	SRR26945608.4249972	G0069	one-sided	g0418	+	0	retained	antisense	68	35	2	4	2			151	48	no insert shown	0
+SRR26945608	dna	1	SRR26945608.4544103	G0153	main	g0500	-	0	removed	sense	28	94	0	0	3	49	93-93	151	0	main	0
+SRR26945608	dna	1	SRR26945608.4544114	G0153	main	g0500	-	0	removed	sense	28	94	0	0	3	49	93-93	151	0	main	0
+SRR26945608	dna	1	SRR26945608.4881326	G0041	loose	g1296	-	0	retained	antisense	53	42	3	2	2			151	56	no insert shown	0
+SRR26945608	dna	1	SRR26945608.5761996	G0101	loose	g1335	+	0	retained	sense	27	45	1	5	2			151	79	no insert shown	0
+SRR26945608	dna	1	SRR26945608.6806667	G0207	one-sided	g0492	+	0	retained	antisense	32	40	1	1	0			151	79	no insert shown	0
+SRR26945608	dna	1	SRR26945608.7017473	G0178	one-sided	g0484	+	0	retained	sense	69	20	3	4	1			151	62	no insert shown	0
+SRR26945608	dna	1	SRR26945608.7213467	G0070	one-sided	g0492	-	1	retained	sense	23	20	2	10	3			151	108	no insert shown	0
+SRR26945608	dna	1	SRR26945608.7902609	G0053	one-sided	g0492	+	0	retained	antisense	29	81	0	0	2			151	41	no insert shown	0
+SRR26945608	dna	1	SRR26945608.8075725	G0057	loose	g0762	-	0	retained	antisense	57	29	3	6	0			151	65	no insert shown	0
+SRR26945608	dna	1	SRR26945608.9004004	G0069	one-sided	g0418	+	0	retained	antisense	78	25	2	3	3			151	48	no insert shown	0
+SRR26945608	dna	1	SRR26945608.9336591	G0082	one-sided	g0045	+	0	retained	sense	32	67	0	0	0			151	52	no insert shown	0
+SRR26945608	dna	1	SRR26945608.9412145	G0058	one-sided	g0492	-	0	retained	sense	38	34	3	0	1			151	79	no insert shown	0
+SRR26945608	dna	1	SRR26945608.9486612	G0031	main	g0475	-	1	retained	antisense	50	54	1	0	3			151	47	main	1
+SRR26945608	dna	1	SRR26945608.10225548	G0057	loose	g0762	-	0	retained	antisense	37	49	2	7	2			151	65	no insert shown	0
+SRR26945608	dna	1	SRR26945608.10642956	G0057	loose	g0762	-	0	retained	sense	59	27	2	8	3			151	65	no insert shown	0
+SRR26945608	dna	1	SRR26945608.11836484	G0038	one-sided	g0492	+	0	retained	sense	29	43	2	3	2			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.423090	G0057	loose	g0762	-	0	retained	antisense	58	28	3	7	3			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.1210485	G0057	loose	g0762	-	0	retained	sense	57	29	2	7	3			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.1830305	G0057	loose	g0762	-	0	retained	sense	44	42	2	6	3			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.3690963	G0058	one-sided	g0492	-	0	retained	sense	27	45	2	3	1			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.3729923	G0057	loose	g0762	-	0	retained	antisense	63	23	1	6	1			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.4717215	G0163	one-sided	g0114	+	0	retained	antisense	26	64	2	4	0			151	61	no insert shown	0
+SRR26945608	dna	2	SRR26945608.4958230	G0082	one-sided	g0045	+	0	retained	antisense	33	66	2	7	3			151	52	no insert shown	0
+SRR26945608	dna	2	SRR26945608.5092177	G0030	main	g0492	+	1	retained	sense	70	35	2	0	2			151	46	main	1
+SRR26945608	dna	2	SRR26945608.5906949	G0207	one-sided	g0492	+	0	retained	antisense	30	42	1	2	0			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.6040763	G0038	one-sided	g0492	+	0	retained	sense	28	44	2	1	0			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.6300607	G0083	one-sided	g0492	+	0	retained	sense	50	22	3	5	3			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.6485441	G0087	main	g0458	+	1	retained	sense	46	58	1	0	0			151	47	main	1
+SRR26945608	dna	2	SRR26945608.7616765	G0049	main	g0483	-	1	retained	antisense	68	28	2	0	1			151	55	main	1
+SRR26945608	dna	2	SRR26945608.7912173	G0031	main	g0475	-	1	retained	antisense	65	39	0	0	1			151	47	main	1
+SRR26945608	dna	2	SRR26945608.8657519	G0057	loose	g0762	-	0	retained	sense	59	27	1	5	3			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.10110434	G0058	one-sided	g0492	-	0	retained	sense	51	21	3	2	1			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.10176518	G0058	one-sided	g0492	-	0	retained	sense	36	36	2	1	1			151	79	no insert shown	0
+SRR26945608	dna	2	SRR26945608.10274237	G0204	loose	g0069	-	0	retained	antisense	41	69	2	2	3			151	41	no insert shown	0
+SRR26945608	dna	2	SRR26945608.10280590	G0048	one-sided	g0484	-	0	retained	antisense	56	33	1	0	1			151	62	no insert shown	0
+SRR26945608	dna	2	SRR26945608.10860142	G0057	loose	g0762	-	0	retained	sense	65	21	3	5	3			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.11080254	G0057	loose	g0762	-	0	retained	sense	51	35	3	7	2			151	65	no insert shown	0
+SRR26945608	dna	2	SRR26945608.11140987	G0163	one-sided	g0114	+	0	retained	sense	61	29	0	3	0			151	61	no insert shown	0
+SRR26945608	dna	2	SRR26945608.11307365	G0057	loose	g0762	-	0	retained	sense	42	44	1	7	2			151	65	no insert shown	0
+SRR26945633	dna	1	SRR26945633.2227702	G0058	one-sided	g0492	-	0	retained	sense	30	42	2	3	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.2228063	G0058	one-sided	g0492	-	0	retained	sense	30	42	3	3	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.5925618	G0038	one-sided	g0492	+	0	retained	antisense	28	44	1	2	3			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.6618269	G0038	one-sided	g0492	+	0	retained	sense	37	35	0	2	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.6618394	G0038	one-sided	g0492	+	0	retained	sense	37	35	0	2	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.9368081	G0038	one-sided	g0492	+	0	retained	sense	37	35	0	2	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.11115854	G0058	one-sided	g0492	-	0	retained	sense	22	50	0	3	1			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.11909459	G0058	one-sided	g0492	-	0	retained	sense	35	37	1	1	2			151	79	no insert shown	0
+SRR26945633	dna	1	SRR26945633.12062575	G0029	main	g0500	+	1	retained	antisense	46	58	1	0	2			151	47	main	1
+SRR26945633	dna	2	SRR26945633.100298	G0163	one-sided	g0114	+	0	retained	antisense	63	27	2	3	0			151	61	no insert shown	0
+SRR26945633	dna	2	SRR26945633.2521845	G0200	loose	g1335	+	0	retained	sense	33	39	3	11	3			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.2521883	G0200	loose	g1335	+	0	retained	sense	33	39	3	11	3			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.3850955	G0116	one-sided	g0492	+	0	retained	sense	40	32	2	1	1			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.4744617	G0191	main	g0500	-	0	retained	antisense	87	20	2	1	0			151	44	main	0
+SRR26945633	dna	2	SRR26945633.9408245	G0120	loose	g0812	-	0	retained	sense	22	77	2	3	1			151	52	no insert shown	0
+SRR26945633	dna	2	SRR26945633.9941148	G0167	one-sided	g0484	-	0	retained	antisense	47	62	2	3	2			151	42	no insert shown	0
+SRR26945633	dna	2	SRR26945633.10492766	G0163	one-sided	g0114	+	0	retained	antisense	24	66	1	3	0			151	61	no insert shown	0
+SRR26945633	dna	2	SRR26945633.11280334	G0038	one-sided	g0492	+	0	retained	antisense	39	33	1	1	0			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.11280338	G0038	one-sided	g0492	+	0	retained	antisense	39	33	2	2	0			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.11280530	G0038	one-sided	g0492	+	0	retained	antisense	39	33	1	1	0			151	79	no insert shown	0
+SRR26945633	dna	2	SRR26945633.12394856	G0082	one-sided	g0045	+	0	retained	antisense	63	36	0	0	0			151	52	no insert shown	0
+SRR26945661	dna	1	SRR26945661.1253333	G0101	loose	g1335	+	0	retained	antisense	20	52	0	4	3			151	79	no insert shown	0
+SRR26945661	dna	1	SRR26945661.1719675	G0058	one-sided	g0492	-	0	retained	sense	35	37	2	2	3			151	79	no insert shown	0
+SRR26945661	dna	1	SRR26945661.3876434	G0058	one-sided	g0492	-	0	retained	antisense	44	28	1	1	1			151	79	no insert shown	0
+SRR26945661	dna	1	SRR26945661.4739865	G0163	one-sided	g0114	+	0	retained	antisense	28	62	0	2	0			151	61	no insert shown	0
+SRR26945661	dna	1	SRR26945661.6432827	G0038	one-sided	g0492	+	0	retained	sense	38	34	0	1	0			151	79	no insert shown	0
+SRR26945661	dna	1	SRR26945661.6770565	G0163	one-sided	g0114	+	0	retained	antisense	26	64	0	2	0			151	61	no insert shown	0
+SRR26945661	dna	1	SRR26945661.8855187	G0082	one-sided	g0045	+	0	retained	sense	51	48	2	7	3			151	52	no insert shown	0
+SRR26945661	dna	1	SRR26945661.9545141	G0057	loose	g0762	-	0	retained	sense	54	32	0	6	3			151	65	no insert shown	0
+SRR26945661	dna	1	SRR26945661.14230775	G0120	loose	g0812	-	0	retained	sense	33	66	2	4	1			151	52	no insert shown	0
+SRR26945661	dna	2	SRR26945661.7114588	G0200	loose	g1335	+	0	retained	sense	29	43	2	10	3			151	79	no insert shown	0
+SRR26945661	dna	2	SRR26945661.9589368	G0057	loose	g0762	-	0	retained	antisense	39	47	1	5	3			151	65	no insert shown	0
+SRR26945661	dna	2	SRR26945661.10278362	G0207	one-sided	g0492	+	0	retained	sense	36	36	1	1	0			151	79	no insert shown	0
+SRR26945661	dna	2	SRR26945661.10782253	G0057	loose	g0762	-	0	retained	sense	56	30	3	7	3			151	65	no insert shown	0
+SRR26945661	dna	2	SRR26945661.12530034	G0163	one-sided	g0114	+	0	retained	antisense	30	60	1	4	2			151	61	no insert shown	0
+SRR26945666	dna	1	SRR26945666.3098544	G0058	one-sided	g0492	-	0	retained	sense	43	29	2	1	1			151	79	no insert shown	0
+SRR26945666	dna	1	SRR26945666.3978960	G0083	one-sided	g0492	+	0	retained	sense	38	34	2	3	3			151	79	no insert shown	0
+SRR26945666	dna	1	SRR26945666.3979151	G0083	one-sided	g0492	+	0	retained	sense	38	34	2	3	2			151	79	no insert shown	0
+SRR26945666	dna	1	SRR26945666.20621484	G0058	one-sided	g0492	-	0	retained	sense	29	43	1	1	1			151	79	no insert shown	0
+SRR26945666	dna	1	SRR26945666.23943329	G0058	one-sided	g0492	-	0	retained	sense	35	37	3	3	1			151	79	no insert shown	0
+SRR26945666	dna	1	SRR26945666.26609872	G0062	main	g0045	-	0	retained	antisense	41	34	0	1	0			151	76	main	0
+SRR26945666	dna	2	SRR26945666.6143596	G0039	loose	g0484	-	1	retained	antisense	50	49	0	1	1			151	52	further, insert shown	1
+SRR26945666	dna	2	SRR26945666.7566954	G0163	one-sided	g0114	+	0	retained	antisense	66	24	0	2	0			151	61	no insert shown	0
+SRR26945666	dna	2	SRR26945666.9687006	G0031	main	g0475	-	1	retained	sense	35	69	0	1	2			151	47	main	1
+SRR26945666	dna	2	SRR26945666.11809552	G0082	one-sided	g0045	+	0	retained	antisense	55	44	1	0	0			151	52	no insert shown	0
+SRR26945666	dna	2	SRR26945666.11811555	G0082	one-sided	g0045	+	0	retained	antisense	55	44	0	0	0			151	52	no insert shown	0
+SRR26945666	dna	2	SRR26945666.13709120	G0083	one-sided	g0492	+	0	retained	sense	43	29	3	5	3			151	79	no insert shown	0
+SRR26945666	dna	2	SRR26945666.22723450	G0082	one-sided	g0045	+	0	retained	sense	57	42	3	3	0			151	52	no insert shown	0
+SRR26945666	dna	2	SRR26945666.26556023	G0163	one-sided	g0114	+	0	retained	antisense	33	57	2	3	0			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.664746	G0163	one-sided	g0114	+	0	retained	sense	61	29	1	4	0			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.1252993	G0063	one-sided	g0492	+	0	retained	sense	37	73	0	0	0			151	41	no insert shown	0
+SRR26945699	dna	1	SRR26945699.1531157	G0029	main	g0500	+	1	retained	antisense	71	33	1	0	1			151	47	main	1
+SRR26945699	dna	1	SRR26945699.3064507	G0163	one-sided	g0114	+	0	retained	antisense	67	23	2	3	0			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.4446652	G0163	one-sided	g0114	+	0	retained	sense	67	23	0	2	0			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.5284483	G0087	main	g0458	+	1	retained	antisense	22	82	1	0	2			151	47	main	1
+SRR26945699	dna	1	SRR26945699.5286855	G0087	main	g0458	+	1	retained	antisense	22	82	1	0	2			151	47	main	1
+SRR26945699	dna	1	SRR26945699.7631301	G0038	one-sided	g0492	+	0	retained	sense	35	37	1	1	1			151	79	no insert shown	0
+SRR26945699	dna	1	SRR26945699.7723985	G0163	one-sided	g0114	+	0	retained	antisense	69	21	1	2	1			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.7728511	G0031	main	g0475	-	1	retained	sense	22	82	3	0	1			151	47	main	1
+SRR26945699	dna	1	SRR26945699.8004994	G0163	one-sided	g0114	+	0	retained	antisense	64	26	2	3	0			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.8999925	G0204	loose	g0069	-	0	retained	sense	53	33	2	2	0			151	41	no insert shown	0
+SRR26945699	dna	1	SRR26945699.9200623	G0163	one-sided	g0114	+	0	retained	sense	63	27	3	9	1			151	61	no insert shown	0
+SRR26945699	dna	1	SRR26945699.9402350	G0107	main	g0500	+	1	retained	antisense	60	40	0	1	2			151	51	main	1
+SRR26945699	dna	1	SRR26945699.10237544	G0163	one-sided	g0114	+	0	retained	sense	67	23	0	2	0			151	61	no insert shown	0
+SRR26945699	dna	2	SRR26945699.1252993	G0063	one-sided	g0492	+	0	retained	antisense	31	79	0	0	0			151	41	no insert shown	0
+SRR26945699	dna	2	SRR26945699.3956358	G0046	loose	g1348	-	0	retained	antisense	39	51	0	2	1			151	61	no insert shown	0
+SRR26945699	dna	2	SRR26945699.7261002	G0057	loose	g0762	-	0	retained	antisense	57	29	3	8	3			151	65	no insert shown	0

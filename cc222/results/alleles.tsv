@@ -1,0 +1,9 @@
+set	class	alleles	distinct	with_internal_stop	links_used	changed_letters	synonymous	nonsynonymous	stop	stop_share	stops_expected_at_random	synonymous_share	synonymous_expected_at_random
+infA	interrupted	10	9	1	5	29	23	2	2	0.0474	1.3	0.2267	6.1
+infA	intact	1947	688	0	487	1328	1258	48	0	0.0436	56.9	0.2273	296.8
+infA_core	interrupted	64	29	1	21	53	36	12	1	0.0439	2.1	0.2329	11.4
+infA_core	intact	7492	2772	6	1835	5766	5250	402	2	0.0470	265.9	0.2229	1260.5
+trx	interrupted	0	0	0	0	0	0	0	0	0.0000	0.0	0.0000	0.0
+trx	intact	2013	1149	0	828	2725	2385	316	0	0.0496	133.9	0.2012	543.4
+trx_core	interrupted	0	0	0	0	0	0	0	0	0.0000	0.0	0.0000	0.0
+trx_core	intact	2067	1147	0	820	2685	2370	291	0	0.0511	136.0	0.2091	556.5

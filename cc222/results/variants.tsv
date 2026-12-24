@@ -1,0 +1,18 @@
+variant	gtdb_inserts	gtdb_genomes	gtdb_rep_inserts	gtdb_rep_genomes	control1_inserts	control2_inserts	control3_inserts	newer_inserts	newer_genomes
+main	71	59	57	48	33	40	30	153	151
+stem >= 10	60	54	49	44	24	32	27	99	98
+stem >= 11	42	39	33	31	15	17	11	70	69
+stem >= 12	19	19	15	15	6	9	5	46	46
+G-C pairs >= 60% of stem	46	40	36	31	14	18	13	110	108
+G-C pairs >= 70% of stem	18	18	15	15	6	7	3	58	57
+every reported hit (about 17 bits and up)	84	72	66	57	50	71	51	197	193
+bits >= 30	63	53	50	43	24	29	19	138	136
+bits >= 40	59	51	47	41	18	23	13	78	76
+insert 42-54	69	57	55	46	24	34	22	139	137
+insert 30-60	74	62	60	51	52	55	51	156	154
+insert 20-60	75	63	61	52	84	93	99	161	159
+hits within 5 amino acids	69	58	55	47	14	21	19	121	119
+hits within 20 amino acids	84	72	65	56	57	66	60	222	220
+hits anywhere in the flanks	273	250	127	108	302	319	350	622	604
+hits anywhere, bits >= 30	166	154	73	64	147	158	167	377	373
+hits anywhere, bits >= 40	140	130	63	55	78	92	109	292	290

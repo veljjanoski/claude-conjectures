@@ -1,0 +1,8 @@
+# tested with Python 3.12, numpy 2.5.3, pyrodigal 3.7.1, pyhmmer 0.12.3, zstandard 0.26.0
+# and NCBI BLAST+ 2.17.0 (tblastn; not a Python package, see README)
+numpy
+pyrodigal
+# scripts/planted.py and the unit tests:
+pyhmmer
+# scripts/logan_contigs.py:
+zstandard

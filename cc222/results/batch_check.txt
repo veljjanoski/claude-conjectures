@@ -1,0 +1,2 @@
+with_searchsp: hits together 35288, one per call 35288, differing 0 (of them >= 20 bits: 0); loci 9 and 9, identical: True
+control_without_searchsp: hits together 4994, one per call 36051, differing 31057 (of them >= 20 bits: 3487); loci 9 and 9, identical: True

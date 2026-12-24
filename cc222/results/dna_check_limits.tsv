@@ -1,0 +1,7 @@
+mismatch_limit	set	frame_breaking_main_calls	shorter_allele_in_another_genome	same_length_as_protein_estimate	hairpin_inside_the_extra_dna	open_main_calls_with_a_shorter_allele	open_main_calls	further_windows_with_a_38_60_letter_insert
+0.10	gtdb	69	46	46	46	0	2	14
+0.10	newer	118	82	82	82	1	35	10
+0.15	gtdb	69	58	58	58	0	2	22
+0.15	newer	118	90	90	90	1	35	15
+0.20	gtdb	69	61	61	61	0	2	24
+0.20	newer	118	96	96	96	1	35	16

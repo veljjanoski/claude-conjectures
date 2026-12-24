@@ -1,0 +1,26 @@
+set	gene	product	class	inserts
+gtdb	g0413	TlpA family protein disulfide reductase	main	3
+gtdb	g0446	cobaltochelatase CobT-related protein	main	1
+gtdb	g0458	histone deacetylase family protein	main	12
+gtdb	g0475	translation initiation factor IF-1	main	15
+gtdb	g0482	hypothetical protein	main	2
+gtdb	g0483	exonuclease domain-containing protein	main	4
+gtdb	g0484	thioredoxin family protein	loose	4
+gtdb	g0484	thioredoxin family protein	main	2
+gtdb	g0484	thioredoxin family protein	one-sided	13
+gtdb	g0492	S1 RNA-binding domain-containing protein	main	6
+gtdb	g0492	S1 RNA-binding domain-containing protein	one-sided	24
+gtdb	g0500	GcrA family cell cycle regulator	main	12
+gtdb	g0510	malate synthase G	main	1
+newer	g0280	DsbE family thiol:disulfide interchange protein	loose	1
+newer	g0413	TlpA family protein disulfide reductase	main	8
+newer	g0454	peptide deformylase	main	1
+newer	g0458	histone deacetylase family protein	main	10
+newer	g0475	translation initiation factor IF-1	main	51
+newer	g0482	hypothetical protein	main	1
+newer	g0483	exonuclease domain-containing protein	main	2
+newer	g0484	thioredoxin family protein	main	1
+newer	g0484	thioredoxin family protein	one-sided	10
+newer	g0492	S1 RNA-binding domain-containing protein	main	6
+newer	g0492	S1 RNA-binding domain-containing protein	one-sided	7
+newer	g0500	GcrA family cell cycle regulator	main	11

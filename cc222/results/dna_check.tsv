@@ -1,0 +1,11 @@
+set	class	windows	shorter_allele_in_another_genome	same_length_as_protein_estimate	hairpin_inside_the_extra_dna	shortest	longest	of_38_to_60_letters	length_not_a_multiple_of_3
+gtdb	main	71	58	58	58	42	54	58	41
+gtdb	main, frame-breaking	69	58	58	58	42	54	58	41
+gtdb	main, open	2	0	0	0			0	0
+gtdb	loose	47	4	0	4	46	49	4	4
+gtdb	one-sided	90	37		37	38	130	18	22
+newer	main	153	91	91	91	42	54	91	28
+newer	main, frame-breaking	118	90	90	90	42	54	90	28
+newer	main, open	35	1	1	1	48	48	1	0
+newer	loose	304	5	5	1	50	50	1	1
+newer	one-sided	414	19		17	45	119	14	8

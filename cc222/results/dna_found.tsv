@@ -1,0 +1,7 @@
+set	insert_letters	inserts	genomes	from_main_calls	from_loose_calls	from_one_sided_hits	length_not_a_multiple_of_3
+gtdb	38-60	80	73	58	4	18	56
+gtdb	20-130	99	92	58	4	37	67
+gtdb representatives	38-60	60	55	45	3	12	41
+gtdb representatives	20-130	76	71	45	3	28	50
+newer	38-60	106	104	91	1	14	34
+newer	20-130	109	107	91	1	17	37
