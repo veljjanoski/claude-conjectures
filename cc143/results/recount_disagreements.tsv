@@ -1,0 +1,23 @@
+accession	group	class	first_program	second_program	first_bits	first_break	first_flags	first_any_position_reading	second_bits	second_break	second_only_at_contig_end
+GCA_001563805.1	other	Halobacteria	ordinary	both				ordinary	54.6	21	yes
+GCA_013331375.1	other	Methanosarcinia	ordinary	not_detected				ordinary			
+GCA_019056805.1	asgard	Baldrarchaeia	permuted	both	63.17	45	edge	permuted	72.0	51	yes
+GCA_021108405.1	other	Methanosarcinia	ordinary	not_detected				ordinary			
+GCA_023139025.1	asgard	Heimdallarchaeia	permuted	ordinary	34.81	42	edge	permuted	27.5		
+GCA_029856685.1	asgard	Njordarchaeia	permuted	ordinary	47.77	47		permuted	37.9		
+GCA_030599585.1	asgard	Lokiarchaeia	permuted	both	64.04	46		permuted	65.2	46	
+GCA_038858525.1	asgard	Jordiarchaeia	permuted	both	74.03	45		permuted	81.5	51	
+GCA_048881705.1	asgard	Heimdallarchaeia	permuted	both	46.38	73	edge	permuted	39.8	45	yes
+GCA_048885535.1	asgard	Lokiarchaeia	ordinary	both				both	45.8	65	
+GCA_048938895.1	asgard	Lokiarchaeia	permuted	ordinary	46.62	29		permuted	30.3		
+GCA_048939265.1	asgard	Heimdallarchaeia	permuted	both	64.4	70	edge	permuted	60.5	70	yes
+GCA_048941065.1	asgard	Lokiarchaeia	permuted	ordinary	45.57	46		permuted	20.5		
+GCA_902795935.1	other	Methanobacteria	both	ordinary	36.73	23	edge	both	37.6		
+GCA_964434695.1	other	Nanobdellia	ordinary	not_detected				ordinary			
+GCA_964452895.1	other	E2	ordinary	not_detected				ordinary			
+GCA_964493385.1	asgard	Lokiarchaeia	permuted	ordinary	54.81	29		permuted	35.9		
+GCA_964497155.1	other	Methanomethylicia	ordinary	permuted				ordinary	61.4	19	yes
+GCA_964531355.1	other	Nanobdellia	not_detected	ordinary				not_detected	12.6		
+GCA_964559795.1	other	Micrarchaeia	not_detected	ordinary				not_detected	15.6		
+GCA_964600445.1	asgard	Lokiarchaeia	both	permuted	50.67	46		both	56.1	46	
+GCA_964615185.1	other	Thermococci	ordinary	both				ordinary	50.9	25	yes

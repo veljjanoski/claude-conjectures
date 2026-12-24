@@ -1,0 +1,4 @@
+run	from_gene	to_gene	reads	pairs	same_letters_as_own_start	differ_only_by_adapter_letters	with_letters_of_other_gene	longest_stretch_on_other_gene	of_them_then_back_on_first_gene	of_them_read_ends_there	of_them_then_elsewhere
+DRR620298	HC1_5S_1	HC1_5S_2	23	18	0	0	23	24	12	11	0
+DRR620299	SC1_5S_1	SC1_5S_2	1032	653	758	209	65	23	9	56	0
+DRR620299	SC1_5S_2	SC1_5S_1	49	46	0	1	48	24	13	35	0

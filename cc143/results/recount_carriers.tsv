@@ -1,0 +1,25 @@
+group	genomes_with_a_permuted_gene_by	genomes
+asgard	both programs	240
+asgard	first program	245
+asgard	first program only	5
+asgard	first program, not only at a contig end	237
+asgard	genomes	400
+asgard	second program	241
+asgard	second program only	1
+asgard	second program, not only at a contig end	236
+named	both programs	2
+named	first program	2
+named	first program only	0
+named	first program, not only at a contig end	2
+named	genomes	3
+named	second program	2
+named	second program only	0
+named	second program, not only at a contig end	2
+other	both programs	0
+other	first program	1
+other	first program only	1
+other	first program, not only at a contig end	0
+other	genomes	3859
+other	second program	3
+other	second program only	3
+other	second program, not only at a contig end	0

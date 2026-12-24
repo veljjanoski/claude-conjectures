@@ -1,0 +1,86 @@
+group	rank	lineage	genomes	detected	permuted	of_them_both	ordinary_only	not_detected
+asgard	class	Asgardarchaeia	1	1	1	0	0	0
+asgard	class	Atabeyarchaeia	3	3	3	0	0	0
+asgard	class	Baldrarchaeia	5	4	3	0	1	1
+asgard	class	Heimdallarchaeia	83	81	79	7	2	2
+asgard	class	Hermodarchaeia	19	18	0	0	18	1
+asgard	class	Jordiarchaeia	11	10	10	0	0	1
+asgard	class	Lokiarchaeia	161	144	129	6	15	17
+asgard	class	Njordarchaeia	14	12	12	0	0	2
+asgard	class	Odinarchaeia	7	6	6	0	0	1
+asgard	class	Sifarchaeia	6	4	0	0	4	2
+asgard	class	Thorarchaeia	87	82	0	0	82	5
+asgard	class	Wukongarchaeia	3	2	2	0	0	1
+asgard	class+order	Asgardarchaeia / Asgardarchaeales	1	1	1	0	0	0
+asgard	class+order	Atabeyarchaeia / Atabeyarchaeales	3	3	3	0	0	0
+asgard	class+order	Baldrarchaeia / Baldrarchaeales	5	4	3	0	1	1
+asgard	class+order	Heimdallarchaeia / Heimdallarchaeales	47	46	44	4	2	1
+asgard	class+order	Heimdallarchaeia / Hodarchaeales	24	23	23	3	0	1
+asgard	class+order	Heimdallarchaeia / JABLTI01	12	12	12	0	0	0
+asgard	class+order	Hermodarchaeia / Hermodarchaeales	19	18	0	0	18	1
+asgard	class+order	Jordiarchaeia / Jordiarchaeales	11	10	10	0	0	1
+asgard	class+order	Lokiarchaeia / Helarchaeales	7	7	7	0	0	0
+asgard	class+order	Lokiarchaeia / Sigyniarchaeales	154	137	122	6	15	17
+asgard	class+order	Njordarchaeia / Njordarchaeales	14	12	12	0	0	2
+asgard	class+order	Odinarchaeia / Odinarchaeales	7	6	6	0	0	1
+asgard	class+order	Sifarchaeia / Borrarchaeales	5	3	0	0	3	2
+asgard	class+order	Sifarchaeia / Sifarchaeales	1	1	0	0	1	0
+asgard	class+order	Thorarchaeia / Thorarchaeales	87	82	0	0	82	5
+asgard	class+order	Wukongarchaeia / Wukongarchaeales	3	2	2	0	0	1
+asgard	family	Asgardarchaeaceae	1	1	1	0	0	0
+asgard	family	Atabeyarchaeaceae	3	3	3	0	0	0
+asgard	family	Baldrarchaeaceae	1	1	1	0	0	0
+asgard	family	Borrarchaeaceae	5	3	0	0	3	2
+asgard	family	CAZPUN01	1	1	0	0	1	0
+asgard	family	CR-4	1	1	1	0	0	0
+asgard	family	DAOWED01	1	1	1	0	0	0
+asgard	family	DXJG01	4	3	2	0	1	1
+asgard	family	Freyrarchaeaceae	5	5	5	0	0	0
+asgard	family	HEL-GB-A	3	3	3	0	0	0
+asgard	family	HEL-GB-B	2	2	2	0	0	0
+asgard	family	Heimdallarchaeaceae	31	30	29	2	1	1
+asgard	family	Hermodarchaeaceae	19	18	0	0	18	1
+asgard	family	Hodarchaeaceae	22	21	21	2	0	1
+asgard	family	JABLTI01	12	12	12	0	0	0
+asgard	family	JAHKLH01	1	1	1	0	0	0
+asgard	family	JAJRWK01	3	3	3	1	0	0
+asgard	family	JAMOTR01	1	0	0	0	0	1
+asgard	family	JBHIFL01	1	1	1	0	0	0
+asgard	family	JBHLKK01	3	2	2	0	0	1
+asgard	family	Jordiarchaeaceae	6	5	5	0	0	1
+asgard	family	Kariarchaeaceae	12	12	11	1	1	0
+asgard	family	Njordarchaeaceae	7	6	6	0	0	1
+asgard	family	Odinarchaeaceae	4	4	4	0	0	0
+asgard	family	Panguiarchaeaceae	5	5	5	0	0	0
+asgard	family	Promethearchaeaceae	14	12	0	0	12	2
+asgard	family	RDOG01	2	2	2	0	0	0
+asgard	family	S146-22	2	2	2	1	0	0
+asgard	family	SOKP01	135	121	118	6	3	14
+asgard	family	Sifarchaeaceae	1	1	0	0	1	0
+asgard	family	Sigyniarchaeaceae	4	3	3	0	0	1
+asgard	family	Thorarchaeaceae	86	81	0	0	81	5
+asgard	family	Wukongarchaeaceae	2	1	1	0	0	1
+other	phylum	AGJL01	9	9	0	0	9	0
+other	phylum	Aenigmatarchaeota	247	209	0	0	209	38
+other	phylum	Altiarchaeota	47	41	0	0	41	6
+other	phylum	B1Sed10-29	28	24	0	0	24	4
+other	phylum	CAYFZR01	2	2	0	0	2	0
+other	phylum	CAYQAE01	5	5	0	0	5	0
+other	phylum	EX4484-52	22	19	0	0	19	3
+other	phylum	Hadarchaeota	31	29	0	0	29	2
+other	phylum	Halobacteriota	524	397	0	0	397	127
+other	phylum	Huberarchaeota	1	1	0	0	1	0
+other	phylum	Hydrothermarchaeota	32	28	0	0	28	4
+other	phylum	Iainarchaeota	113	105	0	0	105	8
+other	phylum	JAADCQ01	2	2	0	0	2	0
+other	phylum	JACRDV01	1	1	0	0	1	0
+other	phylum	Korarchaeota	16	15	0	0	15	1
+other	phylum	Methanobacteriota	51	39	1	1	38	12
+other	phylum	Methanobacteriota_B	28	25	0	0	25	3
+other	phylum	Micrarchaeota	258	227	0	0	227	31
+other	phylum	Nanobdellota	1087	938	0	0	938	149
+other	phylum	Nanohalarchaeota	50	42	0	0	42	8
+other	phylum	SpSt-1190	17	17	0	0	17	0
+other	phylum	Thermoplasmatota	470	354	0	0	354	116
+other	phylum	Thermoproteota	803	699	0	0	699	104
+other	phylum	Undinarchaeota	15	14	0	0	14	1

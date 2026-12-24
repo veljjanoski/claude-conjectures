@@ -1,0 +1,3 @@
+run	pairs_in_archive	pairs_read	pairs_kept	md5_of_both_files_matches	reconnects	returns_after_damaged_data
+DRR620298	78858531	78858531	357109	yes	61	1
+DRR620299	241530934	241530934	5184902	yes	174	0

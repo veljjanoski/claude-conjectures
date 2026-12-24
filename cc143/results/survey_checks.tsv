@@ -1,0 +1,43 @@
+check	value	note
+permuted Asgard genomes	245	
+  every permuted locus within 10 letters of a contig end or gap	8	
+  every permuted locus has another 5S-like hit within 60 letters	1	
+  with more than one permuted locus	15	
+permuted Asgard genomes with a permuted locus away from contig ends and gaps	237	
+Asgard, permuted: genomes	245	
+Asgard, permuted: median completeness (CheckM2, %)	91.03	
+Asgard, permuted: median contamination (CheckM2, %)	4.41	
+Asgard, permuted: median number of contigs	220.0	
+Asgard, ordinary only: genomes	122	
+Asgard, ordinary only: median completeness (CheckM2, %)	87.75	
+Asgard, ordinary only: median contamination (CheckM2, %)	3.87	
+Asgard, ordinary only: median number of contigs	210.0	
+Asgard, not detected: genomes	33	
+Asgard, not detected: median completeness (CheckM2, %)	81.78	
+Asgard, not detected: median contamination (CheckM2, %)	3.45	
+Asgard, not detected: median number of contigs	244.0	
+Asgard, completeness at least 90% and contamination at most 5%: permuted of detected	57	of 86 (90 genomes)
+Asgard, contamination above 5%: permuted of detected	98	of 131 (138 genomes)
+Asgard, at most 20 contigs: permuted of detected	13	of 19 (20 genomes)
+Asgard, assembly level Chromosome: permuted of detected	5	of 7 (7 genomes)
+Asgard, assembly level Complete Genome: permuted of detected	6	of 8 (8 genomes)
+Asgard, assembly level Contig: permuted of detected	122	of 180 (200 genomes)
+Asgard, assembly level Scaffold: permuted of detected	112	of 172 (185 genomes)
+asgard, GTDB lists a 5S gene: genomes	46	permuted 4, ordinary only 42, not detected 0
+asgard, GTDB lists no 5S gene: genomes	354	permuted 241, ordinary only 80, not detected 33
+other, GTDB lists a 5S gene: genomes	2730	permuted 1, ordinary only 2729, not detected 0
+other, GTDB lists no 5S gene: genomes	1129	permuted 0, ordinary only 512, not detected 617
+permuted loci in Asgard genomes	263	
+  flagged edge	17	
+  flagged neighbour	2	
+  joined from two pieces	3	
+  median length (letters)	127.0	
+  median score (bits)	63.01	
+  median letters to the nearer contig end	4743.0	
+near-complete ordinary loci in Asgard genomes	121	
+  median letters to the nearer contig end	7081.0	
+  flagged edge	4	
+loci called 'low' in asgard genomes	1	
+loci called 'low' in other genomes	7	
+loci called 'tandem' in asgard genomes	0	
+loci called 'tandem' in other genomes	37	

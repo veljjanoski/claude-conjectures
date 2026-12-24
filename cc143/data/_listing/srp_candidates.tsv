@@ -1,0 +1,3 @@
+name	accession	contig	start	end	strand	note
+HC1_SRP_candidate	GCA_055385335.1	AP029002.1	7448870	7449364	-	gap between two protein genes; weak match (9.9 bits) to Rfam RF01857 Archaea_SRP at 7449046-7449122
+SC1_SRP_candidate	GCA_055394625.1	AP029247.1	305607	305833	+	matches the HC1 candidate (single-sequence nhmmer, E 2e-4)

@@ -1,0 +1,35 @@
+run	target	kind	d	a	d_in_merged_region	a_in_merged_region	reads_second_program	reads_first_program
+DRR620298	HC1_5S_1	own_start	421	307	421	307	24918	26498
+DRR620298	HC1_5S_1	next_gene	417	494	417	494	12	19
+DRR620298	HC1_5S_1	own_start	414	300	414	300	3	32
+DRR620298	HC1_5S_1	own_start	422	308	422	308	2	5
+DRR620298	HC1_5S_2	own_start	418	304	609	495	231	241
+DRR620298	HC1_5S	only_first_program			412	298	0	20
+DRR620298	HC1_5S	only_first_program			417	304	0	9
+DRR620298	HC1_5S	only_first_program			411	298	0	7
+DRR620298	HC1_5S	only_first_program			416	304	0	4
+DRR620298	HC1_5S	only_first_program			417	305	0	3
+DRR620298	HC1_5S	only_first_program			416	303	0	2
+DRR620298	HC1_5S	only_first_program			417	306	0	1
+DRR620298	HC1_5S	only_first_program			421	308	0	1
+DRR620298	HC1_5S	only_first_program			411	297	0	1
+DRR620298	HC1_5S	only_first_program			415	492	0	1
+DRR620298	HC1_5S	only_first_program			410	296	0	1
+DRR620299	SC1_5S_1	own_start	418	304	418	304	15110	15522
+DRR620299	SC1_5S_1	next_gene	418	489	418	489	272	269
+DRR620299	SC1_5S_1	next_gene	415	486	415	486	9	1
+DRR620299	SC1_5S_1	own_start	415	301	415	301	9	9
+DRR620299	SC1_5S_2	own_start	417	305	601	489	15618	15867
+DRR620299	SC1_5S_2	previous_gene	417	120	601	304	61	45
+DRR620299	SC1_5S_2	own_start	414	302	598	486	6	11
+DRR620299	SC1_5S_2	previous_gene	414	117	598	301	6	2
+DRR620299	SC1_5S_2	own_start	417	306	601	490	2	2
+DRR620299	SC1_5S	only_first_program			603	492	0	14
+DRR620299	SC1_5S	only_first_program			414	301	0	13
+DRR620299	SC1_5S	only_first_program			597	486	0	8
+DRR620299	SC1_5S	only_first_program			597	485	0	8
+DRR620299	SC1_5S	only_first_program			414	300	0	6
+DRR620299	SC1_5S	only_first_program			420	307	0	6
+DRR620299	SC1_5S	only_first_program			414	485	0	1
+DRR620299	SC1_5S	only_first_program			604	307	0	1
+DRR620299	SC1_5S	only_first_program			595	483	0	1

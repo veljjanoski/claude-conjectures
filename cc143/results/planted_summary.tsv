@@ -1,0 +1,75 @@
+run	group	construct	genomes	called_permuted	percent	other_results
+planted	asgard	as_found	239	237	99.2	tandem 2
+planted	asgard	ordinary	112	0	0.0	ordinary 112
+planted	asgard	perm105	112	1	0.9	ordinary 110, tandem 1
+planted	asgard	perm15	112	102	91.1	ordinary 3, tandem 7
+planted	asgard	perm30	112	109	97.3	ordinary 1, tandem 2
+planted	asgard	perm47	112	107	95.5	low 3, ordinary 1, tandem 1
+planted	asgard	perm47_loop	112	108	96.4	low 3, ordinary 1
+planted	asgard	perm65	112	103	92.0	ordinary 9
+planted	asgard	perm80	112	86	76.8	ordinary 25, tandem 1
+planted	asgard	perm95	112	5	4.5	ordinary 107
+planted	asgard	tandem0	112	1	0.9	ordinary 2, ordinary+tandem 8, tandem 101
+planted	asgard	tandem20	112	0	0.0	ordinary 23, ordinary+tandem 13, tandem 76
+planted	asgard	unpermuted	239	0	0.0	ordinary 236, tandem 3
+planted	named	as_found	2	2	100.0	
+planted	named	ordinary	1	0	0.0	ordinary 1
+planted	named	perm105	1	0	0.0	ordinary 1
+planted	named	perm15	1	1	100.0	
+planted	named	perm30	1	1	100.0	
+planted	named	perm47	1	1	100.0	
+planted	named	perm47_loop	1	1	100.0	
+planted	named	perm65	1	1	100.0	
+planted	named	perm80	1	1	100.0	
+planted	named	perm95	1	0	0.0	ordinary 1
+planted	named	tandem0	1	0	0.0	tandem 1
+planted	named	tandem20	1	0	0.0	tandem 1
+planted	named	unpermuted	2	0	0.0	ordinary 2
+planted	other	ordinary	2293	2	0.1	ordinary 2267, tandem 24
+planted	other	perm105	2158	9	0.4	ordinary 2135, tandem 14
+planted	other	perm15	2291	1757	76.7	low 7, not_found 4, ordinary 425, tandem 98
+planted	other	perm30	2293	2209	96.3	low 32, not_found 2, ordinary 31, tandem 19
+planted	other	perm47	2293	2200	95.9	low 10, not_found 3, ordinary 80
+planted	other	perm47_loop	2293	2223	96.9	low 7, ordinary 60, tandem 3
+planted	other	perm65	2293	899	39.2	low 2, not_found 1, ordinary 1390, tandem 1
+planted	other	perm80	2291	268	11.7	ordinary 2020, ordinary+tandem 3
+planted	other	perm95	2285	30	1.3	ordinary 2251, tandem 4
+planted	other	tandem0	2293	4	0.2	not_found 1, ordinary 21, ordinary+tandem 51, tandem 2216
+planted	other	tandem20	2293	0	0.0	ordinary 73, ordinary+tandem 102, tandem 2118
+planted_draw1	asgard	as_found	239	238	99.6	tandem 1
+planted_draw1	asgard	ordinary	112	0	0.0	ordinary 107, tandem 5
+planted_draw1	asgard	perm105	112	2	1.8	ordinary 109, tandem 1
+planted_draw1	asgard	perm15	112	103	92.0	ordinary 4, tandem 5
+planted_draw1	asgard	perm30	112	110	98.2	ordinary 1, tandem 1
+planted_draw1	asgard	perm47	112	108	96.4	low 3, ordinary 1
+planted_draw1	asgard	perm47_loop	112	109	97.3	low 2, ordinary 1
+planted_draw1	asgard	perm65	112	102	91.1	ordinary 9, tandem 1
+planted_draw1	asgard	perm80	112	88	78.6	ordinary 24
+planted_draw1	asgard	perm95	112	8	7.1	ordinary 104
+planted_draw1	asgard	tandem0	112	1	0.9	ordinary 1, ordinary+tandem 8, tandem 102
+planted_draw1	asgard	tandem20	112	0	0.0	ordinary 26, ordinary+tandem 5, tandem 81
+planted_draw1	asgard	unpermuted	239	0	0.0	ordinary 237, tandem 2
+planted_draw1	named	as_found	2	2	100.0	
+planted_draw1	named	ordinary	1	0	0.0	ordinary 1
+planted_draw1	named	perm105	1	0	0.0	ordinary 1
+planted_draw1	named	perm15	1	1	100.0	
+planted_draw1	named	perm30	1	1	100.0	
+planted_draw1	named	perm47	1	1	100.0	
+planted_draw1	named	perm47_loop	1	1	100.0	
+planted_draw1	named	perm65	1	1	100.0	
+planted_draw1	named	perm80	1	0	0.0	ordinary 1
+planted_draw1	named	perm95	1	0	0.0	ordinary 1
+planted_draw1	named	tandem0	1	0	0.0	tandem 1
+planted_draw1	named	tandem20	1	0	0.0	tandem 1
+planted_draw1	named	unpermuted	2	0	0.0	ordinary 2
+planted_draw1	other	ordinary	2293	0	0.0	ordinary 2256, tandem 37
+planted_draw1	other	perm105	2158	4	0.2	ordinary 2133, tandem 21
+planted_draw1	other	perm15	2291	1747	76.3	low 7, not_found 4, ordinary 422, tandem 111
+planted_draw1	other	perm30	2293	2215	96.6	low 31, not_found 2, ordinary 29, tandem 16
+planted_draw1	other	perm47	2293	2198	95.9	low 13, not_found 2, ordinary 72, tandem 8
+planted_draw1	other	perm47_loop	2293	2220	96.8	low 7, ordinary 64, tandem 2
+planted_draw1	other	perm65	2293	912	39.8	low 2, not_found 1, ordinary 1374, tandem 4
+planted_draw1	other	perm80	2291	263	11.5	ordinary 2026, tandem 2
+planted_draw1	other	perm95	2285	26	1.1	ordinary 2255, tandem 4
+planted_draw1	other	tandem0	2293	5	0.2	ordinary 18, ordinary+tandem 67, tandem 2203
+planted_draw1	other	tandem20	2293	3	0.1	low+ordinary 2, ordinary 64, ordinary+tandem 95, tandem 2129
