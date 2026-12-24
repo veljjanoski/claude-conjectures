@@ -1,0 +1,14 @@
+reading	rule	near_bp	min_len	gap_lo	gap_hi	sites	gene_genomes	gene_genomes_with_near_repeat	near_repeats	near_repeats_with_site	control_genomes	control_genomes_with_repeat	control_repeats	control_repeats_with_site	gene_genomes_with_repeat_anywhere	far_repeats	far_repeats_with_site	fragment_genomes	fragment_repeats	fragment_repeats_with_site
+main	main	5000	20	0	3	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+rule strict	strict	5000	20	0	3	TTGC+TTGA	5	5	11	11	78	4	6	0	5	2	2	1	0	0
+rule loose	loose	5000	20	0	3	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+near 3 kb	main	3000	20	0	3	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+near 8 kb	main	8000	20	0	3	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+near 10 kb	main	10000	20	0	3	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+length 15+	main	5000	15	0	3	TTGC+TTGA	6	5	11	11	78	17	27	0	5	4	2	0	0	0
+length 25+	main	5000	25	0	3	TTGC+TTGA	6	5	5	5	78	4	4	0	5	0	0	0	0	0
+gap 0-1	main	5000	20	0	1	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+gap -2 to 3	main	5000	20	-2	3	TTGC+TTGA	6	5	11	11	78	4	6	1	5	2	2	0	0	0
+gap 0-8	main	5000	20	0	8	TTGC+TTGA	6	5	11	11	78	4	6	0	5	2	2	0	0	0
+gap -3 to 8	main	5000	20	-3	8	TTGC+TTGA	6	5	11	11	78	4	6	1	5	2	2	0	0	0
+TTGC only	main	5000	20	0	3	TTGC	6	5	11	11	78	4	6	0	5	2	2	0	0	0

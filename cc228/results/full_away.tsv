@@ -1,0 +1,11 @@
+table	what	count	with_half_site_or_with_such_a_repeat_within_5kb
+repeats by place	genome with a partial match only: on a contig without one	38	18
+repeats by place	genome with a partial match only: same contig, more than 5 kb away	2	1
+repeats by place	genome with a partial match only: within 5 kb of it	34	33
+repeats by place	genome with the gene: on a contig without a copy	45	26
+repeats by place	genome with the gene: same contig, more than 5 kb away	6	6
+repeats by place	genome with the gene: within 5 kb of a copy	222	197
+repeats by place	genome without the gene	203	17
+partial matches by kind	DNA-binding part only	216	8
+partial matches by kind	both parts, weak or short	26	11
+partial matches by kind	nuclease part only	17	5

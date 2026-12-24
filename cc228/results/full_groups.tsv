@@ -1,0 +1,10 @@
+reading	scored	loci	loci_with_site	groups	groups_with_site	dinuc_shuffle_mean_groups	dinuc_min	dinuc_max	dinuc_mean_loci	mono_shuffle_mean_groups	mono_min	mono_max	mono_mean_loci
+strict	half-site	147	103	19	9	0.47	0	3	15.31	0.15	0	2	8.69
+strict	half-site with GG	147	80	19	7	0.02	0	1	1.0	0.01	0	1	0.67
+strict	half-site, not at AAG or AAGC repeats	147	8	19	1	0.0	0	0	1.62	0.0	0	0	1.14
+exploratory, any locus	half-site	147	104	106	69	11.66	4	20	12.89	5.37	1	14	5.63
+exploratory, any locus	half-site with GG	147	79	106	48	0.78	0	3	0.79	0.39	0	3	0.39
+exploratory, any locus	half-site, not at AAG or AAGC repeats	147	10	106	8	2.35	0	6	2.39	1.29	0	5	1.29
+exploratory, half or more	half-site	147	104	106	69	9.27	2	18	12.91	4.05	0	10	5.62
+exploratory, half or more	half-site with GG	147	79	106	48	0.57	0	3	0.82	0.23	0	2	0.34
+exploratory, half or more	half-site, not at AAG or AAGC repeats	147	10	106	8	2.06	0	9	2.42	1.14	0	4	1.25

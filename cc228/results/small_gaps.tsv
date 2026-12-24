@@ -1,0 +1,6 @@
+place	gap	site	count
+control	-2	TTGC	1
+control	none		5
+far	0	TTGC	2
+near	0	TTGC	8
+near	1	TTGC	3

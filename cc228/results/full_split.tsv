@@ -1,0 +1,50 @@
+place	split_by	value	repeats	with_site
+control	all	all	203	17
+control	coding	at a gene edge	9	0
+control	coding	inside a gene, other strand	6	0
+control	coding	inside a gene, same strand	107	13
+control	coding	outside genes	81	4
+control	coding and unit	at a gene edge, AAG	3	0
+control	coding and unit	at a gene edge, AAGC	6	0
+control	coding and unit	inside a gene, other strand, AAG	5	0
+control	coding and unit	inside a gene, other strand, AAGC	1	0
+control	coding and unit	inside a gene, same strand, AAG	90	13
+control	coding and unit	inside a gene, same strand, AAGC	17	0
+control	coding and unit	outside genes, AAG	21	1
+control	coding and unit	outside genes, AAGC	60	3
+control	unit	AAG	119	14
+control	unit	AAGC	84	3
+far	all	all	51	32
+far	coding	at a gene edge	2	0
+far	coding	inside a gene, other strand	1	0
+far	coding	inside a gene, same strand	36	24
+far	coding	outside genes	12	8
+far	coding and unit	at a gene edge, AAG	2	0
+far	coding and unit	inside a gene, other strand, AAG	1	0
+far	coding and unit	inside a gene, same strand, AAG	33	23
+far	coding and unit	inside a gene, same strand, AAGC	3	1
+far	coding and unit	outside genes, AAG	1	0
+far	coding and unit	outside genes, AAGC	11	8
+far	unit	AAG	37	23
+far	unit	AAGC	14	9
+fragment	all	all	74	52
+fragment	coding	inside a gene, other strand	1	0
+fragment	coding	inside a gene, same strand	57	37
+fragment	coding	outside genes	16	15
+fragment	coding and unit	inside a gene, other strand, AAG	1	0
+fragment	coding and unit	inside a gene, same strand, AAG	55	36
+fragment	coding and unit	inside a gene, same strand, AAGC	2	1
+fragment	coding and unit	outside genes, AAGC	16	15
+fragment	unit	AAG	56	36
+fragment	unit	AAGC	18	16
+near	all	all	222	197
+near	coding	at a gene edge	2	1
+near	coding	inside a gene, same strand	149	126
+near	coding	outside genes	71	70
+near	coding and unit	at a gene edge, AAG	1	0
+near	coding and unit	at a gene edge, AAGC	1	1
+near	coding and unit	inside a gene, same strand, AAG	140	117
+near	coding and unit	inside a gene, same strand, AAGC	9	9
+near	coding and unit	outside genes, AAGC	71	70
+near	unit	AAG	141	117
+near	unit	AAGC	81	80

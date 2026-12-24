@@ -1,0 +1,11 @@
+loci	flanks	count	with_repeat_within_5kb	with_repeat_and_site
+all loci	complete flanks	90	70	65
+all loci	any flanks	217	164	143
+rule strict	complete flanks	54	53	50
+rule strict	any flanks	117	104	95
+rule main	complete flanks	36	17	15
+rule main	any flanks	100	60	48
+other phyla	complete flanks	79	70	65
+other phyla	any flanks	204	164	143
+Campylobacterota	complete flanks	11	0	0
+Campylobacterota	any flanks	13	0	0

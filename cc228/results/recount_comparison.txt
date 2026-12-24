@@ -1,0 +1,12 @@
+AAG/AAGC repeats, row by row (length, unit, class, orientation, half-sites, three distances, coding status): 1280 compared, 3 differ
+     ('GCA_031290495.1', 'JAITNL010000021.1', '9366', '9410') main: ('44', 'TGCT', 'AAGC', '-', (), '', '', '', 'partial') second: ('44', 'TGCT', 'AAGC', '-', (), '', '', '', 'coding')
+     ('GCA_042219695.1', 'JBDGPJ010000234.1', '10204', '10262') main: ('58', 'CTT', 'AAG', '-', (), '', '', '', 'partial') second: ('58', 'CTT', 'AAG', '-', (), '', '', '', 'coding')
+     ('GCA_903889915.1', 'CAISZK010000466.1', '6', '22') main: ('16', 'AGA', 'AAG', '+', (), '', '', '', 'partial') second: ('16', 'AGA', 'AAG', '+', (), '', '', '', 'coding')
+headline counts, 13 readings: 143 compared, 0 differ
+main reading split by coding status and unit: 30 compared, 2 differ
+     ('control', 'coding:coding', 'repeats') main: 113 second: 115
+     ('control', 'coding:partial', 'repeats') main: 9 second: 7
+repeats of other units: 6 compared, 0 differ
+codon before the alanine: 4 compared, 0 differ
+pairs of copies (mean length 18+), by kind and mismatch band: 48 compared, 0 differ
+TOTAL DIFFERENCES: 5

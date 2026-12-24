@@ -1,0 +1,4 @@
+place	genomes_with_a_homolog	homolog_regions	with_repeat	with_repeat_and_site	with_repeat_and_site_either_strand
+control genome	63	757	0	0	0
+gene genome, elsewhere	5	70	2	2	2
+query gene itself (has the repeat and site by definition)	5	6	6	6	6

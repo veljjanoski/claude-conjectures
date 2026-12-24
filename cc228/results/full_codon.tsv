@@ -1,0 +1,10 @@
+test	repeats	with_site	share_observed	share_randomized	groups	group_mean_observed	group_mean_randomized	wilcoxon_p
+inside a gene: observed vs codons permuted	120	101	0.842	0.242	11	0.79	0.234	0.002
+inside a gene, same strand: observed vs codons permuted	120	101	0.842	0.242	11	0.79	0.234	0.002
+inside a gene, AAG only: observed vs codons permuted	112	93	0.83	0.239	10	0.768	0.232	0.0039
+outside genes: observed vs flank shuffled	70	70	1.0	0.047	5	1.0	0.042	
+outside genes, AAGC only: observed vs flank shuffled	70	70	1.0	0.047	5	1.0	0.042	
+same-strand AAG repeats inside a complete gene	112							
+of them: GAA run preceded by an alanine codon	98							
+codon before the alanine ends in TT (randomized: pooled other codons)	98	93	0.949	0.165				
+codon before the alanine ends in TT (randomized: mean of per-repeat shares)	98	93	0.949	0.259	10	0.82	0.239	

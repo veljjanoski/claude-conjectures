@@ -1,0 +1,7 @@
+what	count
+genomes scanned	199923
+genomes in the bacterial taxonomy table among those with a main-rule copy	205
+genomes whose best copy passes the strict rule	111
+genomes whose best copy passes the main rule only	96
+genomes whose best copy passes the loose rule only	247
+proteins passing the loose rule	492

@@ -1,0 +1,9 @@
+accession	contig	gene	begin0	end	place	is_query	best_query	identity	query_cover	bits	repeats20	with_site	with_site_either_strand
+GCA_030765805.1	JAVCDH010000003.1	41	31706	34103	query gene itself (has the repeat and site by definition)	1	GCA_030765805.1|JAVCDH010000003.1|41	100.0	1.0	1549.0	1	1	1
+GCF_000145255.1	NC_014394.1	981	1046402	1048607	query gene itself (has the repeat and site by definition)	1	GCF_000145255.1|NC_014394.1|981	100.0	1.0	1458.0	2	2	2
+GCF_009938015.1	NZ_AP021884.1	2629	2564841	2568126	gene genome, elsewhere	0	GCF_051122455.1|NZ_CP168939.1|1579	44.5	0.78	524.0	1	1	1
+GCF_009938015.1	NZ_AP021884.1	2827	2773600	2776243	query gene itself (has the repeat and site by definition)	1	GCF_009938015.1|NZ_AP021884.1|2827	100.0	1.0	1745.0	2	2	2
+GCF_009938015.1	NZ_AP021884.1	441	420080	422717	query gene itself (has the repeat and site by definition)	1	GCF_009938015.1|NZ_AP021884.1|441	100.0	1.0	1742.0	2	2	2
+GCF_009938015.1	NZ_AP021884.1	690	658846	661897	gene genome, elsewhere	0	GCF_051122455.1|NZ_CP168939.1|1579	42.3	0.992	681.0	1	1	1
+GCF_031426875.1	NZ_JASJPC010000029.1	54	62337	64821	query gene itself (has the repeat and site by definition)	1	GCF_031426875.1|NZ_JASJPC010000029.1|54	100.0	1.0	1626.0	2	2	2
+GCF_051122455.1	NZ_CP168939.1	1579	1642813	1645393	query gene itself (has the repeat and site by definition)	1	GCF_051122455.1|NZ_CP168939.1|1579	100.0	1.0	1699.0	2	2	2

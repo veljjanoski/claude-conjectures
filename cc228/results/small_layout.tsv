@@ -1,0 +1,4 @@
+unit	side	strand	distance	coding	repeats
+AAG	downstream	same strand	2001-5000	inside a gene, same strand	1
+AAG	downstream	same strand	501-2000	inside a gene, same strand	5
+AAGC	downstream	same strand	1-500	outside genes	5

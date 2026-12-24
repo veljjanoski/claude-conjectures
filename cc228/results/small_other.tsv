@@ -1,0 +1,4 @@
+repeats	genomes	count	with_site_gap_0_3	with_site_gap_m2_3	with_site_either_end_gap_0_3
+other units, whole genome	control genomes	6486	178	295	
+other units, whole genome	gene genomes	602	11	26	
+other units, within 5 kb of the gene	gene genomes	1	1	1	1

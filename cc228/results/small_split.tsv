@@ -1,0 +1,22 @@
+place	split_by	value	repeats	with_site
+control	all	all	6	0
+control	coding	inside a gene, same strand	2	0
+control	coding	outside genes	4	0
+control	coding and unit	inside a gene, same strand, AAG	1	0
+control	coding and unit	inside a gene, same strand, AAGC	1	0
+control	coding and unit	outside genes, AAGC	4	0
+control	unit	AAG	1	0
+control	unit	AAGC	5	0
+far	all	all	2	2
+far	coding	inside a gene, same strand	1	1
+far	coding	outside genes	1	1
+far	coding and unit	inside a gene, same strand, AAGC	1	1
+far	coding and unit	outside genes, AAGC	1	1
+far	unit	AAGC	2	2
+near	all	all	11	11
+near	coding	inside a gene, same strand	6	6
+near	coding	outside genes	5	5
+near	coding and unit	inside a gene, same strand, AAG	6	6
+near	coding and unit	outside genes, AAGC	5	5
+near	unit	AAG	6	6
+near	unit	AAGC	5	5

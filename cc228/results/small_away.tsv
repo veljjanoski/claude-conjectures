@@ -1,0 +1,4 @@
+table	what	count	with_half_site_or_with_such_a_repeat_within_5kb
+repeats by place	genome with the gene: same contig, more than 5 kb away	2	2
+repeats by place	genome with the gene: within 5 kb of a copy	11	11
+repeats by place	genome without the gene	6	0

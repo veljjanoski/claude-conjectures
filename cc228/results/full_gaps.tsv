@@ -1,0 +1,28 @@
+place	gap	site	count
+control	-2	TTGA	5
+control	-2	TTGC	14
+control	0	TTGC	12
+control	1	TTGA	1
+control	1	TTGC	2
+control	2	TTGA	1
+control	3	TTGA	1
+control	5	TTGC	1
+control	6	TTGA	1
+control	6	TTGC	1
+control	7	TTGA	1
+control	7	TTGC	1
+control	8	TTGA	1
+control	none		162
+far	-2	TTGA	1
+far	0	TTGC	27
+far	1	TTGC	4
+far	3	TTGC	1
+far	none		18
+fragment	0	TTGC	47
+fragment	1	TTGC	5
+fragment	none		22
+near	-2	TTGA	15
+near	0	TTGC	165
+near	1	TTGC	28
+near	2	TTGC	4
+near	none		10

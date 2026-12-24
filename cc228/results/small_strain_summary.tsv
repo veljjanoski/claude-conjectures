@@ -1,0 +1,167 @@
+lengths	flank_mismatches	kind	pairs	pairs_differing	loci	loci_whose_one_random_pair_differs	mean_share_differing_per_locus	species	species_whose_one_random_pair_differs	odds_ratio	ci_low	ci_high	fisher_p
+mean length 18+	0	near, half-site	3	2	3	2	0.667	1	1				
+mean length 18+	0	near, other	21	0	5	0	0.0	1	0				
+mean length 18+	0	far	2	1	2	1	0.5	1	1				
+mean length 18+	0	control	0	0	0	0		0	0				
+mean length 18+	0	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18+	0	near, half-site vs near, other (one pair per species)								9.0	0.1	831.85	1
+mean length 18+	0	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18+	0	near, half-site vs far (one pair per species)								1.0	0.01	92.43	1
+mean length 18+	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 18+	1-3 (up to 1%)	near, other	6	0	2	0	0.0	1	0				
+mean length 18+	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 18+	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 18+	1-9	near, half-site	0	0	0	0		0	0				
+mean length 18+	1-9	near, other	6	0	2	0	0.0	1	0				
+mean length 18+	1-9	far	0	0	0	0		0	0				
+mean length 18+	1-9	control	0	0	0	0		0	0				
+mean length 18+	0-9	near, half-site	3	2	3	2	0.667	1	1				
+mean length 18+	0-9	near, other	27	0	5	0	0.0	1	0				
+mean length 18+	0-9	far	2	1	2	1	0.5	1	1				
+mean length 18+	0-9	control	0	0	0	0		0	0				
+mean length 18+	0-9	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18+	0-9	near, half-site vs near, other (one pair per species)								9.0	0.1	831.85	1
+mean length 18+	0-9	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18+	0-9	near, half-site vs far (one pair per species)								1.0	0.01	92.43	1
+mean length 18+	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 18+	10-30	near, other	0	0	0	0		0	0				
+mean length 18+	10-30	far	0	0	0	0		0	0				
+mean length 18+	10-30	control	0	0	0	0		0	0				
+mean length 18-36	0	near, half-site	3	2	3	2	0.667	1	0				
+mean length 18-36	0	near, other	21	0	5	0	0.0	1	0				
+mean length 18-36	0	far	2	1	2	1	0.5	1	1				
+mean length 18-36	0	control	0	0	0	0		0	0				
+mean length 18-36	0	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18-36	0	near, half-site vs near, other (one pair per species)								1.0	0.01	92.43	1
+mean length 18-36	0	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18-36	0	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 18-36	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 18-36	1-3 (up to 1%)	near, other	6	0	2	0	0.0	1	0				
+mean length 18-36	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 18-36	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 18-36	1-9	near, half-site	0	0	0	0		0	0				
+mean length 18-36	1-9	near, other	6	0	2	0	0.0	1	0				
+mean length 18-36	1-9	far	0	0	0	0		0	0				
+mean length 18-36	1-9	control	0	0	0	0		0	0				
+mean length 18-36	0-9	near, half-site	3	2	3	2	0.667	1	1				
+mean length 18-36	0-9	near, other	27	0	5	0	0.0	1	0				
+mean length 18-36	0-9	far	2	1	2	1	0.5	1	0				
+mean length 18-36	0-9	control	0	0	0	0		0	0				
+mean length 18-36	0-9	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18-36	0-9	near, half-site vs near, other (one pair per species)								9.0	0.1	831.85	1
+mean length 18-36	0-9	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18-36	0-9	near, half-site vs far (one pair per species)								9.0	0.1	831.85	1
+mean length 18-36	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 18-36	10-30	near, other	0	0	0	0		0	0				
+mean length 18-36	10-30	far	0	0	0	0		0	0				
+mean length 18-36	10-30	control	0	0	0	0		0	0				
+mean length 18-36, AAG only	0	near, half-site	1	1	1	1	1.0	1	1				
+mean length 18-36, AAG only	0	far	0	0	0	0		0	0				
+mean length 18-36, AAG only	0	control	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-9	near, half-site	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-9	far	0	0	0	0		0	0				
+mean length 18-36, AAG only	1-9	control	0	0	0	0		0	0				
+mean length 18-36, AAG only	0-9	near, half-site	1	1	1	1	1.0	1	1				
+mean length 18-36, AAG only	0-9	far	0	0	0	0		0	0				
+mean length 18-36, AAG only	0-9	control	0	0	0	0		0	0				
+mean length 18-36, AAG only	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 18-36, AAG only	10-30	far	0	0	0	0		0	0				
+mean length 18-36, AAG only	10-30	control	0	0	0	0		0	0				
+mean length 18+, AAG only	0	near, half-site	1	1	1	1	1.0	1	1				
+mean length 18+, AAG only	0	far	0	0	0	0		0	0				
+mean length 18+, AAG only	0	control	0	0	0	0		0	0				
+mean length 18+, AAG only	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 18+, AAG only	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 18+, AAG only	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 18+, AAG only	1-9	near, half-site	0	0	0	0		0	0				
+mean length 18+, AAG only	1-9	far	0	0	0	0		0	0				
+mean length 18+, AAG only	1-9	control	0	0	0	0		0	0				
+mean length 18+, AAG only	0-9	near, half-site	1	1	1	1	1.0	1	1				
+mean length 18+, AAG only	0-9	far	0	0	0	0		0	0				
+mean length 18+, AAG only	0-9	control	0	0	0	0		0	0				
+mean length 18+, AAG only	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 18+, AAG only	10-30	far	0	0	0	0		0	0				
+mean length 18+, AAG only	10-30	control	0	0	0	0		0	0				
+mean length 20+	0	near, half-site	3	2	3	2	0.667	1	0				
+mean length 20+	0	near, other	3	0	1	0	0.0	1	0				
+mean length 20+	0	far	2	1	2	1	0.5	1	1				
+mean length 20+	0	control	0	0	0	0		0	0				
+mean length 20+	0	near, half-site vs near, other (one pair per locus)								5.0	0.11	220.64	1
+mean length 20+	0	near, half-site vs near, other (one pair per species)								1.0	0.01	92.43	1
+mean length 20+	0	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 20+	0	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 20+	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 20+	1-3 (up to 1%)	near, other	3	0	1	0	0.0	1	0				
+mean length 20+	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 20+	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 20+	1-9	near, half-site	0	0	0	0		0	0				
+mean length 20+	1-9	near, other	3	0	1	0	0.0	1	0				
+mean length 20+	1-9	far	0	0	0	0		0	0				
+mean length 20+	1-9	control	0	0	0	0		0	0				
+mean length 20+	0-9	near, half-site	3	2	3	2	0.667	1	0				
+mean length 20+	0-9	near, other	6	0	1	0	0.0	1	0				
+mean length 20+	0-9	far	2	1	2	1	0.5	1	1				
+mean length 20+	0-9	control	0	0	0	0		0	0				
+mean length 20+	0-9	near, half-site vs near, other (one pair per locus)								5.0	0.11	220.64	1
+mean length 20+	0-9	near, half-site vs near, other (one pair per species)								1.0	0.01	92.43	1
+mean length 20+	0-9	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 20+	0-9	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 20+	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 20+	10-30	near, other	0	0	0	0		0	0				
+mean length 20+	10-30	far	0	0	0	0		0	0				
+mean length 20+	10-30	control	0	0	0	0		0	0				
+mean length 22-36	0	near, half-site	3	2	3	2	0.667	1	0				
+mean length 22-36	0	near, other	0	0	0	0		0	0				
+mean length 22-36	0	far	2	1	2	1	0.5	1	1				
+mean length 22-36	0	control	0	0	0	0		0	0				
+mean length 22-36	0	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 22-36	0	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 22-36	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 22-36	1-3 (up to 1%)	near, other	0	0	0	0		0	0				
+mean length 22-36	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 22-36	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 22-36	1-9	near, half-site	0	0	0	0		0	0				
+mean length 22-36	1-9	near, other	0	0	0	0		0	0				
+mean length 22-36	1-9	far	0	0	0	0		0	0				
+mean length 22-36	1-9	control	0	0	0	0		0	0				
+mean length 22-36	0-9	near, half-site	3	2	3	2	0.667	1	1				
+mean length 22-36	0-9	near, other	0	0	0	0		0	0				
+mean length 22-36	0-9	far	2	1	2	1	0.5	1	0				
+mean length 22-36	0-9	control	0	0	0	0		0	0				
+mean length 22-36	0-9	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 22-36	0-9	near, half-site vs far (one pair per species)								9.0	0.1	831.85	1
+mean length 22-36	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 22-36	10-30	near, other	0	0	0	0		0	0				
+mean length 22-36	10-30	far	0	0	0	0		0	0				
+mean length 22-36	10-30	control	0	0	0	0		0	0				
+mean length 18+, any genome of the species	0	near, half-site	3	2	3	2	0.667	1	0				
+mean length 18+, any genome of the species	0	near, other	21	0	5	0	0.0	1	0				
+mean length 18+, any genome of the species	0	far	2	1	2	1	0.5	1	1				
+mean length 18+, any genome of the species	0	control	0	0	0	0		0	0				
+mean length 18+, any genome of the species	0	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18+, any genome of the species	0	near, half-site vs near, other (one pair per species)								1.0	0.01	92.43	1
+mean length 18+, any genome of the species	0	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18+, any genome of the species	0	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 18+, any genome of the species	1-3 (up to 1%)	near, half-site	0	0	0	0		0	0				
+mean length 18+, any genome of the species	1-3 (up to 1%)	near, other	6	0	2	0	0.0	1	0				
+mean length 18+, any genome of the species	1-3 (up to 1%)	far	0	0	0	0		0	0				
+mean length 18+, any genome of the species	1-3 (up to 1%)	control	0	0	0	0		0	0				
+mean length 18+, any genome of the species	1-9	near, half-site	0	0	0	0		0	0				
+mean length 18+, any genome of the species	1-9	near, other	6	0	2	0	0.0	1	0				
+mean length 18+, any genome of the species	1-9	far	0	0	0	0		0	0				
+mean length 18+, any genome of the species	1-9	control	0	0	0	0		0	0				
+mean length 18+, any genome of the species	0-9	near, half-site	3	2	3	2	0.667	1	0				
+mean length 18+, any genome of the species	0-9	near, other	27	0	5	0	0.0	1	0				
+mean length 18+, any genome of the species	0-9	far	2	1	2	1	0.5	1	1				
+mean length 18+, any genome of the species	0-9	control	0	0	0	0		0	0				
+mean length 18+, any genome of the species	0-9	near, half-site vs near, other (one pair per locus)								18.33	0.54	627.25	0.107
+mean length 18+, any genome of the species	0-9	near, half-site vs near, other (one pair per species)								1.0	0.01	92.43	1
+mean length 18+, any genome of the species	0-9	near, half-site vs far (one pair per locus)								2.0	0.05	78.25	1
+mean length 18+, any genome of the species	0-9	near, half-site vs far (one pair per species)								0.11	0.0	10.27	1
+mean length 18+, any genome of the species	10-30	near, half-site	1	0	1	0	0.0	1	0				
+mean length 18+, any genome of the species	10-30	near, other	0	0	0	0		0	0				
+mean length 18+, any genome of the species	10-30	far	0	0	0	0		0	0				
+mean length 18+, any genome of the species	10-30	control	0	0	0	0		0	0				

@@ -1,0 +1,6 @@
+place	genomes_with_a_homolog	homolog_regions	with_repeat	with_repeat_and_site	with_repeat_and_site_either_strand
+control genome	2122	48418	20	11	11
+fragment genome	242	3985	43	39	39
+gene genome, elsewhere	203	4251	28	23	23
+gene genome, other gene within 10 kb of the nuclease gene	98	133	54	36	36
+query gene itself (has the repeat and site by definition)	108	117	117	117	117

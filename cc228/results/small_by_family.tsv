@@ -1,0 +1,6 @@
+phylum	family	gene_genomes	gene_genomes_near	near_repeats	near_site	far_repeats	far_site	control_genomes	control_genomes_rep	control_repeats	control_site	fragment_genomes	fragment_repeats	fragment_site
+p__Auribacterota	f__Erginobacteraceae	1	1	1	1	0	0	8	0	0	0	0	0	0
+p__Campylobacterota	f__Arcobacteraceae	1	0	0	0	0	0	15	0	0	0	0	0	0
+p__Pseudomonadota	f__Gallionellaceae	1	1	2	2	0	0	15	2	3	0	0	0	0
+p__Pseudomonadota	f__Rhodocyclaceae	2	2	4	4	0	0	14	2	3	0	0	0	0
+p__Pseudomonadota	f__Sulfuriferulaceae	1	1	4	4	2	2	26	0	0	0	0	0	0

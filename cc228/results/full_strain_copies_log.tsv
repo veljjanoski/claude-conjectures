@@ -1,0 +1,9 @@
+what	count
+species	207
+loci followed	473
+other genomes searched	533
+locus not found in an other genome	620
+locus found in an other genome	870
+of them: repeat not an exact run of the unit	83
+of them: more than one possible place	8
+loci left out: less than 150 letters to a contig end, or N in a flank	25
