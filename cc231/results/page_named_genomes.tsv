@@ -1,0 +1,17 @@
+page_accession	gtdb_accession	species	in_replacement_beside_intact_y1	beside_remnant	beside_motif_only	beside_neither	beside_intact_y1_fixed_flanks	beside_intact_y1_indel_as_one
+GCF_032350375.1	GCF_032350375.1	s__Limnospira fusiformis	1	0	0	0	1	1
+GCF_038086985.1	GCF_038086985.1	s__Limnospira fusiformis	1	0	0	0	1	1
+GCA_028330165.1	GCF_028330165.1	s__Nodularia spumigena	1	0	0	0	1	1
+GCF_028328755.1	GCF_028328755.1	s__Nodularia spumigena	1	0	0	0	1	1
+GCA_028328865.1	GCA_028328865.1	s__Nodularia spumigena	1	0	0	0	1	1
+GCF_028330355.1	GCF_028330355.1	s__Nodularia spumigena	1	0	0	0	1	1
+GCF_028329245.1	GCF_028329245.1	s__Nodularia spumigena	0	0	0	0	1	1
+GCA_046064075.1	GCA_046064075.1	s__Sphaerospermopsis kisseleviana	1	0	0	0	1	1
+GCA_046063925.1	GCA_046063925.1	s__Sphaerospermopsis kisseleviana	1	0	0	0	1	1
+GCA_021299235.1	GCA_021299235.1	s__Pseudanabaena sp020404895	1	0	0	0	1	1
+GCA_046315335.1	GCA_046315335.1	s__Pseudanabaena sp020404895	0	0	0	0	1	0
+GCA_947457495.1	GCA_947457495.1	s__Pseudanabaena sp020404895	1	0	0	0	1	1
+GCF_013177315.1	GCF_013177315.1	s__Thermoleptolyngbya sichuanensis	1	0	0	0	1	1
+GCF_016919485.1	GCF_016919485.1	s__Thermoleptolyngbya sichuanensis	1	0	0	0	1	1
+GCF_014695615.1	GCF_014695615.1	s__Leptolyngbya_A sp014695325	1	0	0	0	1	1
+GCF_039962215.1	GCF_039962215.1	s__Leptolyngbya_A sp014695325	1	0	0	0	1	1

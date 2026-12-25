@@ -1,0 +1,39 @@
+count	value
+GUN4-type gene ends (signature + stop + GUN4 profile)	28562
+GUN4-type gene ends with a motif copy after the stop	2165
+GUN4-type gene ends with a motif copy, Y1 cut	7
+GUN4-type gene ends with a motif copy, Y1 intact	528
+GUN4-type gene ends with a motif copy, Y1 none	1508
+GUN4-type gene ends with a motif copy, Y1 remnant	122
+GUN4-type gene ends with the conserved tail	7509
+GUN4-type gene ends with the conserved tail, no Y1, no motif	5759
+GUN4-type gene ends within 1,000/2,000 letters of a contig end	5667
+GUN4-type gene ends, Y1 cut	13
+GUN4-type gene ends, Y1 intact	679
+GUN4-type gene ends, Y1 none	27630
+GUN4-type gene ends, Y1 remnant	240
+control gene ends (ends of other genes)	58338
+gene ends whose frame runs off the contig	464
+gene ends with a signature match (one per stop codon, or frame leaving the contig)	31428
+gene ends without the GUN4 profile	2402
+genomes scanned	6343
+genomes with at least one GUN4-type gene end	6061
+genomes with at least one motif copy	4909
+letters scanned	27654026528
+motif copies (at most 2 mismatches)	19295
+motif copies with 0 mismatches	1083
+motif copies with 1 mismatches	2949
+motif copies with 2 mismatches	15263
+motif copies with a Y1 profile hit within 1,500 letters	1500
+motif copies with a Y1 profile hit within 300 letters	1112
+motif copies with a reverse transcriptase hit of 20 bits or more within 10,000 letters	279
+motif copies with a reverse transcriptase hit within 10,000 letters	273
+motif copies with a reverse transcriptase hit within 2,000 letters	176
+motif copies with a reverse transcriptase hit within 5,000 letters	210
+motif copies with at most 1 mismatch	4032
+motif copies with at most 1 mismatch and a Y1 profile hit within 1,500 letters	983
+motif copies with at most 1 mismatch and a reverse transcriptase hit within 10,000 letters	40
+motif copies with at most 1 mismatch and a reverse transcriptase hit within 2,000 letters	29
+motif copies with at most 1 mismatch and a reverse transcriptase hit within 5,000 letters	35
+signature matches (six reading frames)	32017
+signature matches inside GUN4-type gene ends	29151

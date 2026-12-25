@@ -1,0 +1,25 @@
+subset	zone	duplications	pyrimidine_at_-4	pyrimidine_at_-3	pyrimidine_at_-2	pyrimidine_at_-1	pyrimidine_at_+1	pyrimidine_at_+2	pyrimidine_at_+3	pyrimidine_at_+4	background_pyrimidine_share
+all lengths, exact	gene end	33	20	20	26	18	17	24	19	15	0.516
+all lengths, exact	upstream	77	48	45	39	36	34	41	29	38	0.516
+all lengths, exact	downstream	165	80	93	87	89	85	76	83	73	0.516
+all lengths, exact	upstream or downstream	242	128	138	126	125	119	117	112	111	0.516
+3 letters or more, exact	gene end	23	14	13	21	13	12	17	15	10	0.516
+3 letters or more, exact	upstream	33	21	15	14	15	13	14	13	20	0.516
+3 letters or more, exact	downstream	74	29	35	38	36	36	33	40	24	0.516
+3 letters or more, exact	upstream or downstream	107	50	50	52	51	49	47	53	44	0.516
+6 letters or more, exact	gene end	10	4	7	9	5	5	6	6	4	0.516
+6 letters or more, exact	upstream	13	9	8	7	6	5	7	5	4	0.516
+6 letters or more, exact	downstream	36	18	17	20	21	21	17	17	15	0.516
+6 letters or more, exact	upstream or downstream	49	27	25	27	27	26	24	22	19	0.516
+all lengths, any	gene end	113	64	67	73	58	63	68	61	51	0.516
+all lengths, any	upstream	414	232	211	218	193	194	222	204	190	0.516
+all lengths, any	downstream	911	448	476	488	497	469	474	473	428	0.516
+all lengths, any	upstream or downstream	1325	680	687	706	690	663	696	677	618	0.516
+exact, beside intact Y1	gene end	7	5	5	5	5	6	5	5	2	0.516
+exact, beside intact Y1	upstream	3	0	0	0	0	0	0	0	3	0.516
+exact, beside intact Y1	downstream	10	4	7	2	5	6	2	2	3	0.516
+exact, beside intact Y1	upstream or downstream	13	4	7	2	5	6	2	2	6	0.516
+exact, no Y1 and no motif	gene end	21	13	12	17	9	9	16	12	10	0.516
+exact, no Y1 and no motif	upstream	72	46	44	38	34	33	39	27	33	0.516
+exact, no Y1 and no motif	downstream	147	69	79	81	79	75	72	74	65	0.516
+exact, no Y1 and no motif	upstream or downstream	219	115	123	119	113	108	111	101	98	0.516

@@ -1,0 +1,556 @@
+accession	gtdb_id	species	genus	family	order	n_in_species	is_rep	why
+GCF_014696265.1	RS_GCF_014696265.1	s__Aerosakkonema funiforme_A	g__Aerosakkonema	f__Aerosakkonemataceae	o__Cyanobacteriales	2	1	drawn
+GCF_014748295.1	RS_GCF_014748295.1	s__Aerosakkonema funiforme_A	g__Aerosakkonema	f__Aerosakkonemataceae	o__Cyanobacteriales	2	0	drawn
+GCA_000737945.1	GB_GCA_000737945.1	s__Atelocyanobacterium thalassa_A	g__Atelocyanobacterium	f__Microcystaceae	o__Cyanobacteriales	3	0	drawn
+GCA_049116595.1	GB_GCA_049116595.1	s__Atelocyanobacterium thalassa_A	g__Atelocyanobacterium	f__Microcystaceae	o__Cyanobacteriales	3	0	drawn
+GCF_020885515.1	RS_GCF_020885515.1	s__Atelocyanobacterium thalassa_A	g__Atelocyanobacterium	f__Microcystaceae	o__Cyanobacteriales	3	1	drawn
+GCA_002368275.1	GB_GCA_002368275.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCF_000300115.1	RS_GCF_000300115.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCF_015207145.1	RS_GCF_015207145.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCF_025677855.1	RS_GCF_025677855.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCF_025860405.1	RS_GCF_025860405.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	1	drawn
+GCF_963860465.1	RS_GCF_963860465.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCF_963889265.1	RS_GCF_963889265.1	s__Aulosira diplosiphon	g__Aulosira	f__Nostocaceae	o__Cyanobacteriales	7	0	drawn
+GCA_001913845.2	GB_GCA_001913845.2	s__CACIAM-69d sp001913845	g__CACIAM-69d	f__CACIAM-69d	o__CACIAM-69d	2	0	drawn
+GCA_041937175.2	GB_GCA_041937175.2	s__CACIAM-69d sp001913845	g__CACIAM-69d	f__CACIAM-69d	o__CACIAM-69d	2	1	drawn
+GCA_050042965.1	GB_GCA_050042965.1	s__CALGDE01 sp937894105	g__CALGDE01	f__CACIAM-69d	o__CACIAM-69d	2	0	drawn
+GCA_937894105.1	GB_GCA_937894105.1	s__CALGDE01 sp937894105	g__CALGDE01	f__CACIAM-69d	o__CACIAM-69d	2	1	drawn
+GCA_025351825.1	GB_GCA_025351825.1	s__Chamaesiphon sp025351825	g__Chamaesiphon	f__Chamaesiphonaceae	o__Cyanobacteriales	2	1	drawn
+GCA_025356495.1	GB_GCA_025356495.1	s__Chamaesiphon sp025351825	g__Chamaesiphon	f__Chamaesiphonaceae	o__Cyanobacteriales	2	0	drawn
+GCA_903913185.1	GB_GCA_903913185.1	s__Cyanobium sp903935205	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCA_903935205.1	GB_GCA_903935205.1	s__Cyanobium sp903935205	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	3	1	drawn
+GCA_903961585.1	GB_GCA_903961585.1	s__Cyanobium sp903935205	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCA_943324185.2	GB_GCA_943324185.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943325005.2	GB_GCA_943325005.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	1	drawn
+GCA_943325185.2	GB_GCA_943325185.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943326725.2	GB_GCA_943326725.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943327545.2	GB_GCA_943327545.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943328295.2	GB_GCA_943328295.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943329285.2	GB_GCA_943329285.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943330615.2	GB_GCA_943330615.2	s__Cyanobium sp943325005	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	8	0	drawn
+GCA_943369315.1	GB_GCA_943369315.1	s__Cyanobium sp943369315	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCA_943371435.1	GB_GCA_943371435.1	s__Cyanobium sp943369315	g__Cyanobium	f__Cyanobiaceae	o__PCC-6307	2	0	drawn
+GCF_014697545.1	RS_GCF_014697545.1	s__FACHB-1407 sp014697545	g__FACHB-1407	f__Elainellaceae	o__Elainellales	2	1	drawn
+GCF_963890435.1	RS_GCF_963890435.1	s__FACHB-1407 sp014697545	g__FACHB-1407	f__Elainellaceae	o__Elainellales	2	0	drawn
+GCA_014323895.1	GB_GCA_014323895.1	s__Hormoscilla sp014324065	g__Hormoscilla	f__Desertifilaceae	o__Cyanobacteriales	3	0	replacement called
+GCA_014324025.1	GB_GCA_014324025.1	s__Hormoscilla sp014324065	g__Hormoscilla	f__Desertifilaceae	o__Cyanobacteriales	3	0	replacement called
+GCA_014324065.1	GB_GCA_014324065.1	s__Hormoscilla sp014324065	g__Hormoscilla	f__Desertifilaceae	o__Cyanobacteriales	3	1	replacement called
+GCA_025351345.1	GB_GCA_025351345.1	s__JAAFJU01 sp025351345	g__JAAFJU01	f__Leptolyngbyaceae	o__Leptolyngbyales	2	1	replacement called
+GCA_043762465.1	GB_GCA_043762465.1	s__JAAFJU01 sp025351345	g__JAAFJU01	f__Leptolyngbyaceae	o__Leptolyngbyales	2	0	replacement called
+GCA_012031265.1	GB_GCA_012031265.1	s__JAAUTY01 sp012031265	g__JAAUTY01	f__Spirulinaceae	o__Cyanobacteriales	2	1	drawn
+GCA_012034065.1	GB_GCA_012034065.1	s__JAAUTY01 sp012031265	g__JAAUTY01	f__Spirulinaceae	o__Cyanobacteriales	2	0	drawn
+GCA_041164445.1	GB_GCA_041164445.1	s__JBEAPM01 sp041164445	g__JBEAPM01	f__Prochlorotrichaceae	o__Prochlorotrichales	2	1	replacement called
+GCA_049451075.1	GB_GCA_049451075.1	s__JBEAPM01 sp041164445	g__JBEAPM01	f__Prochlorotrichaceae	o__Prochlorotrichales	2	0	replacement called
+GCF_015206995.1	RS_GCF_015206995.1	s__Komarekiella sp015206995	g__Komarekiella	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCF_963890585.1	RS_GCF_963890585.1	s__Komarekiella sp015206995	g__Komarekiella	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCA_014695325.1	GB_GCA_014695325.1	s__Leptolyngbya_A sp014695325	g__Leptolyngbya_A	f__Elainellaceae	o__Elainellales	4	1	replacement called
+GCF_014695615.1	RS_GCF_014695615.1	s__Leptolyngbya_A sp014695325	g__Leptolyngbya_A	f__Elainellaceae	o__Elainellales	4	0	replacement called
+GCF_039962215.1	RS_GCF_039962215.1	s__Leptolyngbya_A sp014695325	g__Leptolyngbya_A	f__Elainellaceae	o__Elainellales	4	0	replacement called
+GCF_039962475.1	RS_GCF_039962475.1	s__Leptolyngbya_A sp014695325	g__Leptolyngbya_A	f__Elainellaceae	o__Elainellales	4	0	replacement called
+GCA_000307915.1	GB_GCA_000307915.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_000974245.1	GB_GCA_000974245.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_003060805.1	GB_GCA_003060805.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_003268325.1	GB_GCA_003268325.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_028368055.1	GB_GCA_028368055.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_037023215.1	GB_GCA_037023215.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_040505585.1	GB_GCA_040505585.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_040505625.1	GB_GCA_040505625.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_042083005.1	GB_GCA_042083005.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_000173555.1	RS_GCF_000173555.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_000973065.1	RS_GCF_000973065.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_012516315.1	RS_GCF_012516315.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	1	replacement called
+GCF_014250495.1	RS_GCF_014250495.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_014489865.2	RS_GCF_014489865.2	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_025200965.1	RS_GCF_025200965.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349105.1	RS_GCF_032349105.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349125.1	RS_GCF_032349125.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349175.1	RS_GCF_032349175.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349335.1	RS_GCF_032349335.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349365.1	RS_GCF_032349365.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349385.1	RS_GCF_032349385.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349395.1	RS_GCF_032349395.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349445.1	RS_GCF_032349445.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349535.1	RS_GCF_032349535.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349615.1	RS_GCF_032349615.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349635.1	RS_GCF_032349635.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349665.1	RS_GCF_032349665.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349705.1	RS_GCF_032349705.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349795.1	RS_GCF_032349795.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349855.1	RS_GCF_032349855.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349865.1	RS_GCF_032349865.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349905.1	RS_GCF_032349905.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032349925.1	RS_GCF_032349925.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350055.1	RS_GCF_032350055.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350105.1	RS_GCF_032350105.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350135.1	RS_GCF_032350135.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350155.1	RS_GCF_032350155.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350165.1	RS_GCF_032350165.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350255.1	RS_GCF_032350255.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350315.1	RS_GCF_032350315.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350335.1	RS_GCF_032350335.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_032350375.1	RS_GCF_032350375.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_034191835.1	RS_GCF_034191835.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_038086985.1	RS_GCF_038086985.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_041060585.1	RS_GCF_041060585.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCF_051859755.1	RS_GCF_051859755.1	s__Limnospira fusiformis	g__Limnospira	f__Microcoleaceae	o__Cyanobacteriales	46	0	replacement called
+GCA_014695175.1	GB_GCA_014695175.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_014695525.1	GB_GCA_014695525.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_014695925.1	GB_GCA_014695925.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036701875.1	GB_GCA_036701875.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036701905.1	GB_GCA_036701905.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036701945.1	GB_GCA_036701945.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036705325.1	GB_GCA_036705325.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036705345.1	GB_GCA_036705345.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036705365.1	GB_GCA_036705365.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_036705385.1	GB_GCA_036705385.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_040003895.1	GB_GCA_040003895.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_040003925.1	GB_GCA_040003925.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_040003975.1	GB_GCA_040003975.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_040003995.1	GB_GCA_040003995.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	0	drawn
+GCA_040004055.1	GB_GCA_040004055.1	s__Microcoleus sp014695175	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	15	1	drawn
+GCA_026786085.1	GB_GCA_026786085.1	s__Microcoleus sp026786085	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	2	1	drawn
+GCA_949127745.1	GB_GCA_949127745.1	s__Microcoleus sp026786085	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	2	0	drawn
+GCA_036704595.1	GB_GCA_036704595.1	s__Microcoleus sp036704615	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	2	0	drawn
+GCA_036704615.1	GB_GCA_036704615.1	s__Microcoleus sp036704615	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	2	1	drawn
+GCA_036700205.1	GB_GCA_036700205.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036700255.1	GB_GCA_036700255.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036700285.1	GB_GCA_036700285.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036700305.1	GB_GCA_036700305.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036700325.1	GB_GCA_036700325.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036700545.1	GB_GCA_036700545.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701475.1	GB_GCA_036701475.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701815.1	GB_GCA_036701815.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701895.1	GB_GCA_036701895.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701935.1	GB_GCA_036701935.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701975.1	GB_GCA_036701975.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036701995.1	GB_GCA_036701995.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702015.1	GB_GCA_036702015.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702025.1	GB_GCA_036702025.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702055.1	GB_GCA_036702055.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702075.1	GB_GCA_036702075.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702095.1	GB_GCA_036702095.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702315.1	GB_GCA_036702315.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702335.1	GB_GCA_036702335.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702375.1	GB_GCA_036702375.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702395.1	GB_GCA_036702395.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702595.1	GB_GCA_036702595.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702745.1	GB_GCA_036702745.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036702765.1	GB_GCA_036702765.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036704515.1	GB_GCA_036704515.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036704535.1	GB_GCA_036704535.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705205.1	GB_GCA_036705205.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705225.1	GB_GCA_036705225.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705245.1	GB_GCA_036705245.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705265.1	GB_GCA_036705265.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705285.1	GB_GCA_036705285.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705465.1	GB_GCA_036705465.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705505.1	GB_GCA_036705505.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705515.1	GB_GCA_036705515.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705565.1	GB_GCA_036705565.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	1	replacement called
+GCA_036705595.1	GB_GCA_036705595.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705605.1	GB_GCA_036705605.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705615.1	GB_GCA_036705615.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705655.1	GB_GCA_036705655.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705675.1	GB_GCA_036705675.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_036705775.1	GB_GCA_036705775.1	s__Microcoleus sp036705565	g__Microcoleus	f__Microcoleaceae	o__Cyanobacteriales	41	0	replacement called
+GCA_007095605.1	GB_GCA_007095605.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_007095615.1	GB_GCA_007095615.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_007096625.1	GB_GCA_007096625.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_020246375.1	GB_GCA_020246375.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_020246525.1	GB_GCA_020246525.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_027530665.1	GB_GCA_027530665.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_046338835.1	GB_GCA_046338835.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047339975.1	GB_GCA_047339975.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340355.1	GB_GCA_047340355.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340365.1	GB_GCA_047340365.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340505.1	GB_GCA_047340505.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340555.1	GB_GCA_047340555.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340625.1	GB_GCA_047340625.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340675.1	GB_GCA_047340675.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_047340715.1	GB_GCA_047340715.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_048564725.1	GB_GCA_048564725.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_947458225.1	GB_GCA_947458225.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_947459345.1	GB_GCA_947459345.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_947463405.1	GB_GCA_947463405.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_947463925.1	GB_GCA_947463925.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_000981785.2	RS_GCF_000981785.2	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	1	replacement called
+GCF_001704955.2	RS_GCF_001704955.2	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_003112475.1	RS_GCF_003112475.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_008579445.1	RS_GCF_008579445.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_009811815.1	RS_GCF_009811815.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_009811855.1	RS_GCF_009811855.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_009811875.1	RS_GCF_009811875.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020245485.1	RS_GCF_020245485.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020245525.1	RS_GCF_020245525.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020245585.1	RS_GCF_020245585.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020246265.1	RS_GCF_020246265.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020246405.1	RS_GCF_020246405.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020246665.1	RS_GCF_020246665.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_020246705.1	RS_GCF_020246705.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_021300285.1	RS_GCF_021300285.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_030065375.1	RS_GCF_030065375.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_046306435.1	RS_GCF_046306435.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_046306615.1	RS_GCF_046306615.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_046306735.1	RS_GCF_046306735.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_046306815.1	RS_GCF_046306815.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_046309415.1	RS_GCF_046309415.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCF_963885665.1	RS_GCF_963885665.1	s__Microcystis aeruginosa_C	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	42	0	replacement called
+GCA_001706385.1	GB_GCA_001706385.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_002282945.1	GB_GCA_002282945.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_002933835.1	GB_GCA_002933835.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_003388675.1	GB_GCA_003388675.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_003390815.1	GB_GCA_003390815.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095685.1	GB_GCA_007095685.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095695.1	GB_GCA_007095695.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095745.1	GB_GCA_007095745.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095755.1	GB_GCA_007095755.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095805.1	GB_GCA_007095805.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095855.1	GB_GCA_007095855.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007095885.1	GB_GCA_007095885.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096765.1	GB_GCA_007096765.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096775.1	GB_GCA_007096775.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096785.1	GB_GCA_007096785.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096805.1	GB_GCA_007096805.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096815.1	GB_GCA_007096815.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096865.1	GB_GCA_007096865.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096895.1	GB_GCA_007096895.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_007096905.1	GB_GCA_007096905.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_009996025.1	GB_GCA_009996025.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_027530955.1	GB_GCA_027530955.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_027531155.1	GB_GCA_027531155.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_027532315.1	GB_GCA_027532315.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_027532765.1	GB_GCA_027532765.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_032117675.1	GB_GCA_032117675.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_044349395.1	GB_GCA_044349395.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_044349405.1	GB_GCA_044349405.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561915.1	GB_GCA_947561915.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561925.1	GB_GCA_947561925.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561935.1	GB_GCA_947561935.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561945.1	GB_GCA_947561945.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561955.1	GB_GCA_947561955.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCA_947561965.1	GB_GCA_947561965.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000307995.1	RS_GCF_000307995.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000312205.1	RS_GCF_000312205.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000312245.1	RS_GCF_000312245.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000330925.1	RS_GCF_000330925.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000332585.1	RS_GCF_000332585.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_000599945.1	RS_GCF_000599945.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_001725075.1	RS_GCF_001725075.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_001885655.1	RS_GCF_001885655.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_002095975.1	RS_GCF_002095975.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_002897275.1	RS_GCF_002897275.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_002897315.1	RS_GCF_002897315.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_003730145.1	RS_GCF_003730145.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_004305995.1	RS_GCF_004305995.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_007095705.1	RS_GCF_007095705.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_008257445.1	RS_GCF_008257445.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_010196425.1	RS_GCF_010196425.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_014698335.1	RS_GCF_014698335.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_015207115.1	RS_GCF_015207115.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_015207885.1	RS_GCF_015207885.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_015207925.1	RS_GCF_015207925.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020245265.1	RS_GCF_020245265.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020245305.1	RS_GCF_020245305.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020245625.1	RS_GCF_020245625.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020245755.1	RS_GCF_020245755.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020245865.1	RS_GCF_020245865.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_020246065.1	RS_GCF_020246065.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_021172085.1	RS_GCF_021172085.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_027531725.1	RS_GCF_027531725.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_027532015.1	RS_GCF_027532015.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_028328845.1	RS_GCF_028328845.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_028329095.1	RS_GCF_028329095.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_028330705.1	RS_GCF_028330705.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_028330745.1	RS_GCF_028330745.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_028331215.1	RS_GCF_028331215.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_030553035.1	RS_GCF_030553035.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_031754835.1	RS_GCF_031754835.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_032701645.1	RS_GCF_032701645.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_041506625.1	RS_GCF_041506625.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_046315995.1	RS_GCF_046315995.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_046316335.1	RS_GCF_046316335.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_046316385.1	RS_GCF_046316385.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_046318935.1	RS_GCF_046318935.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_046343395.1	RS_GCF_046343395.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_048564745.1	RS_GCF_048564745.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_048593405.1	RS_GCF_048593405.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_048820285.1	RS_GCF_048820285.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_050500235.1	RS_GCF_050500235.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	0	replacement called
+GCF_050500245.1	RS_GCF_050500245.1	s__Microcystis ichthyoblabe_A	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	82	1	replacement called
+GCF_000297435.1	RS_GCF_000297435.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	1	drawn
+GCF_003019735.1	RS_GCF_003019735.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCF_003206625.1	RS_GCF_003206625.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCF_008579225.1	RS_GCF_008579225.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCF_008579565.1	RS_GCF_008579565.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCF_008579685.1	RS_GCF_008579685.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCF_041928595.1	RS_GCF_041928595.1	s__Microcystis sp000297435	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	7	0	drawn
+GCA_007095895.1	GB_GCA_007095895.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_007095915.1	GB_GCA_007095915.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_007095925.1	GB_GCA_007095925.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_007095935.1	GB_GCA_007095935.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_007095965.1	GB_GCA_007095965.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_007096015.1	GB_GCA_007096015.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995625.1	GB_GCA_009995625.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995635.1	GB_GCA_009995635.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995645.1	GB_GCA_009995645.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995685.1	GB_GCA_009995685.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995725.1	GB_GCA_009995725.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995735.1	GB_GCA_009995735.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995785.1	GB_GCA_009995785.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995825.1	GB_GCA_009995825.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995855.1	GB_GCA_009995855.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995885.1	GB_GCA_009995885.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995895.1	GB_GCA_009995895.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009995995.1	GB_GCA_009995995.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996095.1	GB_GCA_009996095.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996145.1	GB_GCA_009996145.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996195.1	GB_GCA_009996195.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996205.1	GB_GCA_009996205.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996235.1	GB_GCA_009996235.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996255.1	GB_GCA_009996255.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996285.1	GB_GCA_009996285.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996305.1	GB_GCA_009996305.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996315.1	GB_GCA_009996315.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996325.1	GB_GCA_009996325.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996365.1	GB_GCA_009996365.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996385.1	GB_GCA_009996385.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996405.1	GB_GCA_009996405.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996415.1	GB_GCA_009996415.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996445.1	GB_GCA_009996445.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996525.1	GB_GCA_009996525.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_009996535.1	GB_GCA_009996535.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_020246005.1	GB_GCA_020246005.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_020246825.1	GB_GCA_020246825.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_020246885.1	GB_GCA_020246885.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_025599495.1	GB_GCA_025599495.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_041175965.1	GB_GCA_041175965.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_002282935.1	RS_GCF_002282935.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	1	replacement called
+GCF_007095505.1	RS_GCF_007095505.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245405.1	RS_GCF_020245405.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245465.1	RS_GCF_020245465.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245505.1	RS_GCF_020245505.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245545.1	RS_GCF_020245545.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245635.1	RS_GCF_020245635.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245685.1	RS_GCF_020245685.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245705.1	RS_GCF_020245705.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245725.1	RS_GCF_020245725.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245745.1	RS_GCF_020245745.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245885.1	RS_GCF_020245885.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020245965.1	RS_GCF_020245965.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246085.1	RS_GCF_020246085.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246285.1	RS_GCF_020246285.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246325.1	RS_GCF_020246325.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246345.1	RS_GCF_020246345.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246485.1	RS_GCF_020246485.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246505.1	RS_GCF_020246505.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246545.1	RS_GCF_020246545.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246585.1	RS_GCF_020246585.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246615.1	RS_GCF_020246615.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246725.1	RS_GCF_020246725.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246785.1	RS_GCF_020246785.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246805.1	RS_GCF_020246805.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246865.1	RS_GCF_020246865.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246925.1	RS_GCF_020246925.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246945.1	RS_GCF_020246945.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246965.1	RS_GCF_020246965.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020246985.1	RS_GCF_020246985.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCF_020247025.1	RS_GCF_020247025.1	s__Microcystis sp002282935	g__Microcystis	f__Microcystaceae	o__Cyanobacteriales	71	0	replacement called
+GCA_963736215.1	GB_GCA_963736215.1	s__NIES-981 sp014280235	g__NIES-981	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCF_014280235.1	RS_GCF_014280235.1	s__NIES-981 sp014280235	g__NIES-981	f__Cyanobiaceae	o__PCC-6307	3	1	drawn
+GCF_015207535.1	RS_GCF_015207535.1	s__NIES-981 sp014280235	g__NIES-981	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCA_030054215.1	GB_GCA_030054215.1	s__NIES-981 sp945901765	g__NIES-981	f__Cyanobiaceae	o__PCC-6307	2	0	drawn
+GCA_945901765.1	GB_GCA_945901765.1	s__NIES-981 sp945901765	g__NIES-981	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCA_049646445.1	GB_GCA_049646445.1	s__Nodosilinea sp049646445	g__Nodosilinea	f__Phormidesmidaceae	o__Phormidesmidales	3	1	drawn
+GCA_049672065.1	GB_GCA_049672065.1	s__Nodosilinea sp049646445	g__Nodosilinea	f__Phormidesmidaceae	o__Phormidesmidales	3	0	drawn
+GCA_049682875.1	GB_GCA_049682875.1	s__Nodosilinea sp049646445	g__Nodosilinea	f__Phormidesmidaceae	o__Phormidesmidales	3	0	drawn
+GCA_028328865.1	GB_GCA_028328865.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCA_937919595.1	GB_GCA_937919595.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_000169135.1	RS_GCF_000169135.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_000340565.2	RS_GCF_000340565.2	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	1	replacement called
+GCF_001623485.1	RS_GCF_001623485.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_003054475.1	RS_GCF_003054475.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028328755.1	RS_GCF_028328755.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028328925.1	RS_GCF_028328925.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028328945.1	RS_GCF_028328945.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028328995.1	RS_GCF_028328995.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028329245.1	RS_GCF_028329245.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028329345.1	RS_GCF_028329345.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028329435.1	RS_GCF_028329435.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028329555.1	RS_GCF_028329555.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028329845.1	RS_GCF_028329845.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330005.1	RS_GCF_028330005.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330055.1	RS_GCF_028330055.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330165.1	RS_GCF_028330165.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330355.1	RS_GCF_028330355.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330665.1	RS_GCF_028330665.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330775.1	RS_GCF_028330775.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028330885.1	RS_GCF_028330885.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_028331325.1	RS_GCF_028331325.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_034931245.1	RS_GCF_034931245.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_034931385.1	RS_GCF_034931385.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_034931445.1	RS_GCF_034931445.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_034931485.1	RS_GCF_034931485.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_963860245.1	RS_GCF_963860245.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_963869325.1	RS_GCF_963869325.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_963879015.1	RS_GCF_963879015.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_963903195.1	RS_GCF_963903195.1	s__Nodularia spumigena	g__Nodularia	f__Nostocaceae	o__Cyanobacteriales	31	0	replacement called
+GCF_000020025.1	RS_GCF_000020025.1	s__Nostoc punctiforme	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCF_037619055.1	RS_GCF_037619055.1	s__Nostoc punctiforme	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCF_034530675.2	RS_GCF_034530675.2	s__Nostoc sp034530675	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCF_034530715.2	RS_GCF_034530715.2	s__Nostoc sp034530675	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCF_034531305.2	RS_GCF_034531305.2	s__Nostoc sp036916855	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCF_036916855.1	RS_GCF_036916855.1	s__Nostoc sp036916855	g__Nostoc	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCA_020829595.1	GB_GCA_020829595.1	s__Nostoc_B sp020829595	g__Nostoc_B	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCA_963894275.1	GB_GCA_963894275.1	s__Nostoc_B sp020829595	g__Nostoc_B	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCF_003838195.1	RS_GCF_003838195.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	1	drawn
+GCF_003838225.1	RS_GCF_003838225.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672295.1	RS_GCF_010672295.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672305.1	RS_GCF_010672305.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672505.1	RS_GCF_010672505.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672625.1	RS_GCF_010672625.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672685.1	RS_GCF_010672685.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672695.1	RS_GCF_010672695.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010672745.1	RS_GCF_010672745.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010692625.1	RS_GCF_010692625.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_010692685.1	RS_GCF_010692685.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_963881015.1	RS_GCF_963881015.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCF_963881825.1	RS_GCF_963881825.1	s__Okeania hirsuta	g__Okeania	f__Microcoleaceae	o__Cyanobacteriales	13	0	drawn
+GCA_913057985.1	GB_GCA_913057985.1	s__Parasynechococcus sp913057985	g__Parasynechococcus	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCF_014280115.1	RS_GCF_014280115.1	s__Parasynechococcus sp913057985	g__Parasynechococcus	f__Cyanobiaceae	o__PCC-6307	2	0	drawn
+GCA_038259415.1	GB_GCA_038259415.1	s__Phormidesmis sp002286735	g__Phormidesmis	f__Phormidesmidaceae	o__Phormidesmidales	3	0	drawn
+GCA_051003535.1	GB_GCA_051003535.1	s__Phormidesmis sp002286735	g__Phormidesmis	f__Phormidesmidaceae	o__Phormidesmidales	3	0	drawn
+GCF_002286735.1	RS_GCF_002286735.1	s__Phormidesmis sp002286735	g__Phormidesmis	f__Phormidesmidaceae	o__Phormidesmidales	3	1	drawn
+GCA_003279045.1	GB_GCA_003279045.1	s__Prochlorococcus_A sp003281165	g__Prochlorococcus_A	f__Cyanobiaceae	o__PCC-6307	2	0	drawn
+GCA_003281165.1	GB_GCA_003281165.1	s__Prochlorococcus_A sp003281165	g__Prochlorococcus_A	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCA_020403765.1	GB_GCA_020403765.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403805.1	GB_GCA_020403805.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403835.1	GB_GCA_020403835.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403885.1	GB_GCA_020403885.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403895.1	GB_GCA_020403895.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403925.1	GB_GCA_020403925.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403945.1	GB_GCA_020403945.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403965.1	GB_GCA_020403965.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403985.1	GB_GCA_020403985.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020403995.1	GB_GCA_020403995.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020404025.1	GB_GCA_020404025.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020404045.1	GB_GCA_020404045.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020404065.1	GB_GCA_020404065.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020404085.1	GB_GCA_020404085.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_020404895.1	GB_GCA_020404895.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	1	replacement called
+GCA_021299235.1	GB_GCA_021299235.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046297015.1	GB_GCA_046297015.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046297155.1	GB_GCA_046297155.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046297175.1	GB_GCA_046297175.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046300955.1	GB_GCA_046300955.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046302595.1	GB_GCA_046302595.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046302935.1	GB_GCA_046302935.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046302995.1	GB_GCA_046302995.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046303415.1	GB_GCA_046303415.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046304455.1	GB_GCA_046304455.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046304835.1	GB_GCA_046304835.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046315335.1	GB_GCA_046315335.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046315495.1	GB_GCA_046315495.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046316995.1	GB_GCA_046316995.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046317395.1	GB_GCA_046317395.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046318055.1	GB_GCA_046318055.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046336095.1	GB_GCA_046336095.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046337055.1	GB_GCA_046337055.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046337195.1	GB_GCA_046337195.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046337455.1	GB_GCA_046337455.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046338145.1	GB_GCA_046338145.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046338365.1	GB_GCA_046338365.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046338595.1	GB_GCA_046338595.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046338895.1	GB_GCA_046338895.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046339735.1	GB_GCA_046339735.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046339955.1	GB_GCA_046339955.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046340315.1	GB_GCA_046340315.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046342955.1	GB_GCA_046342955.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046343175.1	GB_GCA_046343175.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046344355.1	GB_GCA_046344355.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046344515.1	GB_GCA_046344515.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_046346135.1	GB_GCA_046346135.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_049240465.1	GB_GCA_049240465.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_943370065.1	GB_GCA_943370065.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_947457495.1	GB_GCA_947457495.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_947463895.1	GB_GCA_947463895.1	s__Pseudanabaena sp020404895	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	51	0	replacement called
+GCA_037129985.1	GB_GCA_037129985.1	s__Pseudanabaena sp037129985	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	2	1	drawn
+GCA_049316965.1	GB_GCA_049316965.1	s__Pseudanabaena sp037129985	g__Pseudanabaena	f__Pseudanabaenaceae	o__Pseudanabaenales	2	0	drawn
+GCA_937944435.1	GB_GCA_937944435.1	s__RCC1774 sp937951315	g__RCC1774	f__Thermosynechococcaceae	o__Thermosynechococcales	2	0	drawn
+GCA_937951315.1	GB_GCA_937951315.1	s__RCC1774 sp937951315	g__RCC1774	f__Thermosynechococcaceae	o__Thermosynechococcales	2	1	drawn
+GCA_002171075.2	GB_GCA_002171075.2	s__RCC307 sp002470305	g__RCC307	f__Cyanobiaceae	o__PCC-6307	5	0	drawn
+GCA_002470305.1	GB_GCA_002470305.1	s__RCC307 sp002470305	g__RCC307	f__Cyanobiaceae	o__PCC-6307	5	0	drawn
+GCA_003331225.1	GB_GCA_003331225.1	s__RCC307 sp002470305	g__RCC307	f__Cyanobiaceae	o__PCC-6307	5	0	drawn
+GCA_913049535.1	GB_GCA_913049535.1	s__RCC307 sp002470305	g__RCC307	f__Cyanobiaceae	o__PCC-6307	5	1	drawn
+GCA_965659205.1	GB_GCA_965659205.1	s__RCC307 sp002470305	g__RCC307	f__Cyanobiaceae	o__PCC-6307	5	0	drawn
+GCA_049673405.1	GB_GCA_049673405.1	s__Rivularia sp964395005	g__Rivularia	f__Nostocaceae	o__Cyanobacteriales	2	0	drawn
+GCA_964395005.1	GB_GCA_964395005.1	s__Rivularia sp964395005	g__Rivularia	f__Nostocaceae	o__Cyanobacteriales	2	1	drawn
+GCA_002368075.1	GB_GCA_002368075.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	1	replacement called
+GCA_035282085.1	GB_GCA_035282085.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_044347685.1	GB_GCA_044347685.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063585.1	GB_GCA_046063585.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063625.1	GB_GCA_046063625.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063655.1	GB_GCA_046063655.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063745.1	GB_GCA_046063745.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063925.1	GB_GCA_046063925.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046063975.1	GB_GCA_046063975.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046064025.1	GB_GCA_046064025.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046064075.1	GB_GCA_046064075.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046064165.1	GB_GCA_046064165.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046064175.1	GB_GCA_046064175.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046064225.1	GB_GCA_046064225.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_046712065.1	GB_GCA_046712065.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_005402885.1	RS_GCF_005402885.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_014299995.1	RS_GCF_014299995.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_014696195.1	RS_GCF_014696195.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_014696235.1	RS_GCF_014696235.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_015207835.1	RS_GCF_015207835.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCF_028329225.1	RS_GCF_028329225.1	s__Sphaerospermopsis kisseleviana	g__Sphaerospermopsis	f__Nostocaceae	o__Cyanobacteriales	21	0	replacement called
+GCA_016778355.1	GB_GCA_016778355.1	s__Synechococcus_C sp014279795	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCA_016778375.1	GB_GCA_016778375.1	s__Synechococcus_C sp014279795	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	3	0	drawn
+GCF_014279795.1	RS_GCF_014279795.1	s__Synechococcus_C sp014279795	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	3	1	drawn
+GCA_009937125.1	GB_GCA_009937125.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_022600035.1	GB_GCA_022600035.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_049657185.1	GB_GCA_049657185.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_905480275.1	GB_GCA_905480275.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_913061455.1	GB_GCA_913061455.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_937876805.1	GB_GCA_937876805.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_963991345.1	GB_GCA_963991345.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_963999875.1	GB_GCA_963999875.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCA_965659585.1	GB_GCA_965659585.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCF_014279555.1	RS_GCF_014279555.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	0	drawn
+GCF_014279835.1	RS_GCF_014279835.1	s__Synechococcus_C sp014279835	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	11	1	drawn
+GCA_030756895.1	GB_GCA_030756895.1	s__Synechococcus_C sp030756895	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCA_949372705.1	GB_GCA_949372705.1	s__Synechococcus_C sp030756895	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	2	0	drawn
+GCA_047284715.1	GB_GCA_047284715.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047284815.1	GB_GCA_047284815.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047284845.1	GB_GCA_047284845.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047284925.1	GB_GCA_047284925.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047284935.1	GB_GCA_047284935.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047285175.1	GB_GCA_047285175.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047285535.1	GB_GCA_047285535.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	1	drawn
+GCA_047285565.1	GB_GCA_047285565.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047285745.1	GB_GCA_047285745.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047285845.1	GB_GCA_047285845.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047286045.1	GB_GCA_047286045.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047286105.1	GB_GCA_047286105.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCA_047286125.1	GB_GCA_047286125.1	s__Synechococcus_C sp047285535	g__Synechococcus_C	f__Cyanobiaceae	o__PCC-6307	13	0	drawn
+GCF_013177315.1	RS_GCF_013177315.1	s__Thermoleptolyngbya sichuanensis	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	5	1	replacement called
+GCF_015295965.1	RS_GCF_015295965.1	s__Thermoleptolyngbya sichuanensis	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	5	0	replacement called
+GCF_016919485.1	RS_GCF_016919485.1	s__Thermoleptolyngbya sichuanensis	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	5	0	replacement called
+GCF_029579715.1	RS_GCF_029579715.1	s__Thermoleptolyngbya sichuanensis	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	5	0	replacement called
+GCF_032705245.1	RS_GCF_032705245.1	s__Thermoleptolyngbya sichuanensis	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	5	0	replacement called
+GCA_046719175.1	GB_GCA_046719175.1	s__Thermoleptolyngbya sp046719575	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	3	0	drawn
+GCA_046719355.1	GB_GCA_046719355.1	s__Thermoleptolyngbya sp046719575	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	3	0	drawn
+GCA_046719575.1	GB_GCA_046719575.1	s__Thermoleptolyngbya sp046719575	g__Thermoleptolyngbya	f__Elainellaceae	o__Elainellales	3	1	drawn
+GCA_003696925.1	GB_GCA_003696925.1	s__Thermosynechococcus sp000505665	g__Thermosynechococcus	f__Thermosynechococcaceae	o__Thermosynechococcales	4	0	drawn
+GCF_000505665.1	RS_GCF_000505665.1	s__Thermosynechococcus sp000505665	g__Thermosynechococcus	f__Thermosynechococcaceae	o__Thermosynechococcales	4	1	drawn
+GCF_014466085.1	RS_GCF_014466085.1	s__Thermosynechococcus sp000505665	g__Thermosynechococcus	f__Thermosynechococcaceae	o__Thermosynechococcales	4	0	drawn
+GCF_015296045.1	RS_GCF_015296045.1	s__Thermosynechococcus sp000505665	g__Thermosynechococcus	f__Thermosynechococcaceae	o__Thermosynechococcales	4	0	drawn
+GCA_030064815.1	GB_GCA_030064815.1	s__Trichodesmium sp010672385	g__Trichodesmium	f__Microcoleaceae	o__Cyanobacteriales	2	0	drawn
+GCF_010672385.1	RS_GCF_010672385.1	s__Trichodesmium sp010672385	g__Trichodesmium	f__Microcoleaceae	o__Cyanobacteriales	2	1	drawn
+GCF_001597745.1	RS_GCF_001597745.1	s__Trichormus sp001597745	g__Trichormus	f__Nostocaceae	o__Cyanobacteriales	4	1	drawn
+GCF_001597855.1	RS_GCF_001597855.1	s__Trichormus sp001597745	g__Trichormus	f__Nostocaceae	o__Cyanobacteriales	4	0	drawn
+GCF_963870035.1	RS_GCF_963870035.1	s__Trichormus sp001597745	g__Trichormus	f__Nostocaceae	o__Cyanobacteriales	4	0	drawn
+GCF_963870205.1	RS_GCF_963870205.1	s__Trichormus sp001597745	g__Trichormus	f__Nostocaceae	o__Cyanobacteriales	4	0	drawn
+GCA_016882415.1	GB_GCA_016882415.1	s__Vulcanococcus sp016882415	g__Vulcanococcus	f__Cyanobiaceae	o__PCC-6307	2	1	drawn
+GCA_046082685.1	GB_GCA_046082685.1	s__Vulcanococcus sp016882415	g__Vulcanococcus	f__Cyanobiaceae	o__PCC-6307	2	0	drawn

@@ -1,0 +1,6 @@
+species	y1_class	hap_a	hap_b	locus_pairs	genome_a	contig_a	sig_pos_a	strand_a	genome_b	contig_b	sig_pos_b	strand_b	signature_a	signature_b	y1_a	y1_b	motif_a	motif_b	tail_a	tail_b	isolate_a	isolate_b	letters_a	letters_b	edit_distance	local_score	left_flank_diff	right_flank_diff	inverted_score	inversion_like	start_after_signature	end_before_stop_codon_end	fixed_flanks_ok	contig_end	second_copy
+s__Microcoleus sp004293365	none	30	38	1	GCA_004293335.1	RDYH01000121.1	31148	+	GCA_004293835.1	RDZA01000042.1	13659	+			none	none	0	0	0	0	0	0	20	20	15	4	0	0	4	0	219	4	1	0	0
+s__Thermostichus sp000013225	none	113	188	2	GCF_047461815.1	NZ_JANSHW010000552.1	5221	-	GCF_047462035.1	NZ_JANSIK010000012.1	12732	-			none	none	0	0	0	0	1	1	54	54	16	24	2	1	7	0	46	143	1	0	0
+s__Thermosynechococcus sp008386235	none	84	100	1	GCF_031460975.1	NZ_JAVKVB010000017.1	17816	+	GCF_031583255.1	NZ_CP134169.1	2461421	+			none	none	0	0	0	0	1	1	76	150	85	21	1	1	7	0	236	-69	1	0	0
+s__Thermosynechococcus sp008386235	none	100	118	3	GCF_031583255.1	NZ_CP134169.1	2461421	+	GCF_031583395.1	NZ_CP134175.1	2469725	+			none	none	0	0	0	0	1	1	149	74	86	21	2	0	7	0	237	-143	0	0	0
+s__Thermosynechococcus sp008386235	none	100	134	1	GCF_031583255.1	NZ_CP134169.1	2461421	+	GCF_031583515.1	NZ_CP134181.1	2459630	+			none	none	0	0	0	0	1	1	150	75	86	21	1	1	7	0	236	-143	1	0	0

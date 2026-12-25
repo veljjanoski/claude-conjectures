@@ -1,0 +1,397 @@
+variant	y1_class	species	locus_pairs	replacement_locus_pairs
+main	intact	s__JAAFJU01 sp025351345	1	1
+main	intact	s__JBEAPM01 sp041164445	1	1
+main	intact	s__Leptolyngbya_A sp014695325	1	1
+main	intact	s__Limnospira fusiformis	3	1
+main	intact	s__Microcystis aeruginosa_C	68	11
+main	intact	s__Nodularia spumigena	100	42
+main	intact	s__Pseudanabaena sp020404895	16	8
+main	intact	s__Sphaerospermopsis kisseleviana	66	19
+main	intact	s__Thermoleptolyngbya sichuanensis	1	1
+main	none	s__Hormoscilla sp014324065	6	1
+main	none	s__Microcoleus sp036705565	1261	2
+main	none	s__Microcystis ichthyoblabe_A	1516	1
+main	none	s__Microcystis sp002282935	2835	23
+main	none	s__Pseudanabaena sp020404895	2905	301
+main	none+tail	s__Microcoleus sp036705565	285	2
+main	none+tail	s__Pseudanabaena sp020404895	465	301
+min 20 letters	intact	s__JAAFJU01 sp025351345	1	1
+min 20 letters	intact	s__JBEAPM01 sp041164445	1	1
+min 20 letters	intact	s__Leptolyngbya_A sp014695325	1	1
+min 20 letters	intact	s__Limnospira fusiformis	3	1
+min 20 letters	intact	s__Microcystis aeruginosa_C	68	11
+min 20 letters	intact	s__Nodularia spumigena	100	38
+min 20 letters	intact	s__Pseudanabaena sp020404895	16	8
+min 20 letters	intact	s__Sphaerospermopsis kisseleviana	66	19
+min 20 letters	intact	s__Thermoleptolyngbya sichuanensis	1	1
+min 20 letters	none	s__Microcoleus sp036705565	1261	2
+min 20 letters	none	s__Microcystis sp002282935	2835	23
+min 20 letters	none	s__Pseudanabaena sp020404895	2905	301
+min 20 letters	none+tail	s__Microcoleus sp036705565	285	2
+min 20 letters	none+tail	s__Pseudanabaena sp020404895	465	301
+min 30 letters	intact	s__Leptolyngbya_A sp014695325	1	1
+min 30 letters	intact	s__Limnospira fusiformis	3	1
+min 30 letters	intact	s__Microcystis aeruginosa_C	68	11
+min 30 letters	intact	s__Nodularia spumigena	86	6
+min 30 letters	intact	s__Pseudanabaena sp020404895	16	8
+min 30 letters	intact	s__Sphaerospermopsis kisseleviana	66	12
+min 30 letters	intact	s__Thermoleptolyngbya sichuanensis	1	1
+min 30 letters	none	s__Microcoleus sp036705565	1261	2
+min 30 letters	none	s__Pseudanabaena sp020404895	2905	280
+min 30 letters	none+tail	s__Microcoleus sp036705565	285	2
+min 30 letters	none+tail	s__Pseudanabaena sp020404895	465	280
+unrelated: local score under 0.35 of length	intact	s__JAAFJU01 sp025351345	1	1
+unrelated: local score under 0.35 of length	intact	s__JBEAPM01 sp041164445	1	1
+unrelated: local score under 0.35 of length	intact	s__Leptolyngbya_A sp014695325	1	1
+unrelated: local score under 0.35 of length	intact	s__Limnospira fusiformis	3	1
+unrelated: local score under 0.35 of length	intact	s__Microcystis aeruginosa_C	68	11
+unrelated: local score under 0.35 of length	intact	s__Nodularia spumigena	94	32
+unrelated: local score under 0.35 of length	intact	s__Pseudanabaena sp020404895	16	8
+unrelated: local score under 0.35 of length	intact	s__Sphaerospermopsis kisseleviana	66	19
+unrelated: local score under 0.35 of length	none	s__Microcoleus sp036705565	1261	2
+unrelated: local score under 0.35 of length	none	s__Microcystis ichthyoblabe_A	1516	1
+unrelated: local score under 0.35 of length	none	s__Pseudanabaena sp020404895	2905	205
+unrelated: local score under 0.35 of length	none+tail	s__Microcoleus sp036705565	285	2
+unrelated: local score under 0.35 of length	none+tail	s__Pseudanabaena sp020404895	465	205
+unrelated: local score under 0.65 of length	intact	s__JAAFJU01 sp025351345	1	1
+unrelated: local score under 0.65 of length	intact	s__JBEAPM01 sp041164445	1	1
+unrelated: local score under 0.65 of length	intact	s__Leptolyngbya_A sp014695325	1	1
+unrelated: local score under 0.65 of length	intact	s__Limnospira fusiformis	3	1
+unrelated: local score under 0.65 of length	intact	s__Microcystis aeruginosa_C	68	11
+unrelated: local score under 0.65 of length	intact	s__Nodularia spumigena	100	42
+unrelated: local score under 0.65 of length	intact	s__Pseudanabaena sp020404895	16	8
+unrelated: local score under 0.65 of length	intact	s__Sphaerospermopsis kisseleviana	66	19
+unrelated: local score under 0.65 of length	intact	s__Thermoleptolyngbya sichuanensis	1	1
+unrelated: local score under 0.65 of length	none	s__Hormoscilla sp014324065	6	1
+unrelated: local score under 0.65 of length	none	s__Microcoleus sp036705565	1261	4
+unrelated: local score under 0.65 of length	none	s__Microcystis ichthyoblabe_A	1516	1
+unrelated: local score under 0.65 of length	none	s__Microcystis sp002282935	2835	23
+unrelated: local score under 0.65 of length	none	s__Pseudanabaena sp020404895	2905	309
+unrelated: local score under 0.65 of length	none+tail	s__Microcoleus sp036705565	285	2
+unrelated: local score under 0.65 of length	none+tail	s__Pseudanabaena sp020404895	465	309
+flanks of 300 letters	intact	s__JAAFJU01 sp025351345	1	1
+flanks of 300 letters	intact	s__JBEAPM01 sp041164445	1	1
+flanks of 300 letters	intact	s__Leptolyngbya_A sp014695325	1	1
+flanks of 300 letters	intact	s__Limnospira fusiformis	4	2
+flanks of 300 letters	intact	s__Limnospira platensis	23	1
+flanks of 300 letters	intact	s__Microcystis aeruginosa_C	68	11
+flanks of 300 letters	intact	s__Nodularia spumigena	185	59
+flanks of 300 letters	intact	s__Pseudanabaena sp020404895	28	13
+flanks of 300 letters	intact	s__Raphidiopsis raciborskii	14	1
+flanks of 300 letters	intact	s__Sphaerospermopsis kisseleviana	67	19
+flanks of 300 letters	intact	s__Thermoleptolyngbya sichuanensis	1	1
+flanks of 300 letters	intact	s__Trichodesmium erythraeum	5	2
+flanks of 300 letters	motif	s__CAWCAG01 sp963793425	1	1
+flanks of 300 letters	motif	s__Raphidiopsis brookii	31	1
+flanks of 300 letters	none	s__Dolichospermum flosaquae	687	8
+flanks of 300 letters	none	s__Hormoscilla sp014324065	9	2
+flanks of 300 letters	none	s__Microcoleus sp036705565	1382	9
+flanks of 300 letters	none	s__Microcystis aeruginosa_C	2651	1
+flanks of 300 letters	none	s__Microcystis ichthyoblabe_A	3114	93
+flanks of 300 letters	none	s__Microcystis sp002282935	4565	48
+flanks of 300 letters	none	s__Pseudanabaena sp020404895	3989	301
+flanks of 300 letters	none+tail	s__Dolichospermum flosaquae	142	8
+flanks of 300 letters	none+tail	s__Microcoleus sp036705565	306	9
+flanks of 300 letters	none+tail	s__Microcystis aeruginosa_C	666	1
+flanks of 300 letters	none+tail	s__Microcystis sp002282935	708	25
+flanks of 300 letters	none+tail	s__Pseudanabaena sp020404895	465	301
+flanks with no difference	intact	s__JAAFJU01 sp025351345	1	1
+flanks with no difference	intact	s__JBEAPM01 sp041164445	1	1
+flanks with no difference	intact	s__Nodularia spumigena	70	16
+flanks with no difference	intact	s__Pseudanabaena sp020404895	8	2
+flanks with no difference	intact	s__Sphaerospermopsis kisseleviana	66	19
+flanks with no difference	none	s__Pseudanabaena sp020404895	2261	50
+flanks with no difference	none+tail	s__Pseudanabaena sp020404895	197	50
+flanks with up to 5 differences	intact	s__JAAFJU01 sp025351345	1	1
+flanks with up to 5 differences	intact	s__JBEAPM01 sp041164445	1	1
+flanks with up to 5 differences	intact	s__Leptolyngbya_A sp014695325	1	1
+flanks with up to 5 differences	intact	s__Limnospira fusiformis	4	2
+flanks with up to 5 differences	intact	s__Microcystis aeruginosa_C	68	11
+flanks with up to 5 differences	intact	s__Nodularia spumigena	114	53
+flanks with up to 5 differences	intact	s__Pseudanabaena sp020404895	16	13
+flanks with up to 5 differences	intact	s__Sphaerospermopsis kisseleviana	67	52
+flanks with up to 5 differences	intact	s__Thermoleptolyngbya sichuanensis	1	1
+flanks with up to 5 differences	intact	s__Trichodesmium erythraeum	4	1
+flanks with up to 5 differences	none	s__Hormoscilla sp014324065	8	2
+flanks with up to 5 differences	none	s__Microcoleus sp036705565	1347	2
+flanks with up to 5 differences	none	s__Microcystis aeruginosa_C	2675	1
+flanks with up to 5 differences	none	s__Microcystis ichthyoblabe_A	2368	21
+flanks with up to 5 differences	none	s__Microcystis sp002282935	3756	118
+flanks with up to 5 differences	none	s__Pseudanabaena sp020404895	3042	357
+flanks with up to 5 differences	none+tail	s__Microcoleus sp036705565	285	2
+flanks with up to 5 differences	none+tail	s__Microcystis aeruginosa_C	645	1
+flanks with up to 5 differences	none+tail	s__Pseudanabaena sp020404895	496	357
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Capilliphycus robustus	1	1
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__JAAFJU01 sp025351345	1	1
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__JBEAPM01 sp041164445	1	1
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Leptolyngbya_A sp014695325	1	1
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Limnospira fusiformis	3	3
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Microcystis aeruginosa_C	68	11
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Nodularia spumigena	86	41
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Pseudanabaena sp014696925	45	16
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Pseudanabaena sp020404895	16	13
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Sphaerospermopsis kisseleviana	66	51
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Thermoleptolyngbya sichuanensis	1	1
+flanks fixed at signature and stop codon (not beside the stretch)	intact	s__Umezakia ovalisporum	46	7
+flanks fixed at signature and stop codon (not beside the stretch)	none	s__Microcoleus sp036705565	1261	2
+flanks fixed at signature and stop codon (not beside the stretch)	none	s__Microcystis ichthyoblabe_A	1516	3
+flanks fixed at signature and stop codon (not beside the stretch)	none	s__Microcystis panniformis	5690	24
+flanks fixed at signature and stop codon (not beside the stretch)	none	s__Pseudanabaena sp020404895	2905	347
+flanks fixed at signature and stop codon (not beside the stretch)	none+tail	s__Microcoleus sp036705565	285	2
+flanks fixed at signature and stop codon (not beside the stretch)	none+tail	s__Pseudanabaena sp020404895	465	347
+both flank rules at once	intact	s__JAAFJU01 sp025351345	1	1
+both flank rules at once	intact	s__JBEAPM01 sp041164445	1	1
+both flank rules at once	intact	s__Leptolyngbya_A sp014695325	1	1
+both flank rules at once	intact	s__Limnospira fusiformis	3	1
+both flank rules at once	intact	s__Microcystis aeruginosa_C	68	11
+both flank rules at once	intact	s__Nodularia spumigena	86	28
+both flank rules at once	intact	s__Pseudanabaena sp020404895	16	8
+both flank rules at once	intact	s__Sphaerospermopsis kisseleviana	66	19
+both flank rules at once	intact	s__Thermoleptolyngbya sichuanensis	1	1
+both flank rules at once	none	s__Microcoleus sp036705565	1261	2
+both flank rules at once	none	s__Microcystis ichthyoblabe_A	1516	1
+both flank rules at once	none	s__Pseudanabaena sp020404895	2905	301
+both flank rules at once	none+tail	s__Microcoleus sp036705565	285	2
+both flank rules at once	none+tail	s__Pseudanabaena sp020404895	465	301
+an inserted or deleted run counts as one difference	intact	s__JAAFJU01 sp025351345	1	1
+an inserted or deleted run counts as one difference	intact	s__JBEAPM01 sp041164445	1	1
+an inserted or deleted run counts as one difference	intact	s__Leptolyngbya_A sp014695325	1	1
+an inserted or deleted run counts as one difference	intact	s__Limnospira fusiformis	3	1
+an inserted or deleted run counts as one difference	intact	s__Microcystis aeruginosa_C	68	11
+an inserted or deleted run counts as one difference	intact	s__Nodularia spumigena	100	48
+an inserted or deleted run counts as one difference	intact	s__Pseudanabaena sp014696925	45	16
+an inserted or deleted run counts as one difference	intact	s__Pseudanabaena sp020404895	16	8
+an inserted or deleted run counts as one difference	intact	s__Sphaerospermopsis kisseleviana	66	19
+an inserted or deleted run counts as one difference	intact	s__Thermoleptolyngbya sichuanensis	1	1
+an inserted or deleted run counts as one difference	intact	s__Umezakia ovalisporum	47	1
+an inserted or deleted run counts as one difference	none	s__Hormoscilla sp014324065	6	1
+an inserted or deleted run counts as one difference	none	s__Microcoleus sp036705565	1261	2
+an inserted or deleted run counts as one difference	none	s__Microcystis ichthyoblabe_A	1618	1
+an inserted or deleted run counts as one difference	none	s__Microcystis sp002282935	2883	23
+an inserted or deleted run counts as one difference	none	s__Pseudanabaena sp020404895	2932	314
+an inserted or deleted run counts as one difference	none+tail	s__Microcoleus sp036705565	285	2
+an inserted or deleted run counts as one difference	none+tail	s__Pseudanabaena sp020404895	465	314
+Y1 profile cover at least 80	intact	s__JAAFJU01 sp025351345	1	1
+Y1 profile cover at least 80	intact	s__JBEAPM01 sp041164445	1	1
+Y1 profile cover at least 80	intact	s__Leptolyngbya_A sp014695325	1	1
+Y1 profile cover at least 80	intact	s__Limnospira fusiformis	3	1
+Y1 profile cover at least 80	intact	s__Microcystis aeruginosa_C	68	11
+Y1 profile cover at least 80	intact	s__Nodularia spumigena	100	42
+Y1 profile cover at least 80	intact	s__Pseudanabaena sp020404895	16	8
+Y1 profile cover at least 80	intact	s__Sphaerospermopsis kisseleviana	66	19
+Y1 profile cover at least 80	intact	s__Thermoleptolyngbya sichuanensis	1	1
+Y1 profile cover at least 80	none	s__Hormoscilla sp014324065	6	1
+Y1 profile cover at least 80	none	s__Microcoleus sp036705565	1261	2
+Y1 profile cover at least 80	none	s__Microcystis ichthyoblabe_A	1516	1
+Y1 profile cover at least 80	none	s__Microcystis sp002282935	2835	23
+Y1 profile cover at least 80	none	s__Pseudanabaena sp020404895	2905	301
+Y1 profile cover at least 80	none+tail	s__Microcoleus sp036705565	285	2
+Y1 profile cover at least 80	none+tail	s__Pseudanabaena sp020404895	465	301
+Y1 profile cover at least 110	intact	s__JAAFJU01 sp025351345	1	1
+Y1 profile cover at least 110	intact	s__JBEAPM01 sp041164445	1	1
+Y1 profile cover at least 110	intact	s__Leptolyngbya_A sp014695325	1	1
+Y1 profile cover at least 110	intact	s__Limnospira fusiformis	3	1
+Y1 profile cover at least 110	intact	s__Microcystis aeruginosa_C	68	11
+Y1 profile cover at least 110	intact	s__Nodularia spumigena	100	42
+Y1 profile cover at least 110	intact	s__Pseudanabaena sp020404895	16	8
+Y1 profile cover at least 110	intact	s__Sphaerospermopsis kisseleviana	66	19
+Y1 profile cover at least 110	intact	s__Thermoleptolyngbya sichuanensis	1	1
+Y1 profile cover at least 110	none	s__Hormoscilla sp014324065	6	1
+Y1 profile cover at least 110	none	s__Microcoleus sp036705565	1261	2
+Y1 profile cover at least 110	none	s__Microcystis ichthyoblabe_A	1516	1
+Y1 profile cover at least 110	none	s__Microcystis sp002282935	2835	23
+Y1 profile cover at least 110	none	s__Pseudanabaena sp020404895	2905	301
+Y1 profile cover at least 110	none+tail	s__Microcoleus sp036705565	285	2
+Y1 profile cover at least 110	none+tail	s__Pseudanabaena sp020404895	465	301
+Y1 within 300 letters	intact	s__JAAFJU01 sp025351345	1	1
+Y1 within 300 letters	intact	s__JBEAPM01 sp041164445	1	1
+Y1 within 300 letters	intact	s__Leptolyngbya_A sp014695325	1	1
+Y1 within 300 letters	intact	s__Limnospira fusiformis	3	1
+Y1 within 300 letters	intact	s__Microcystis aeruginosa_C	68	11
+Y1 within 300 letters	intact	s__Nodularia spumigena	100	42
+Y1 within 300 letters	intact	s__Pseudanabaena sp020404895	16	8
+Y1 within 300 letters	intact	s__Sphaerospermopsis kisseleviana	66	19
+Y1 within 300 letters	intact	s__Thermoleptolyngbya sichuanensis	1	1
+Y1 within 300 letters	none	s__Hormoscilla sp014324065	6	1
+Y1 within 300 letters	none	s__Microcoleus sp036705565	1261	2
+Y1 within 300 letters	none	s__Microcystis ichthyoblabe_A	1516	1
+Y1 within 300 letters	none	s__Microcystis sp002282935	2835	23
+Y1 within 300 letters	none	s__Pseudanabaena sp020404895	2905	301
+Y1 within 300 letters	none+tail	s__Microcoleus sp036705565	285	2
+Y1 within 300 letters	none+tail	s__Pseudanabaena sp020404895	465	301
+Y1 within 1000 letters	intact	s__JAAFJU01 sp025351345	1	1
+Y1 within 1000 letters	intact	s__JBEAPM01 sp041164445	1	1
+Y1 within 1000 letters	intact	s__Leptolyngbya_A sp014695325	1	1
+Y1 within 1000 letters	intact	s__Limnospira fusiformis	3	1
+Y1 within 1000 letters	intact	s__Microcystis aeruginosa_C	68	11
+Y1 within 1000 letters	intact	s__Nodularia spumigena	100	42
+Y1 within 1000 letters	intact	s__Pseudanabaena sp020404895	16	8
+Y1 within 1000 letters	intact	s__Sphaerospermopsis kisseleviana	66	19
+Y1 within 1000 letters	intact	s__Thermoleptolyngbya sichuanensis	1	1
+Y1 within 1000 letters	none	s__Hormoscilla sp014324065	6	1
+Y1 within 1000 letters	none	s__Microcoleus sp036705565	1261	2
+Y1 within 1000 letters	none	s__Microcystis ichthyoblabe_A	1516	1
+Y1 within 1000 letters	none	s__Microcystis sp002282935	2835	23
+Y1 within 1000 letters	none	s__Pseudanabaena sp020404895	2905	301
+Y1 within 1000 letters	none+tail	s__Microcoleus sp036705565	285	2
+Y1 within 1000 letters	none+tail	s__Pseudanabaena sp020404895	465	301
+Y1 cut by contig end counted as intact	intact	s__JAAFJU01 sp025351345	1	1
+Y1 cut by contig end counted as intact	intact	s__JBEAPM01 sp041164445	1	1
+Y1 cut by contig end counted as intact	intact	s__Leptolyngbya_A sp014695325	1	1
+Y1 cut by contig end counted as intact	intact	s__Limnospira fusiformis	3	1
+Y1 cut by contig end counted as intact	intact	s__Microcystis aeruginosa_C	68	11
+Y1 cut by contig end counted as intact	intact	s__Nodularia spumigena	100	42
+Y1 cut by contig end counted as intact	intact	s__Pseudanabaena sp020404895	16	8
+Y1 cut by contig end counted as intact	intact	s__Sphaerospermopsis kisseleviana	66	19
+Y1 cut by contig end counted as intact	intact	s__Thermoleptolyngbya sichuanensis	1	1
+Y1 cut by contig end counted as intact	none	s__Hormoscilla sp014324065	6	1
+Y1 cut by contig end counted as intact	none	s__Microcoleus sp036705565	1261	2
+Y1 cut by contig end counted as intact	none	s__Microcystis ichthyoblabe_A	1516	1
+Y1 cut by contig end counted as intact	none	s__Microcystis sp002282935	2835	23
+Y1 cut by contig end counted as intact	none	s__Pseudanabaena sp020404895	2905	301
+Y1 cut by contig end counted as intact	none+tail	s__Microcoleus sp036705565	285	2
+Y1 cut by contig end counted as intact	none+tail	s__Pseudanabaena sp020404895	465	301
+remnant from 10 bits	intact	s__JAAFJU01 sp025351345	1	1
+remnant from 10 bits	intact	s__JBEAPM01 sp041164445	1	1
+remnant from 10 bits	intact	s__Leptolyngbya_A sp014695325	1	1
+remnant from 10 bits	intact	s__Limnospira fusiformis	3	1
+remnant from 10 bits	intact	s__Microcystis aeruginosa_C	68	11
+remnant from 10 bits	intact	s__Nodularia spumigena	100	42
+remnant from 10 bits	intact	s__Pseudanabaena sp020404895	16	8
+remnant from 10 bits	intact	s__Sphaerospermopsis kisseleviana	66	19
+remnant from 10 bits	intact	s__Thermoleptolyngbya sichuanensis	1	1
+remnant from 10 bits	none	s__Hormoscilla sp014324065	6	1
+remnant from 10 bits	none	s__Microcoleus sp036705565	1261	2
+remnant from 10 bits	none	s__Microcystis ichthyoblabe_A	1516	1
+remnant from 10 bits	none	s__Microcystis sp002282935	2835	23
+remnant from 10 bits	none	s__Pseudanabaena sp020404895	2905	301
+remnant from 10 bits	none+tail	s__Microcoleus sp036705565	285	2
+remnant from 10 bits	none+tail	s__Pseudanabaena sp020404895	465	301
+both loci in the same Y1 state	intact	s__JAAFJU01 sp025351345	1	1
+both loci in the same Y1 state	intact	s__JBEAPM01 sp041164445	1	1
+both loci in the same Y1 state	intact	s__Leptolyngbya_A sp014695325	1	1
+both loci in the same Y1 state	intact	s__Limnospira fusiformis	3	1
+both loci in the same Y1 state	intact	s__Microcystis aeruginosa_C	68	11
+both loci in the same Y1 state	intact	s__Nodularia spumigena	100	42
+both loci in the same Y1 state	intact	s__Pseudanabaena sp020404895	16	8
+both loci in the same Y1 state	intact	s__Sphaerospermopsis kisseleviana	66	19
+both loci in the same Y1 state	intact	s__Thermoleptolyngbya sichuanensis	1	1
+both loci in the same Y1 state	none	s__Hormoscilla sp014324065	6	1
+both loci in the same Y1 state	none	s__Microcoleus sp036705565	1261	2
+both loci in the same Y1 state	none	s__Microcystis ichthyoblabe_A	1516	1
+both loci in the same Y1 state	none	s__Microcystis sp002282935	2835	23
+both loci in the same Y1 state	none	s__Pseudanabaena sp020404895	2905	301
+both loci in the same Y1 state	none+tail	s__Microcoleus sp036705565	285	2
+both loci in the same Y1 state	none+tail	s__Pseudanabaena sp020404895	465	301
+motif with at most 1 mismatch	intact	s__JAAFJU01 sp025351345	1	1
+motif with at most 1 mismatch	intact	s__JBEAPM01 sp041164445	1	1
+motif with at most 1 mismatch	intact	s__Leptolyngbya_A sp014695325	1	1
+motif with at most 1 mismatch	intact	s__Limnospira fusiformis	3	1
+motif with at most 1 mismatch	intact	s__Microcystis aeruginosa_C	68	11
+motif with at most 1 mismatch	intact	s__Nodularia spumigena	100	42
+motif with at most 1 mismatch	intact	s__Pseudanabaena sp020404895	16	8
+motif with at most 1 mismatch	intact	s__Sphaerospermopsis kisseleviana	66	19
+motif with at most 1 mismatch	intact	s__Thermoleptolyngbya sichuanensis	1	1
+motif with at most 1 mismatch	none	s__Hormoscilla sp014324065	6	1
+motif with at most 1 mismatch	none	s__Microcoleus sp036705565	1261	2
+motif with at most 1 mismatch	none	s__Microcystis ichthyoblabe_A	1575	1
+motif with at most 1 mismatch	none	s__Microcystis sp002282935	2875	23
+motif with at most 1 mismatch	none	s__Pseudanabaena sp020404895	2905	301
+motif with at most 1 mismatch	none+tail	s__Microcoleus sp036705565	285	2
+motif with at most 1 mismatch	none+tail	s__Pseudanabaena sp020404895	465	301
+signature alone, no GUN4 profile	intact	s__JAAFJU01 sp025351345	1	1
+signature alone, no GUN4 profile	intact	s__JBEAPM01 sp041164445	1	1
+signature alone, no GUN4 profile	intact	s__Leptolyngbya_A sp014695325	1	1
+signature alone, no GUN4 profile	intact	s__Limnospira fusiformis	3	1
+signature alone, no GUN4 profile	intact	s__Microcystis aeruginosa_C	68	11
+signature alone, no GUN4 profile	intact	s__Nodularia spumigena	100	42
+signature alone, no GUN4 profile	intact	s__Pseudanabaena sp020404895	16	8
+signature alone, no GUN4 profile	intact	s__Sphaerospermopsis kisseleviana	66	19
+signature alone, no GUN4 profile	intact	s__Thermoleptolyngbya sichuanensis	1	1
+signature alone, no GUN4 profile	none	s__Hormoscilla sp014324065	6	1
+signature alone, no GUN4 profile	none	s__Microcoleus sp036705565	1261	2
+signature alone, no GUN4 profile	none	s__Microcystis ichthyoblabe_A	1517	1
+signature alone, no GUN4 profile	none	s__Microcystis sp002282935	2835	23
+signature alone, no GUN4 profile	none	s__Pseudanabaena sp020404895	3028	301
+signature alone, no GUN4 profile	none+tail	s__Microcoleus sp036705565	285	2
+signature alone, no GUN4 profile	none+tail	s__Pseudanabaena sp020404895	465	301
+no locus within 1,000/2,000 letters of a contig end	intact	s__JAAFJU01 sp025351345	1	1
+no locus within 1,000/2,000 letters of a contig end	intact	s__JBEAPM01 sp041164445	1	1
+no locus within 1,000/2,000 letters of a contig end	intact	s__Leptolyngbya_A sp014695325	1	1
+no locus within 1,000/2,000 letters of a contig end	intact	s__Limnospira fusiformis	1	1
+no locus within 1,000/2,000 letters of a contig end	intact	s__Nodularia spumigena	87	38
+no locus within 1,000/2,000 letters of a contig end	intact	s__Sphaerospermopsis kisseleviana	55	12
+no locus within 1,000/2,000 letters of a contig end	intact	s__Thermoleptolyngbya sichuanensis	1	1
+no locus within 1,000/2,000 letters of a contig end	none	s__Hormoscilla sp014324065	6	1
+no locus within 1,000/2,000 letters of a contig end	none	s__Microcoleus sp036705565	1208	2
+no locus within 1,000/2,000 letters of a contig end	none	s__Microcystis ichthyoblabe_A	1289	1
+no locus within 1,000/2,000 letters of a contig end	none	s__Microcystis sp002282935	2228	22
+no locus within 1,000/2,000 letters of a contig end	none	s__Pseudanabaena sp020404895	1773	146
+no locus within 1,000/2,000 letters of a contig end	none+tail	s__Microcoleus sp036705565	285	2
+no locus within 1,000/2,000 letters of a contig end	none+tail	s__Pseudanabaena sp020404895	253	146
+no locus with a similar second copy in its own genome	intact	s__JAAFJU01 sp025351345	1	1
+no locus with a similar second copy in its own genome	intact	s__JBEAPM01 sp041164445	1	1
+no locus with a similar second copy in its own genome	intact	s__Leptolyngbya_A sp014695325	1	1
+no locus with a similar second copy in its own genome	intact	s__Limnospira fusiformis	3	1
+no locus with a similar second copy in its own genome	intact	s__Microcystis aeruginosa_C	68	11
+no locus with a similar second copy in its own genome	intact	s__Nodularia spumigena	100	42
+no locus with a similar second copy in its own genome	intact	s__Pseudanabaena sp020404895	16	8
+no locus with a similar second copy in its own genome	intact	s__Sphaerospermopsis kisseleviana	66	19
+no locus with a similar second copy in its own genome	intact	s__Thermoleptolyngbya sichuanensis	1	1
+no locus with a similar second copy in its own genome	none	s__Hormoscilla sp014324065	6	1
+no locus with a similar second copy in its own genome	none	s__Microcoleus sp036705565	1261	2
+no locus with a similar second copy in its own genome	none	s__Microcystis ichthyoblabe_A	1516	1
+no locus with a similar second copy in its own genome	none	s__Microcystis sp002282935	2833	23
+no locus with a similar second copy in its own genome	none	s__Pseudanabaena sp020404895	2905	301
+no locus with a similar second copy in its own genome	none+tail	s__Microcoleus sp036705565	285	2
+no locus with a similar second copy in its own genome	none+tail	s__Pseudanabaena sp020404895	465	301
+each species in one class only, the most complete	intact	s__JAAFJU01 sp025351345	1	1
+each species in one class only, the most complete	intact	s__JBEAPM01 sp041164445	1	1
+each species in one class only, the most complete	intact	s__Leptolyngbya_A sp014695325	1	1
+each species in one class only, the most complete	intact	s__Limnospira fusiformis	3	1
+each species in one class only, the most complete	intact	s__Microcystis aeruginosa_C	68	11
+each species in one class only, the most complete	intact	s__Nodularia spumigena	100	42
+each species in one class only, the most complete	intact	s__Pseudanabaena sp020404895	16	8
+each species in one class only, the most complete	intact	s__Sphaerospermopsis kisseleviana	66	19
+each species in one class only, the most complete	intact	s__Thermoleptolyngbya sichuanensis	1	1
+each species in one class only, the most complete	none	s__Hormoscilla sp014324065	6	1
+species needs two different haplotypes	intact	s__JAAFJU01 sp025351345	1	1
+species needs two different haplotypes	intact	s__JBEAPM01 sp041164445	1	1
+species needs two different haplotypes	intact	s__Leptolyngbya_A sp014695325	1	1
+species needs two different haplotypes	intact	s__Limnospira fusiformis	3	1
+species needs two different haplotypes	intact	s__Microcystis aeruginosa_C	11	11
+species needs two different haplotypes	intact	s__Nodularia spumigena	55	42
+species needs two different haplotypes	intact	s__Pseudanabaena sp020404895	13	8
+species needs two different haplotypes	intact	s__Sphaerospermopsis kisseleviana	51	19
+species needs two different haplotypes	intact	s__Thermoleptolyngbya sichuanensis	1	1
+species needs two different haplotypes	none	s__Hormoscilla sp014324065	6	1
+species needs two different haplotypes	none	s__Microcoleus sp036705565	349	2
+species needs two different haplotypes	none	s__Microcystis ichthyoblabe_A	705	1
+species needs two different haplotypes	none	s__Microcystis sp002282935	893	23
+species needs two different haplotypes	none	s__Pseudanabaena sp020404895	1822	301
+species needs two different haplotypes	none+tail	s__Microcoleus sp036705565	94	2
+species needs two different haplotypes	none+tail	s__Pseudanabaena sp020404895	372	301
+no genome from a metagenome or single cell	intact	s__Leptolyngbya_A sp014695325	1	1
+no genome from a metagenome or single cell	intact	s__Nodularia spumigena	100	42
+no genome from a metagenome or single cell	intact	s__Thermoleptolyngbya sichuanensis	1	1
+no genome from a metagenome or single cell	none	s__Microcoleus sp036705565	1261	2
+no genome from a metagenome or single cell	none	s__Microcystis ichthyoblabe_A	446	1
+no genome from a metagenome or single cell	none+tail	s__Microcoleus sp036705565	285	2
+stretches that look like an inversion not counted	intact	s__JAAFJU01 sp025351345	1	1
+stretches that look like an inversion not counted	intact	s__JBEAPM01 sp041164445	1	1
+stretches that look like an inversion not counted	intact	s__Leptolyngbya_A sp014695325	1	1
+stretches that look like an inversion not counted	intact	s__Limnospira fusiformis	3	1
+stretches that look like an inversion not counted	intact	s__Microcystis aeruginosa_C	68	11
+stretches that look like an inversion not counted	intact	s__Nodularia spumigena	100	42
+stretches that look like an inversion not counted	intact	s__Pseudanabaena sp020404895	16	8
+stretches that look like an inversion not counted	intact	s__Sphaerospermopsis kisseleviana	66	19
+stretches that look like an inversion not counted	intact	s__Thermoleptolyngbya sichuanensis	1	1
+stretches that look like an inversion not counted	none	s__Microcoleus sp036705565	1261	2
+stretches that look like an inversion not counted	none	s__Microcystis ichthyoblabe_A	1516	1
+stretches that look like an inversion not counted	none	s__Microcystis sp002282935	2835	23
+stretches that look like an inversion not counted	none	s__Pseudanabaena sp020404895	2905	301
+stretches that look like an inversion not counted	none+tail	s__Microcoleus sp036705565	285	2
+stretches that look like an inversion not counted	none+tail	s__Pseudanabaena sp020404895	465	301
+ends of other genes (base rate)	none	s__Microcoleus sp004293365	337	1
+ends of other genes (base rate)	none	s__Thermostichus sp000013225	128	2
+ends of other genes (base rate)	none	s__Thermosynechococcus sp008386235	988	5

@@ -1,0 +1,33 @@
+edit	windows	comparable	replacement	share_called
+replace 12 letters by 12 random	400	400	220	0.550
+replace 12 letters by 12 to 24 random	400	400	216	0.540
+replace 15 letters by 15 random	400	400	390	0.975
+replace 15 letters by 15 to 30 random	400	400	389	0.973
+replace 20 letters by 20 random	400	400	398	0.995
+replace 20 letters by 20 to 40 random	400	400	400	1.000
+replace 30 letters by 30 random	398	398	398	1.000
+replace 30 letters by 30 to 60 random	398	398	398	1.000
+replace 50 letters by 50 random	394	394	394	1.000
+replace 50 letters by 50 to 100 random	394	394	393	0.997
+replace 100 letters by 100 random	385	385	385	1.000
+replace 100 letters by 100 to 200 random	385	385	385	1.000
+replace 50 + 2 changes in each flank	394	394	394	1.000
+replace 50 + 3 changes in the left flank	394	128	0	0.000
+replace 50, sequence cut 300 letters after the stretch	394	0	0	0.000
+run of 50 N	394	394	0	0.000
+inversion of 50 letters	394	394	388	0.985
+50 letters with 20% changed	394	394	8	0.020
+50 letters with 30% changed	394	394	73	0.185
+50 letters with 40% changed	394	394	212	0.538
+1% single-letter changes over the gene end	400	400	0	0.000
+5% single-letter changes over the gene end	400	400	0	0.000
+insertion of 12 random letters	400	400	0	0.000
+deletion of 12 letters	400	400	0	0.000
+tandem duplication of 12 letters	400	400	0	0.000
+insertion of 30 random letters	398	398	0	0.000
+deletion of 30 letters	398	398	0	0.000
+tandem duplication of 30 letters	398	398	0	0.000
+insertion of 100 random letters	385	385	0	0.000
+deletion of 100 letters	385	385	0	0.000
+tandem duplication of 100 letters	385	385	0	0.000
+homopolymer one letter longer	400	400	0	0.000

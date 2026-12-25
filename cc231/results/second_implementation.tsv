@@ -1,0 +1,42 @@
+table	comparison	count
+loci	in both	4780
+loci	only in the main scripts	0
+loci	only in the second program	0
+loci	same y1_state	4780
+loci	different y1_state	0
+loci	same motif	4780
+loci	different motif	0
+loci	same tail	4780
+loci	different tail	0
+loci	same strand	4780
+loci	different strand	0
+loci	same sig_to_stop	4780
+loci	different sig_to_stop	0
+pairs	in both	17472
+pairs	only in the main scripts	22
+pairs	only in the second program	3
+pairs	same class	17472
+pairs	different class	0
+pairs	same replacement	17472
+pairs	different replacement	0
+pairs	replacement in both	413
+species	intact: with a comparable pair, main scripts	14
+species	intact: with a comparable pair, second program	14
+species	intact: with a replacement, main scripts	9
+species	intact: with a replacement, second program	9
+species	cut: with a comparable pair, main scripts	0
+species	cut: with a comparable pair, second program	0
+species	cut: with a replacement, main scripts	0
+species	cut: with a replacement, second program	0
+species	remnant: with a comparable pair, main scripts	2
+species	remnant: with a comparable pair, second program	2
+species	remnant: with a replacement, main scripts	0
+species	remnant: with a replacement, second program	0
+species	motif: with a comparable pair, main scripts	9
+species	motif: with a comparable pair, second program	9
+species	motif: with a replacement, main scripts	0
+species	motif: with a replacement, second program	0
+species	none: with a comparable pair, main scripts	36
+species	none: with a comparable pair, second program	36
+species	none: with a replacement, main scripts	5
+species	none: with a replacement, second program	5

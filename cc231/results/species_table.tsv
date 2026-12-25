@@ -1,0 +1,163 @@
+variant	y1_class	species	species_with_replacement	locus_pairs	replacement_locus_pairs	haplotype_pairs	replacement_haplotype_pairs	fisher_two_sided_vs_intact	fisher_one_sided_vs_intact
+main	intact	51	9	1113	85	60	20		
+main	cut	1	0	1	0	0	0	1	0.827
+main	remnant	15	0	229	0	31	0	0.106	0.0822
+main	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+main	none	574	5	74199	328	4337	85	1.17e-07	1.17e-07
+main	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+min 20 letters	intact	51	9	1113	81	60	19		
+min 20 letters	cut	1	0	1	0	0	0	1	0.827
+min 20 letters	remnant	15	0	229	0	31	0	0.106	0.0822
+min 20 letters	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+min 20 letters	none	574	3	74198	326	4336	83	1.46e-08	1.46e-08
+min 20 letters	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+min 30 letters	intact	51	7	1099	40	57	9		
+min 30 letters	cut	1	0	1	0	0	0	1	0.865
+min 30 letters	remnant	15	0	229	0	31	0	0.336	0.149
+min 30 letters	motif	108	0	1160	0	53	0	0.00026	0.00026
+min 30 letters	none	574	2	74175	282	4331	71	5.13e-07	5.13e-07
+min 30 letters	none+tail	185	2	21745	282	590	71	0.00039	0.00039
+unrelated: local score under 0.35 of length	intact	51	8	1107	74	59	17		
+unrelated: local score under 0.35 of length	cut	1	0	1	0	0	0	1	0.846
+unrelated: local score under 0.35 of length	remnant	15	0	229	0	31	0	0.182	0.111
+unrelated: local score under 0.35 of length	motif	108	0	1160	0	53	0	7.52e-05	7.52e-05
+unrelated: local score under 0.35 of length	none	574	3	74175	208	4331	45	1.57e-07	1.57e-07
+unrelated: local score under 0.35 of length	none+tail	185	2	21745	207	590	44	9.38e-05	9.38e-05
+unrelated: local score under 0.65 of length	intact	51	9	1113	85	60	20		
+unrelated: local score under 0.65 of length	cut	1	0	1	0	0	0	1	0.827
+unrelated: local score under 0.65 of length	remnant	15	0	229	0	31	0	0.106	0.0822
+unrelated: local score under 0.65 of length	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+unrelated: local score under 0.65 of length	none	574	5	74199	338	4337	93	1.17e-07	1.17e-07
+unrelated: local score under 0.65 of length	none+tail	185	2	21745	311	590	85	2.17e-05	2.17e-05
+flanks of 300 letters	intact	55	12	1272	112	122	35		
+flanks of 300 letters	cut	2	0	2	0	0	0	1	0.62
+flanks of 300 letters	remnant	16	0	321	0	59	0	0.0559	0.0343
+flanks of 300 letters	motif	116	2	1296	2	137	2	2.55e-05	2.55e-05
+flanks of 300 letters	none	630	7	96002	462	10983	157	7.13e-10	7.13e-10
+flanks of 300 letters	none+tail	199	5	27881	344	2452	96	9.54e-06	9.54e-06
+flanks with no difference	intact	46	5	1010	39	35	9		
+flanks with no difference	cut	1	0	1	0	0	0	1	0.894
+flanks with no difference	remnant	15	0	110	0	4	0	0.321	0.23
+flanks with no difference	motif	104	0	1128	0	32	0	0.00232	0.00232
+flanks with no difference	none	487	1	59040	50	1262	43	2.19e-05	2.19e-05
+flanks with no difference	none+tail	179	1	17012	50	307	43	0.00151	0.00151
+flanks with up to 5 differences	intact	54	10	1173	136	77	33		
+flanks with up to 5 differences	cut	1	0	1	0	0	0	1	0.818
+flanks with up to 5 differences	remnant	16	0	340	0	64	0	0.102	0.0603
+flanks with up to 5 differences	motif	110	0	1175	0	67	0	8.16e-06	8.16e-06
+flanks with up to 5 differences	none	635	6	85568	501	8030	137	2.14e-08	2.14e-08
+flanks with up to 5 differences	none+tail	189	3	22725	360	866	105	2.37e-05	2.37e-05
+flanks fixed at signature and stop codon (not beside the stretch)	intact	51	12	1099	147	57	35		
+flanks fixed at signature and stop codon (not beside the stretch)	cut	1	0	1	0	0	0	1	0.769
+flanks fixed at signature and stop codon (not beside the stretch)	remnant	15	0	229	0	31	0	0.054	0.0322
+flanks fixed at signature and stop codon (not beside the stretch)	motif	108	0	1160	0	53	0	4.46e-07	4.46e-07
+flanks fixed at signature and stop codon (not beside the stretch)	none	574	4	74175	376	4331	105	3.4e-11	3.4e-11
+flanks fixed at signature and stop codon (not beside the stretch)	none+tail	185	2	21745	349	590	102	2.17e-07	2.17e-07
+both flank rules at once	intact	51	9	1099	71	57	17		
+both flank rules at once	cut	1	0	1	0	0	0	1	0.827
+both flank rules at once	remnant	15	0	229	0	31	0	0.106	0.0822
+both flank rules at once	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+both flank rules at once	none	574	3	74175	304	4331	79	1.46e-08	1.46e-08
+both flank rules at once	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+an inserted or deleted run counts as one difference	intact	51	11	1139	108	67	25		
+an inserted or deleted run counts as one difference	cut	1	0	1	0	0	0	1	0.788
+an inserted or deleted run counts as one difference	remnant	15	0	255	0	38	0	0.0569	0.0443
+an inserted or deleted run counts as one difference	motif	111	0	1187	0	68	0	1.33e-06	1.33e-06
+an inserted or deleted run counts as one difference	none	576	5	78204	341	4831	92	1.13e-09	1.13e-09
+an inserted or deleted run counts as one difference	none+tail	189	2	22044	316	715	85	8.67e-07	8.67e-07
+Y1 profile cover at least 80	intact	51	9	1113	85	60	20		
+Y1 profile cover at least 80	cut	1	0	1	0	0	0	1	0.827
+Y1 profile cover at least 80	remnant	15	0	229	0	31	0	0.106	0.0822
+Y1 profile cover at least 80	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+Y1 profile cover at least 80	none	574	5	74199	328	4337	85	1.17e-07	1.17e-07
+Y1 profile cover at least 80	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+Y1 profile cover at least 110	intact	51	9	1112	85	60	20		
+Y1 profile cover at least 110	cut	1	0	1	0	0	0	1	0.827
+Y1 profile cover at least 110	remnant	16	0	230	0	31	0	0.101	0.0712
+Y1 profile cover at least 110	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+Y1 profile cover at least 110	none	574	5	74199	328	4337	85	1.17e-07	1.17e-07
+Y1 profile cover at least 110	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+Y1 within 300 letters	intact	48	9	1098	85	58	20		
+Y1 within 300 letters	cut	1	0	1	0	0	0	1	0.816
+Y1 within 300 letters	remnant	18	0	244	0	33	0	0.1	0.0453
+Y1 within 300 letters	motif	108	0	1160	0	53	0	1.41e-05	1.41e-05
+Y1 within 300 letters	none	574	5	74199	328	4337	85	6.9e-08	6.9e-08
+Y1 within 300 letters	none+tail	185	2	21745	303	590	78	1.37e-05	1.37e-05
+Y1 within 1000 letters	intact	53	9	1124	85	60	20		
+Y1 within 1000 letters	cut	1	0	1	0	0	0	1	0.833
+Y1 within 1000 letters	remnant	14	0	218	0	31	0	0.186	0.104
+Y1 within 1000 letters	motif	108	0	1160	0	53	0	2.78e-05	2.78e-05
+Y1 within 1000 letters	none	574	5	74199	328	4337	85	1.63e-07	1.63e-07
+Y1 within 1000 letters	none+tail	185	2	21745	303	590	78	2.88e-05	2.88e-05
+Y1 cut by contig end counted as intact	intact	51	9	1114	85	60	20		
+Y1 cut by contig end counted as intact	cut	0	0	0	0	0	0	nan	nan
+Y1 cut by contig end counted as intact	remnant	15	0	229	0	31	0	0.106	0.0822
+Y1 cut by contig end counted as intact	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+Y1 cut by contig end counted as intact	none	574	5	74199	328	4337	85	1.17e-07	1.17e-07
+Y1 cut by contig end counted as intact	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+remnant from 10 bits	intact	51	9	1113	85	60	20		
+remnant from 10 bits	cut	1	0	1	0	0	0	1	0.827
+remnant from 10 bits	remnant	16	0	247	0	31	0	0.101	0.0712
+remnant from 10 bits	motif	108	0	1157	0	53	0	2.14e-05	2.14e-05
+remnant from 10 bits	none	574	5	74184	328	4337	85	1.17e-07	1.17e-07
+remnant from 10 bits	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+both loci in the same Y1 state	intact	51	9	1105	85	56	20		
+both loci in the same Y1 state	cut	1	0	1	0	0	0	1	0.827
+both loci in the same Y1 state	remnant	15	0	229	0	31	0	0.106	0.0822
+both loci in the same Y1 state	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+both loci in the same Y1 state	none	574	5	74199	328	4337	85	1.17e-07	1.17e-07
+both loci in the same Y1 state	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+motif with at most 1 mismatch	intact	51	9	1113	85	60	20		
+motif with at most 1 mismatch	cut	1	0	1	0	0	0	1	0.827
+motif with at most 1 mismatch	remnant	15	0	229	0	31	0	0.106	0.0822
+motif with at most 1 mismatch	motif	76	0	814	0	40	0	0.000172	0.000172
+motif with at most 1 mismatch	none	574	5	74545	328	4350	85	1.17e-07	1.17e-07
+motif with at most 1 mismatch	none+tail	200	2	21960	303	598	78	1.26e-05	1.26e-05
+signature alone, no GUN4 profile	intact	51	9	1113	85	60	20		
+signature alone, no GUN4 profile	cut	1	0	1	0	0	0	1	0.827
+signature alone, no GUN4 profile	remnant	15	0	229	0	31	0	0.106	0.0822
+signature alone, no GUN4 profile	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+signature alone, no GUN4 profile	none	582	5	78026	328	4655	85	1.05e-07	1.05e-07
+signature alone, no GUN4 profile	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+no locus within 1,000/2,000 letters of a contig end	intact	48	7	790	55	38	13		
+no locus within 1,000/2,000 letters of a contig end	cut	0	0	0	0	0	0	nan	nan
+no locus within 1,000/2,000 letters of a contig end	remnant	13	0	137	0	20	0	0.328	0.169
+no locus within 1,000/2,000 letters of a contig end	motif	97	0	829	0	25	0	0.000319	0.000319
+no locus within 1,000/2,000 letters of a contig end	none	549	5	61633	172	3122	28	8.23e-06	8.23e-06
+no locus within 1,000/2,000 letters of a contig end	none+tail	168	2	17732	148	376	22	0.000461	0.000461
+no locus with a similar second copy in its own genome	intact	51	9	1107	85	55	20		
+no locus with a similar second copy in its own genome	cut	1	0	1	0	0	0	1	0.827
+no locus with a similar second copy in its own genome	remnant	14	0	228	0	31	0	0.186	0.0952
+no locus with a similar second copy in its own genome	motif	108	0	1142	0	46	0	2.14e-05	2.14e-05
+no locus with a similar second copy in its own genome	none	573	5	73494	328	4293	85	1.19e-07	1.19e-07
+no locus with a similar second copy in its own genome	none+tail	185	2	21384	303	573	78	2.17e-05	2.17e-05
+each species in one class only, the most complete	intact	51	9	1113	85	60	20		
+each species in one class only, the most complete	cut	0	0	0	0	0	0	nan	nan
+each species in one class only, the most complete	remnant	13	0	137	0	28	0	0.185	0.11
+each species in one class only, the most complete	motif	88	0	676	0	40	0	7.42e-05	7.42e-05
+each species in one class only, the most complete	none	424	1	38843	1	2189	1	8.89e-09	8.89e-09
+each species in one class only, the most complete	none+tail	86	0	14695	0	105	0	8.49e-05	8.49e-05
+species needs two different haplotypes	intact	25	9	234	85	60	20		
+species needs two different haplotypes	cut	0	0	0	0	0	0	nan	nan
+species needs two different haplotypes	remnant	2	0	131	0	31	0	0.538	0.436
+species needs two different haplotypes	motif	24	0	116	0	53	0	0.00163	0.000994
+species needs two different haplotypes	none	346	5	28435	328	4337	85	1e-08	1e-08
+species needs two different haplotypes	none+tail	75	2	8098	303	590	78	4.18e-05	4.18e-05
+no genome from a metagenome or single cell	intact	27	3	279	44	26	10		
+no genome from a metagenome or single cell	cut	1	0	1	0	0	0	1	0.893
+no genome from a metagenome or single cell	remnant	8	0	147	0	10	0	1	0.447
+no genome from a metagenome or single cell	motif	67	0	599	0	26	0	0.0218	0.0218
+no genome from a metagenome or single cell	none	257	2	12834	3	846	2	0.00678	0.00678
+no genome from a metagenome or single cell	none+tail	109	1	2580	2	175	1	0.0247	0.0247
+stretches that look like an inversion not counted	intact	51	9	1113	85	60	20		
+stretches that look like an inversion not counted	cut	1	0	1	0	0	0	1	0.827
+stretches that look like an inversion not counted	remnant	15	0	229	0	31	0	0.106	0.0822
+stretches that look like an inversion not counted	motif	108	0	1160	0	53	0	2.14e-05	2.14e-05
+stretches that look like an inversion not counted	none	574	4	74198	327	4336	84	4.46e-08	4.46e-08
+stretches that look like an inversion not counted	none+tail	185	2	21745	303	590	78	2.17e-05	2.17e-05
+ends of other genes (base rate)	intact	5	0	16	0	1	0		
+ends of other genes (base rate)	cut	0	0	0	0	0	0	nan	nan
+ends of other genes (base rate)	remnant	3	0	14	0	2	0	1	1
+ends of other genes (base rate)	motif	1	0	6	0	0	0	1	1
+ends of other genes (base rate)	none	657	3	121006	8	9845	5	1	1
+ends of other genes (base rate)	none+tail	6	0	43	0	4	0	1	1

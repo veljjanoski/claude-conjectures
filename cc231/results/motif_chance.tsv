@@ -1,0 +1,6 @@
+pattern	sequence	genomes	copies_0_mismatch	copies_1_mismatch	copies_2_mismatch
+page motif	TTCCGWTACCTGGCAC	6343	1083	2949	15263
+motif read backwards	CACGGTCCATWGCCTT	6343	3	391	10213
+shuffle 1	CTGAAGCGTCCWTCCT	6343	7	559	14965
+shuffle 2	CGWTTCTCCAGGCTCA	6343	36	1694	30953
+shuffle 3	CTTACTTCWGCGAGCC	6343	2	786	12841
