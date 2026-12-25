@@ -1,0 +1,17 @@
+set_of_loci	loci	loci_with_a_repeat	dn_same	dn_anti	up_same	up_anti	not_dn_same	pct_dn_same
+array-associated groups (selected as on the page; partly built in)	336	281	1101	4	16	6	26	97.7
+  of which labelled marine	173	145	707	1	1	2	4	99.4
+  of which labelled chryseo	163	136	394	3	15	4	22	94.7
+  of which labelled other	0	0	0	0	0	0	0	NA
+  one genome per species (GTDB representatives only)	157	126	494	1	11	4	16	96.9
+all intact SSR genes, no selection	1455	361	1151	28	44	16	88	92.9
+  one genome per species (GTDB representatives only)	947	170	513	15	30	9	54	90.5
+intact SSR genes outside the array-associated groups	1119	80	50	24	28	10	62	44.6
+  one genome per species (GTDB representatives only)	790	44	19	14	19	5	38	33.3
+array-associated groups, clustering at 40% identity (3 groups)	544	304	1133	10	23	8	41	96.5
+array-associated groups, clustering at 50% identity (4 groups)	342	283	1119	4	16	6	26	97.7
+array-associated groups, clustering at 80% identity (8 groups)	325	274	1080	3	16	6	25	97.7
+array-associated groups, threshold 3 arrays in 2 species (4 groups)	336	281	1101	4	16	6	26	97.7
+array-associated groups, threshold 10 arrays in 5 species (4 groups)	336	281	1101	4	16	6	26	97.7
+array-associated groups, without the NCBI assemblies flagged atypical	335	280	1097	4	16	6	26	97.7
+random genes (20 per genome)	80821	2544	882	694	852	612	2158	29.0

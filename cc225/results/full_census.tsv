@@ -1,0 +1,33 @@
+genomes_counted	genomes	genomes_with_arrays	arrays	arrays_marine_only	arrays_chryseo_only	arrays_mixed	repeats	repeats_in_arrays	repeats_marine	repeats_chryseo
+all genomes	6244	732	1375	1074	261	40	49875	8073	27048	22827
+list part: gtdb-genus	845	234	433	326	98	9	10106	2762	5630	4476
+list part: gtdb-rep	4674	293	555	442	89	24	32987	3191	17130	15857
+list part: ncbi-genus	725	205	387	306	74	7	6782	2120	4288	2494
+NCBI assemblies flagged atypical	127	11	14	13	1	0	600	69	348	252
+family: BACL11	68	0	0	0	0	0	233	0	119	114
+family: Blattabacteriaceae	83	0	0	0	0	0	125	0	62	63
+family: Flavobacteriaceae	4537	569	1109	1072	1	36	37739	6834	23112	14627
+family: Schleiferiaceae	157	0	0	0	0	0	236	0	130	106
+family: UBA7312	21	0	0	0	0	0	57	0	28	29
+family: Weeksellaceae	1306	163	266	2	260	4	11278	1239	3496	7782
+genus: Flagellimonas (GTDB's split genera included)	450	250	471	461	0	10	6010	2988	5152	858
+genus: Maribacter (GTDB's split genera included)	385	117	278	272	0	6	4369	1723	3643	726
+genus: Aquimarina (GTDB's split genera included)	214	107	193	177	0	16	3989	1199	2501	1488
+genus: Croceitalea (GTDB's split genera included)	56	15	20	20	0	0	383	108	265	118
+genus: Chryseobacterium (GTDB's split genera included)	1040	161	264	2	258	4	9996	1222	2934	7062
+all other genera	4099	82	149	142	3	4	25128	833	12553	12575
+other genus with arrays: Pricia	11	9	22	22	0	0	239	115	212	27
+other genus with arrays: Arenibacter	25	8	13	13	0	0	238	79	181	57
+other genus with arrays: Croceivirga	19	8	11	10	0	1	185	68	142	43
+other genus with arrays: Eudoraea	20	8	13	13	0	0	181	60	132	49
+other genus with arrays: Pelagihabitans	16	8	17	16	0	1	208	115	185	23
+other genus with arrays: Ulvibacterium	7	4	8	8	0	0	143	65	113	30
+other genus with arrays: Aureibaculum	25	3	3	3	0	0	251	10	143	108
+other genus with arrays: Euzebyella	3	3	13	13	0	0	109	64	100	9
+other genus with arrays: JAFMPW01	4	3	5	5	0	0	53	17	44	9
+other genus with arrays: Polaribacter	267	3	4	3	1	0	1968	21	916	1052
+other genus with arrays: Epilithonimonas	37	2	2	0	2	0	211	17	70	141
+other genus with arrays: JTS-RE37	4	2	2	2	0	0	30	6	26	4
+other genus with arrays: Aurantibacter_A	5	1	2	1	0	1	52	14	33	19
+other genus with arrays: Aurantibrevibacter	4	1	1	1	0	0	21	3	11	10
+other genus with arrays: CAZRIE01	1	1	2	2	0	0	31	6	25	6

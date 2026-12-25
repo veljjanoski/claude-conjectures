@@ -1,0 +1,28 @@
+item	value
+repeats per array, median	6.0
+repeats per array, largest	27
+arrays with 10 or more repeats	17
+repeats in arrays	484
+  of which between predicted genes	301
+  of which exact match / 1 / 2 mismatches	223/161/100
+repeats not in arrays	462
+  of which between predicted genes	146
+  of which exact match / 1 / 2 mismatches	40/65/357
+repeats not in arrays per genome, median	8.0
+overlapping matches dropped	0
+page-named assemblies scanned	14
+page-named assemblies with an array	14
+  GCF_042140175.1 arrays / largest	3 / 26
+  GCF_014610845.1 arrays / largest	3 / 16
+  GCF_050617775.1 arrays / largest	3 / 15
+  GCF_002899895.1 arrays / largest	2 / 15
+  GCF_031846445.1 arrays / largest	1 / 13
+  GCF_047345145.1 arrays / largest	1 / 13
+  GCF_010993815.1 arrays / largest	2 / 11
+  GCF_051669215.1 arrays / largest	2 / 7
+  GCF_965228305.1 arrays / largest	2 / 26
+  GCF_017313105.1 arrays / largest	4 / 8
+  GCF_017313275.1 arrays / largest	2 / 6
+  GCA_947488005.1 arrays / largest	1 / 9
+  GCF_044596045.1 arrays / largest	3 / 11
+  GCF_003075045.1 arrays / largest	2 / 27

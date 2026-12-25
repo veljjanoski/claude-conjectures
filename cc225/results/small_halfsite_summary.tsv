@@ -1,0 +1,82 @@
+genomes	group	loci	window	strand	max_mismatches	marine_match	pct_marine	chryseo_match	pct_chryseo	best_marine_match_followed_by_AT	best_chryseo_match_followed_by_AT	marine_match_is_a_called_repeat	chryseo_match_is_a_called_repeat
+all genomes	array-associated SSR groups, marine	21	60-200	reverse	2	16	76.2	0	0.0	0	0	0	0
+all genomes	array-associated SSR groups, marine	21	60-200	reverse	3	19	90.5	1	4.8	0	0	0	0
+all genomes	array-associated SSR groups, marine	21	60-200	reverse	4	20	95.2	6	28.6	0	0	0	0
+all genomes	array-associated SSR groups, marine	21	60-200	forward	2	0	0.0	0	0.0				
+all genomes	array-associated SSR groups, marine	21	60-200	forward	3	1	4.8	0	0.0				
+all genomes	array-associated SSR groups, marine	21	60-200	forward	4	3	14.3	1	4.8				
+all genomes	array-associated SSR groups, marine	21	0-60	reverse	3	7	33.3	0	0.0	0	0		
+all genomes	array-associated SSR groups, marine	21	200-400	reverse	3	2	9.5	1	4.8	0	0		
+all genomes	array-associated SSR groups, marine	21	0-400	reverse	3	19	90.5	3	14.3	0	0		
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	reverse	4	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	forward	2	0	0.0	0	0.0				
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	forward	3	0	0.0	0	0.0				
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	60-200	forward	4	1	12.5	0	0.0				
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	200-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, Flavobacteriaceae	8	0-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	reverse	4	2	13.3	1	6.7	0	0	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	forward	2	0	0.0	0	0.0				
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	forward	3	0	0.0	0	0.0				
+all genomes	large serine recombinase genes, Weeksellaceae	15	60-200	forward	4	1	6.7	1	6.7				
+all genomes	large serine recombinase genes, Weeksellaceae	15	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, Weeksellaceae	15	200-400	reverse	3	1	6.7	1	6.7	0	0		
+all genomes	large serine recombinase genes, Weeksellaceae	15	0-400	reverse	3	1	6.7	1	6.7	0	0		
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	reverse	4	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	forward	2	0	0.0	0	0.0				
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	forward	3	0	0.0	0	0.0				
+all genomes	other intact SSR genes, Flavobacteriaceae	10	60-200	forward	4	2	20.0	0	0.0				
+all genomes	other intact SSR genes, Flavobacteriaceae	10	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Flavobacteriaceae	10	200-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Flavobacteriaceae	10	0-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	reverse	2	1	4.5	6	27.3	0	0	0	0
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	reverse	3	2	9.1	7	31.8	0	0	0	0
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	reverse	4	4	18.2	9	40.9	0	0	0	0
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	forward	2	0	0.0	1	4.5				
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	forward	3	1	4.5	2	9.1				
+all genomes	other intact SSR genes, Weeksellaceae	22	60-200	forward	4	4	18.2	4	18.2				
+all genomes	other intact SSR genes, Weeksellaceae	22	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Weeksellaceae	22	200-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Weeksellaceae	22	0-400	reverse	3	2	9.1	7	31.8	0	0		
+all genomes	other intact SSR genes, other families	1	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	1	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	1	60-200	reverse	4	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	1	60-200	forward	2	0	0.0	0	0.0				
+all genomes	other intact SSR genes, other families	1	60-200	forward	3	0	0.0	0	0.0				
+all genomes	other intact SSR genes, other families	1	60-200	forward	4	0	0.0	0	0.0				
+all genomes	other intact SSR genes, other families	1	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, other families	1	200-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, other families	1	0-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	random genes, Flavobacteriaceae	772	60-200	reverse	2	0	0.0	2	0.3	0	0	0	0
+all genomes	random genes, Flavobacteriaceae	772	60-200	reverse	3	4	0.5	7	0.9	0	1	0	0
+all genomes	random genes, Flavobacteriaceae	772	60-200	reverse	4	34	4.4	36	4.7	3	3	0	0
+all genomes	random genes, Flavobacteriaceae	772	60-200	forward	2	0	0.0	3	0.4				
+all genomes	random genes, Flavobacteriaceae	772	60-200	forward	3	3	0.4	10	1.3				
+all genomes	random genes, Flavobacteriaceae	772	60-200	forward	4	54	7.0	53	6.9				
+all genomes	random genes, Flavobacteriaceae	772	0-60	reverse	3	3	0.4	1	0.1	1	0		
+all genomes	random genes, Flavobacteriaceae	772	200-400	reverse	3	3	0.4	9	1.2	1	3		
+all genomes	random genes, Flavobacteriaceae	772	0-400	reverse	3	13	1.7	18	2.3	3	4		
+all genomes	random genes, Weeksellaceae	216	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	random genes, Weeksellaceae	216	60-200	reverse	3	0	0.0	3	1.4	0	0	0	0
+all genomes	random genes, Weeksellaceae	216	60-200	reverse	4	12	5.6	14	6.5	0	1	0	0
+all genomes	random genes, Weeksellaceae	216	60-200	forward	2	1	0.5	1	0.5				
+all genomes	random genes, Weeksellaceae	216	60-200	forward	3	4	1.9	2	0.9				
+all genomes	random genes, Weeksellaceae	216	60-200	forward	4	15	6.9	8	3.7				
+all genomes	random genes, Weeksellaceae	216	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	random genes, Weeksellaceae	216	200-400	reverse	3	3	1.4	2	0.9	1	1		
+all genomes	random genes, Weeksellaceae	216	0-400	reverse	3	4	1.9	7	3.2	1	1		
+all genomes	random genes, other families	56	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	random genes, other families	56	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	random genes, other families	56	60-200	reverse	4	4	7.1	1	1.8	0	0	0	0
+all genomes	random genes, other families	56	60-200	forward	2	0	0.0	0	0.0				
+all genomes	random genes, other families	56	60-200	forward	3	1	1.8	0	0.0				
+all genomes	random genes, other families	56	60-200	forward	4	3	5.4	4	7.1				
+all genomes	random genes, other families	56	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	random genes, other families	56	200-400	reverse	3	0	0.0	1	1.8	0	0		
+all genomes	random genes, other families	56	0-400	reverse	3	1	1.8	1	1.8	0	0		

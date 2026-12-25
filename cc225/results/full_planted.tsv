@@ -1,0 +1,61 @@
+construct	measure	count
+true array of 3	units planted	36
+true array of 3	units that should be called	36
+true array of 3	units called	36
+true array of 3	wrongly called or missed	0
+true array of 3	arrays expected	12
+true array of 3	arrays called exactly as planted	12
+true array of 3	arrays called touching the construct	12
+true array of 5	units planted	60
+true array of 5	units that should be called	60
+true array of 5	units called	60
+true array of 5	wrongly called or missed	0
+true array of 5	arrays expected	12
+true array of 5	arrays called exactly as planted	12
+true array of 5	arrays called touching the construct	12
+true array of 8	units planted	96
+true array of 8	units that should be called	96
+true array of 8	units called	96
+true array of 8	wrongly called or missed	0
+true array of 8	arrays expected	12
+true array of 8	arrays called exactly as planted	12
+true array of 8	arrays called touching the construct	12
+decoy: 3 changed letters	units planted	60
+decoy: 3 changed letters	units that should be called	3
+decoy: 3 changed letters	units called	3
+decoy: 3 changed letters	wrongly called or missed	0
+decoy: 3 changed letters	arrays expected	0
+decoy: 3 changed letters	arrays called exactly as planted	0
+decoy: 3 changed letters	arrays called touching the construct	0
+decoy: not followed by AT	units planted	60
+decoy: not followed by AT	units that should be called	0
+decoy: not followed by AT	units called	0
+decoy: not followed by AT	wrongly called or missed	0
+decoy: not followed by AT	arrays expected	0
+decoy: not followed by AT	arrays called exactly as planted	0
+decoy: not followed by AT	arrays called touching the construct	0
+decoy: more than 4,000 apart	units planted	36
+decoy: more than 4,000 apart	units that should be called	36
+decoy: more than 4,000 apart	units called	36
+decoy: more than 4,000 apart	wrongly called or missed	0
+decoy: more than 4,000 apart	arrays expected	0
+decoy: more than 4,000 apart	arrays called exactly as planted	0
+decoy: more than 4,000 apart	arrays called touching the construct	0
+decoy: alternating strands	units planted	48
+decoy: alternating strands	units that should be called	48
+decoy: alternating strands	units called	48
+decoy: alternating strands	wrongly called or missed	0
+decoy: alternating strands	arrays expected	0
+decoy: alternating strands	arrays called exactly as planted	0
+decoy: alternating strands	arrays called touching the construct	0
+decoy: two units only	units planted	24
+decoy: two units only	units that should be called	24
+decoy: two units only	units called	24
+decoy: two units only	wrongly called or missed	0
+decoy: two units only	arrays expected	0
+decoy: two units only	arrays called exactly as planted	0
+decoy: two units only	arrays called touching the construct	0
+whole contig	calls that are neither planted nor there before	0
+whole contig	calls there before planting	38
+whole contig	of those, lost after planting	0
+genomes used		12

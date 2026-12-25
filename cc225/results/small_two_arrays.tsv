@@ -1,0 +1,13 @@
+genome_1	genome_2	item	count	order	positions_in_array_1	positions_in_array_2
+GCF_042140175.1	GCF_965228305.1	cassettes in arrays	51	31		
+GCF_042140175.1	GCF_965228305.1	cassettes of the first genome with a partner in the second	4			
+GCF_042140175.1	GCF_965228305.1	shared single-copy cassettes	4			
+GCF_042140175.1	GCF_965228305.1	array 2 against array 1	1	one shared cassette	1	6
+GCF_042140175.1	GCF_965228305.1	array 2 against array 2	3	different order	10 11 25	24 1 12
+GCF_017313105.1	GCF_017313275.1	cassettes in arrays	20	10		
+GCF_017313105.1	GCF_017313275.1	cassettes of the first genome with a partner in the second	4			
+GCF_017313105.1	GCF_017313275.1	shared single-copy cassettes	3			
+GCF_017313105.1	GCF_017313275.1	array 3 against array 2	3	different order	2 4 5	3 1 4
+GCA_947488005.1	GCF_044596045.1	cassettes in arrays	8	19		
+GCA_947488005.1	GCF_044596045.1	cassettes of the first genome with a partner in the second	0			
+GCA_947488005.1	GCF_044596045.1	shared single-copy cassettes	0			

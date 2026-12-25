@@ -1,0 +1,3 @@
+genomes	arrays_with_10kb_on_both_sides	intact_ssr_before_first_repeat_only	intact_ssr_after_last_repeat_only	both	neither	arrays_with_one_before_on_same_strand	arrays_with_one_before_on_opposite_strand	arrays_with_one_after_on_same_strand	arrays_with_one_after_on_opposite_strand	arrays_with_one_between_first_and_last_repeat
+all genomes	46	18	1	1	26	19	0	1	1	0
+one genome per species (GTDB representatives)	0	0	0	0	0	0	0	0	0	0

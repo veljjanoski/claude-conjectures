@@ -1,0 +1,14 @@
+group	class	matches	next_two_letters	median_distance	min_distance	max_distance	commonest_distances
+array-associated SSR groups, chryseo	chryseo	151	AC:143;GT:4;AT:1;GC:1;AA:1	109	66	122	109:73;110:45;108:21
+array-associated SSR groups, marine	marine	228	GT:197;AC:25;GC:6	89	67	103	92:47;87:46;89:41
+large serine recombinase genes, Weeksellaceae	chryseo	21	TT:21	97	96	97	97:15;96:6
+other intact SSR genes, Flavobacteriaceae	marine	21	GT:9;AC:4;AA:3;CT:2;TT:1	88	73	182	86:5;88:4;182:2
+other intact SSR genes, Flavobacteriaceae	chryseo	15	AC:6;AT:3;GT:3;GA:1;TG:1	86	77	173	86:8;77:1;91:1
+other intact SSR genes, Weeksellaceae	marine	43	GA:24;TT:8;AA:7;AG:3;TC:1	105	87	170	87:10;105:10;129:8
+other intact SSR genes, Weeksellaceae	chryseo	24	GT:12;AC:8;AA:3;TG:1	108	73	120	108:12;120:8;109:2
+random genes, Flavobacteriaceae	marine	530	AA:88;TT:71;AT:50;TA:41;GT:37	115	60	184	81:13;64:10;140:9
+random genes, Flavobacteriaceae	chryseo	598	TT:83;AA:70;AT:68;TA:55;GA:47	119	60	184	72:12;68:11;76:9
+random genes, Weeksellaceae	marine	163	TT:25;AA:24;AT:15;GA:12;AG:12	103	60	184	76:6;169:6;60:4
+random genes, Weeksellaceae	chryseo	193	AA:35;TT:27;AT:26;CA:16;GA:13	108	60	184	97:9;73:5;84:5
+random genes, other families	marine	38	TT:6;GA:5;AG:4;AA:4;AT:3	116	60	181	107:2;146:2;147:2
+random genes, other families	chryseo	34	TA:5;TT:4;AT:4;AA:4;TG:3	130	72	180	79:3;143:3;76:2

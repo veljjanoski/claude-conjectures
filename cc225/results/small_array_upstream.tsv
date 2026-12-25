@@ -1,0 +1,3 @@
+genomes	arrays	assessed_arrays	with_intact_ssr_upstream	without_intact_ssr_upstream	with_intact_ssr_upstream_same_strand	with_array_associated_group_gene_upstream	without_array_associated_group_gene_upstream	with_any_serine_recombinase_gene_or_fragment_upstream
+all genomes	62	50	21	29	21	16	34	21
+one genome per species (GTDB representatives)	0	0	0	0	0	0	0	0

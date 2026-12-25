@@ -1,0 +1,199 @@
+genomes	group	loci	window	strand	max_mismatches	marine_match	pct_marine	chryseo_match	pct_chryseo	best_marine_match_followed_by_AT	best_chryseo_match_followed_by_AT	marine_match_is_a_called_repeat	chryseo_match_is_a_called_repeat
+all genomes	array-associated SSR groups, chryseo	217	60-200	reverse	2	0	0.0	120	55.3	0	1	0	1
+all genomes	array-associated SSR groups, chryseo	217	60-200	reverse	3	3	1.4	151	69.6	1	1	0	1
+all genomes	array-associated SSR groups, chryseo	217	60-200	reverse	4	41	18.9	161	74.2	8	2	0	1
+all genomes	array-associated SSR groups, chryseo	217	60-200	forward	2	0	0.0	2	0.9				
+all genomes	array-associated SSR groups, chryseo	217	60-200	forward	3	4	1.8	11	5.1				
+all genomes	array-associated SSR groups, chryseo	217	60-200	forward	4	25	11.5	41	18.9				
+all genomes	array-associated SSR groups, chryseo	217	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	array-associated SSR groups, chryseo	217	200-400	reverse	3	0	0.0	5	2.3	0	4		
+all genomes	array-associated SSR groups, chryseo	217	0-400	reverse	3	3	1.4	152	70.0	1	1		
+all genomes	array-associated SSR groups, marine	262	60-200	reverse	2	197	75.2	0	0.0	0	0	0	0
+all genomes	array-associated SSR groups, marine	262	60-200	reverse	3	228	87.0	1	0.4	0	0	0	0
+all genomes	array-associated SSR groups, marine	262	60-200	reverse	4	239	91.2	46	17.6	1	0	0	0
+all genomes	array-associated SSR groups, marine	262	60-200	forward	2	8	3.1	0	0.0				
+all genomes	array-associated SSR groups, marine	262	60-200	forward	3	27	10.3	0	0.0				
+all genomes	array-associated SSR groups, marine	262	60-200	forward	4	65	24.8	15	5.7				
+all genomes	array-associated SSR groups, marine	262	0-60	reverse	3	92	35.1	0	0.0	0	0		
+all genomes	array-associated SSR groups, marine	262	200-400	reverse	3	11	4.2	7	2.7	0	0		
+all genomes	array-associated SSR groups, marine	262	0-400	reverse	3	238	90.8	9	3.4	0	0		
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	reverse	3	4	0.3	1	0.1	0	0	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	reverse	4	52	3.4	43	2.8	3	8	0	0
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	forward	2	0	0.0	5	0.3				
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	forward	3	9	0.6	20	1.3				
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	60-200	forward	4	120	7.8	142	9.3				
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	0-60	reverse	3	4	0.3	9	0.6	1	0		
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	200-400	reverse	3	3	0.2	15	1.0	0	1		
+all genomes	large serine recombinase genes, Flavobacteriaceae	1530	0-400	reverse	3	11	0.7	28	1.8	1	2		
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	reverse	3	4	0.3	21	1.8	0	0	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	reverse	4	153	13.4	67	5.9	12	4	0	0
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	forward	2	0	0.0	2	0.2				
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	forward	3	2	0.2	6	0.5				
+all genomes	large serine recombinase genes, Weeksellaceae	1144	60-200	forward	4	54	4.7	84	7.3				
+all genomes	large serine recombinase genes, Weeksellaceae	1144	0-60	reverse	3	6	0.5	1	0.1	0	0		
+all genomes	large serine recombinase genes, Weeksellaceae	1144	200-400	reverse	3	40	3.5	11	1.0	6	0		
+all genomes	large serine recombinase genes, Weeksellaceae	1144	0-400	reverse	3	50	4.4	33	2.9	6	0		
+all genomes	large serine recombinase genes, other families	47	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, other families	47	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	large serine recombinase genes, other families	47	60-200	reverse	4	0	0.0	1	2.1	0	0	0	0
+all genomes	large serine recombinase genes, other families	47	60-200	forward	2	0	0.0	0	0.0				
+all genomes	large serine recombinase genes, other families	47	60-200	forward	3	0	0.0	3	6.4				
+all genomes	large serine recombinase genes, other families	47	60-200	forward	4	1	2.1	7	14.9				
+all genomes	large serine recombinase genes, other families	47	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, other families	47	200-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	large serine recombinase genes, other families	47	0-400	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	reverse	2	4	0.4	5	0.5	1	0	1	0
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	reverse	3	21	2.2	15	1.6	1	3	1	1
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	reverse	4	83	8.6	70	7.3	8	8	1	1
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	forward	2	3	0.3	2	0.2				
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	forward	3	15	1.6	20	2.1				
+all genomes	other intact SSR genes, Flavobacteriaceae	964	60-200	forward	4	100	10.4	104	10.8				
+all genomes	other intact SSR genes, Flavobacteriaceae	964	0-60	reverse	3	5	0.5	1	0.1	0	0		
+all genomes	other intact SSR genes, Flavobacteriaceae	964	200-400	reverse	3	16	1.7	14	1.5	0	2		
+all genomes	other intact SSR genes, Flavobacteriaceae	964	0-400	reverse	3	39	4.0	28	2.9	1	5		
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	reverse	2	28	4.2	2	0.3	0	0	0	0
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	reverse	3	43	6.5	24	3.6	0	0	0	0
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	reverse	4	89	13.4	78	11.7	1	8	0	0
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	forward	2	2	0.3	5	0.8				
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	forward	3	20	3.0	12	1.8				
+all genomes	other intact SSR genes, Weeksellaceae	665	60-200	forward	4	58	8.7	75	11.3				
+all genomes	other intact SSR genes, Weeksellaceae	665	0-60	reverse	3	4	0.6	0	0.0	0	0		
+all genomes	other intact SSR genes, Weeksellaceae	665	200-400	reverse	3	4	0.6	13	2.0	1	3		
+all genomes	other intact SSR genes, Weeksellaceae	665	0-400	reverse	3	51	7.7	37	5.6	1	3		
+all genomes	other intact SSR genes, other families	31	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	31	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	31	60-200	reverse	4	1	3.2	0	0.0	0	0	0	0
+all genomes	other intact SSR genes, other families	31	60-200	forward	2	0	0.0	0	0.0				
+all genomes	other intact SSR genes, other families	31	60-200	forward	3	0	0.0	0	0.0				
+all genomes	other intact SSR genes, other families	31	60-200	forward	4	1	3.2	1	3.2				
+all genomes	other intact SSR genes, other families	31	0-60	reverse	3	0	0.0	0	0.0	0	0		
+all genomes	other intact SSR genes, other families	31	200-400	reverse	3	1	3.2	1	3.2	0	0		
+all genomes	other intact SSR genes, other families	31	0-400	reverse	3	1	3.2	1	3.2	0	0		
+all genomes	random genes, Flavobacteriaceae	82539	60-200	reverse	2	37	0.0	66	0.1	6	9	6	9
+all genomes	random genes, Flavobacteriaceae	82539	60-200	reverse	3	530	0.6	598	0.7	50	68	6	9
+all genomes	random genes, Flavobacteriaceae	82539	60-200	reverse	4	4149	5.0	4385	5.3	433	453	9	9
+all genomes	random genes, Flavobacteriaceae	82539	60-200	forward	2	83	0.1	82	0.1				
+all genomes	random genes, Flavobacteriaceae	82539	60-200	forward	3	741	0.9	837	1.0				
+all genomes	random genes, Flavobacteriaceae	82539	60-200	forward	4	5365	6.5	5587	6.8				
+all genomes	random genes, Flavobacteriaceae	82539	0-60	reverse	3	317	0.4	228	0.3	31	25		
+all genomes	random genes, Flavobacteriaceae	82539	200-400	reverse	3	619	0.7	708	0.9	49	66		
+all genomes	random genes, Flavobacteriaceae	82539	0-400	reverse	3	1595	1.9	1674	2.0	145	183		
+all genomes	random genes, Weeksellaceae	24267	60-200	reverse	2	8	0.0	18	0.1	3	5	3	5
+all genomes	random genes, Weeksellaceae	24267	60-200	reverse	3	163	0.7	193	0.8	15	26	3	5
+all genomes	random genes, Weeksellaceae	24267	60-200	reverse	4	1236	5.1	1374	5.7	122	142	3	5
+all genomes	random genes, Weeksellaceae	24267	60-200	forward	2	15	0.1	16	0.1				
+all genomes	random genes, Weeksellaceae	24267	60-200	forward	3	196	0.8	213	0.9				
+all genomes	random genes, Weeksellaceae	24267	60-200	forward	4	1616	6.7	1686	6.9				
+all genomes	random genes, Weeksellaceae	24267	0-60	reverse	3	88	0.4	64	0.3	8	9		
+all genomes	random genes, Weeksellaceae	24267	200-400	reverse	3	159	0.7	165	0.7	17	11		
+all genomes	random genes, Weeksellaceae	24267	0-400	reverse	3	448	1.8	458	1.9	44	51		
+all genomes	random genes, other families	7232	60-200	reverse	2	5	0.1	3	0.0	0	0	0	0
+all genomes	random genes, other families	7232	60-200	reverse	3	38	0.5	34	0.5	3	4	0	0
+all genomes	random genes, other families	7232	60-200	reverse	4	317	4.4	294	4.1	47	35	0	0
+all genomes	random genes, other families	7232	60-200	forward	2	8	0.1	7	0.1				
+all genomes	random genes, other families	7232	60-200	forward	3	65	0.9	72	1.0				
+all genomes	random genes, other families	7232	60-200	forward	4	432	6.0	475	6.6				
+all genomes	random genes, other families	7232	0-60	reverse	3	22	0.3	12	0.2	5	3		
+all genomes	random genes, other families	7232	200-400	reverse	3	51	0.7	58	0.8	4	6		
+all genomes	random genes, other families	7232	0-400	reverse	3	117	1.6	113	1.6	12	12		
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	reverse	2	0	0.0	41	52.6	0	0	0	0
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	reverse	3	2	2.6	52	66.7	0	0	0	0
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	reverse	4	15	19.2	58	74.4	0	0	0	0
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	forward	2	0	0.0	0	0.0				
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	forward	3	2	2.6	5	6.4				
+GTDB representatives	array-associated SSR groups, chryseo	78	60-200	forward	4	14	17.9	17	21.8				
+GTDB representatives	array-associated SSR groups, chryseo	78	0-60	reverse	3	0	0.0	0	0.0	0	0		
+GTDB representatives	array-associated SSR groups, chryseo	78	200-400	reverse	3	0	0.0	2	2.6	0	2		
+GTDB representatives	array-associated SSR groups, chryseo	78	0-400	reverse	3	2	2.6	52	66.7	0	0		
+GTDB representatives	array-associated SSR groups, marine	119	60-200	reverse	2	81	68.1	0	0.0	0	0	0	0
+GTDB representatives	array-associated SSR groups, marine	119	60-200	reverse	3	98	82.4	1	0.8	0	0	0	0
+GTDB representatives	array-associated SSR groups, marine	119	60-200	reverse	4	106	89.1	28	23.5	1	0	0	0
+GTDB representatives	array-associated SSR groups, marine	119	60-200	forward	2	4	3.4	0	0.0				
+GTDB representatives	array-associated SSR groups, marine	119	60-200	forward	3	11	9.2	0	0.0				
+GTDB representatives	array-associated SSR groups, marine	119	60-200	forward	4	34	28.6	3	2.5				
+GTDB representatives	array-associated SSR groups, marine	119	0-60	reverse	3	45	37.8	0	0.0	0	0		
+GTDB representatives	array-associated SSR groups, marine	119	200-400	reverse	3	3	2.5	1	0.8	0	0		
+GTDB representatives	array-associated SSR groups, marine	119	0-400	reverse	3	104	87.4	3	2.5	0	0		
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	reverse	3	4	0.3	1	0.1	0	0	0	0
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	reverse	4	52	4.0	41	3.1	3	8	0	0
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	forward	2	0	0.0	5	0.4				
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	forward	3	9	0.7	15	1.1				
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	60-200	forward	4	107	8.2	127	9.7				
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	0-60	reverse	3	4	0.3	9	0.7	1	0		
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	200-400	reverse	3	3	0.2	9	0.7	0	1		
+GTDB representatives	large serine recombinase genes, Flavobacteriaceae	1310	0-400	reverse	3	11	0.8	22	1.7	1	2		
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	reverse	3	3	0.9	8	2.3	0	0	0	0
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	reverse	4	29	8.3	16	4.6	4	0	0	0
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	forward	2	0	0.0	0	0.0				
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	forward	3	0	0.0	2	0.6				
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	60-200	forward	4	23	6.6	26	7.4				
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	0-60	reverse	3	1	0.3	1	0.3	0	0		
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	200-400	reverse	3	17	4.8	7	2.0	1	0		
+GTDB representatives	large serine recombinase genes, Weeksellaceae	351	0-400	reverse	3	21	6.0	16	4.6	1	0		
+GTDB representatives	large serine recombinase genes, other families	47	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	large serine recombinase genes, other families	47	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	large serine recombinase genes, other families	47	60-200	reverse	4	0	0.0	1	2.1	0	0	0	0
+GTDB representatives	large serine recombinase genes, other families	47	60-200	forward	2	0	0.0	0	0.0				
+GTDB representatives	large serine recombinase genes, other families	47	60-200	forward	3	0	0.0	3	6.4				
+GTDB representatives	large serine recombinase genes, other families	47	60-200	forward	4	1	2.1	7	14.9				
+GTDB representatives	large serine recombinase genes, other families	47	0-60	reverse	3	0	0.0	0	0.0	0	0		
+GTDB representatives	large serine recombinase genes, other families	47	200-400	reverse	3	0	0.0	0	0.0	0	0		
+GTDB representatives	large serine recombinase genes, other families	47	0-400	reverse	3	0	0.0	0	0.0	0	0		
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	reverse	2	3	0.3	3	0.3	0	0	0	0
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	reverse	3	17	1.9	10	1.1	0	2	0	0
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	reverse	4	70	8.0	60	6.8	6	6	0	0
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	forward	2	2	0.2	1	0.1				
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	forward	3	13	1.5	18	2.1				
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	60-200	forward	4	87	9.9	94	10.7				
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	0-60	reverse	3	5	0.6	1	0.1	0	0		
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	200-400	reverse	3	16	1.8	12	1.4	0	2		
+GTDB representatives	other intact SSR genes, Flavobacteriaceae	877	0-400	reverse	3	35	4.0	22	2.5	0	4		
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	reverse	2	10	3.8	0	0.0	0	0	0	0
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	reverse	3	15	5.7	2	0.8	0	0	0	0
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	reverse	4	23	8.8	25	9.6	0	4	0	0
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	forward	2	0	0.0	1	0.4				
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	forward	3	7	2.7	5	1.9				
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	60-200	forward	4	20	7.7	29	11.1				
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	0-60	reverse	3	2	0.8	0	0.0	0	0		
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	200-400	reverse	3	2	0.8	2	0.8	0	1		
+GTDB representatives	other intact SSR genes, Weeksellaceae	261	0-400	reverse	3	19	7.3	4	1.5	0	1		
+GTDB representatives	other intact SSR genes, other families	31	60-200	reverse	2	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	other intact SSR genes, other families	31	60-200	reverse	3	0	0.0	0	0.0	0	0	0	0
+GTDB representatives	other intact SSR genes, other families	31	60-200	reverse	4	1	3.2	0	0.0	0	0	0	0
+GTDB representatives	other intact SSR genes, other families	31	60-200	forward	2	0	0.0	0	0.0				
+GTDB representatives	other intact SSR genes, other families	31	60-200	forward	3	0	0.0	0	0.0				
+GTDB representatives	other intact SSR genes, other families	31	60-200	forward	4	1	3.2	1	3.2				
+GTDB representatives	other intact SSR genes, other families	31	0-60	reverse	3	0	0.0	0	0.0	0	0		
+GTDB representatives	other intact SSR genes, other families	31	200-400	reverse	3	1	3.2	1	3.2	0	0		
+GTDB representatives	other intact SSR genes, other families	31	0-400	reverse	3	1	3.2	1	3.2	0	0		
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	reverse	2	33	0.0	61	0.1	5	9	5	9
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	reverse	3	455	0.7	521	0.7	41	61	5	9
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	reverse	4	3566	5.1	3789	5.4	377	389	8	9
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	forward	2	60	0.1	74	0.1				
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	forward	3	611	0.9	731	1.1				
+GTDB representatives	random genes, Flavobacteriaceae	69576	60-200	forward	4	4566	6.6	4863	7.0				
+GTDB representatives	random genes, Flavobacteriaceae	69576	0-60	reverse	3	258	0.4	199	0.3	28	21		
+GTDB representatives	random genes, Flavobacteriaceae	69576	200-400	reverse	3	527	0.8	614	0.9	42	60		
+GTDB representatives	random genes, Flavobacteriaceae	69576	0-400	reverse	3	1352	1.9	1462	2.1	125	162		
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	reverse	2	3	0.0	8	0.1	1	3	1	3
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	reverse	3	56	0.6	92	0.9	6	12	1	3
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	reverse	4	501	5.1	578	5.9	42	61	1	3
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	forward	2	8	0.1	8	0.1				
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	forward	3	82	0.8	99	1.0				
+GTDB representatives	random genes, Weeksellaceae	9744	60-200	forward	4	630	6.5	714	7.3				
+GTDB representatives	random genes, Weeksellaceae	9744	0-60	reverse	3	40	0.4	29	0.3	4	6		
+GTDB representatives	random genes, Weeksellaceae	9744	200-400	reverse	3	72	0.7	60	0.6	7	6		
+GTDB representatives	random genes, Weeksellaceae	9744	0-400	reverse	3	183	1.9	192	2.0	18	25		
+GTDB representatives	random genes, other families	7232	60-200	reverse	2	5	0.1	3	0.0	0	0	0	0
+GTDB representatives	random genes, other families	7232	60-200	reverse	3	38	0.5	34	0.5	3	4	0	0
+GTDB representatives	random genes, other families	7232	60-200	reverse	4	317	4.4	294	4.1	47	35	0	0
+GTDB representatives	random genes, other families	7232	60-200	forward	2	8	0.1	7	0.1				
+GTDB representatives	random genes, other families	7232	60-200	forward	3	65	0.9	72	1.0				
+GTDB representatives	random genes, other families	7232	60-200	forward	4	432	6.0	475	6.6				
+GTDB representatives	random genes, other families	7232	0-60	reverse	3	22	0.3	12	0.2	5	3		
+GTDB representatives	random genes, other families	7232	200-400	reverse	3	51	0.7	58	0.8	4	6		
+GTDB representatives	random genes, other families	7232	0-400	reverse	3	117	1.6	113	1.6	12	12		

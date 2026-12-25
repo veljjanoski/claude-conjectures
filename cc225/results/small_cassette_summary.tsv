@@ -1,0 +1,11 @@
+anchor_set	anchors	unique_usable_anchors	families_with_2plus_anchors	families_with_a_pair	qualifying_pairs	pct_identity_10_before_repeat	range_over_draws_before	pct_identity_7_after_AT	range_over_draws_after	unrelated_pct_before	unrelated_pct_after	pct_pairs_fewer_than_6_of_7_after_AT	pct_pairs_same_offset	draws	first_pair_equal_before	first_pair_compared_before	first_pair_equal_after	first_pair_compared_after	pct_identity_7_before_repeat	pct_identity_10_after_AT	common_words_skipped
+marine repeats, all	658	632	40	17	21	30.2	28.8-31.8	86.6	86.6-86.6	30.2	30.0	17.6	76.5	20	49	170	103	119	31.6	85.3	0
+marine repeats in arrays, no further repeat within 320 after the AT	338	325	19	14	18	31.4	29.3-32.9	87.8	87.8-87.8	32.4	31.7	14.3	78.6	20	41	140	86	98	33.5	87.9	0
+Chryseobacterium repeats, all	288	282	8	3	3	40.0	40.0-40.0	100.0	100.0-100.0	30.0	28.4	0.0	66.7	20	12	30	21	21	47.6	100.0	0
+both variants, all	946	914	48	20	24	31.9	30.5-33.0	88.6	88.6-88.6	29.8	29.5	15.0	75.0	20	61	200	124	140	34.0	87.5	0
+both variants, one genome per species (GTDB representatives)	0	0	0	0	0	NA	NA	NA	NA	NA	NA	0.0	0.0	20	0	0	0	0	NA	NA	0
+marine repeats, one genome per species (GTDB representatives)	0	0	0	0	0	NA	NA	NA	NA	NA	NA	0.0	0.0	20	0	0	0	0	NA	NA	0
+marine repeats not in arrays	240	229	11	0	0	NA	NA	NA	NA	27.9	28.5	0.0	0.0	20	0	0	0	0	NA	NA	0
+CONTROL mirror: marine repeats, sides swapped	658	632	40	18	21	76.3	76.1-76.7	25.0	23.8-26.2	30.1	29.9	100.0	61.1	20	138	180	31	126	78.1	25.7	0
+CONTROL look-alike places far from repeats (marine sequences)	632	632	3	0	0	NA	NA	NA	NA	26.8	26.4	0.0	0.0	20	0	0	0	0	NA	NA	0
+CONTROL look-alike places, sides swapped	632	632	5	1	1	90.0	90.0-90.0	71.4	71.4-71.4	26.7	26.6	100.0	100.0	20	9	10	5	7	100.0	70.0	0

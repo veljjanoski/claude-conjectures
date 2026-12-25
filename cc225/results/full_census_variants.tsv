@@ -1,0 +1,14 @@
+rule	genomes	repeats	repeats_marine	repeats_chryseo	arrays	repeats_in_arrays	genomes_with_arrays
+page rule: <=2 mismatches, AT, 4 kb start to start, >=3	6244	49875	27048	22827	1375	8073	732
+<=1 mismatch	6244	11212	8180	3032	987	5323	579
+exact match only	6244	4282	3838	444	417	1986	288
+<=3 mismatches	6244	442542	221623	220919	2898	14132	1736
+<=2 mismatches, AT not required	6244	347610	159952	187658	2106	11061	1203
+4 kb measured between repeats, not start to start	6244	49875	27048	22827	1375	8082	733
+2 kb apart	6244	49875	27048	22827	1314	7044	675
+8 kb apart	6244	49875	27048	22827	1364	8495	756
+two or more repeats	6244	49875	27048	22827	2393	10109	1150
+four or more repeats	6244	49875	27048	22827	941	6771	574
+arrays of one variant class only	6244	49875	27048	22827	1369	7996	726
+marine sequences only	6244	27048	27048	0	1099	6779	567
+Chryseobacterium sequences only	6244	22827	0	22827	264	1230	163

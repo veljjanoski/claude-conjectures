@@ -1,0 +1,6 @@
+# tested with Python 3.12, numpy 2.5.3, pyrodigal 3.7.1, pyhmmer 0.12.3
+numpy
+pyrodigal
+pyhmmer
+# Also needed, not a Python package: MMseqs2 (tested with release 20-ae60e),
+# for clades.py.

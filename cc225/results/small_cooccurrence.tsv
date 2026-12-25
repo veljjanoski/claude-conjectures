@@ -1,0 +1,5 @@
+genomes	gene	with_gene_with_arrays	with_gene_no_arrays	no_gene_with_arrays	no_gene_no_arrays	pct_with_arrays_given_gene	pct_with_arrays_given_no_gene
+all genomes	array-associated group gene	15	0	8	31	100.0	20.5
+all genomes	any intact SSR gene	20	11	3	20	64.5	13.0
+one genome per species (GTDB representatives)	array-associated group gene	0	0	0	0	NA	NA
+one genome per species (GTDB representatives)	any intact SSR gene	0	0	0	0	NA	NA

@@ -1,0 +1,14 @@
+genomes_counted	genomes	genomes_with_arrays	arrays	arrays_marine_only	arrays_chryseo_only	arrays_mixed	repeats	repeats_in_arrays	repeats_marine	repeats_chryseo
+all genomes	54	23	62	46	13	3	946	484	658	288
+list part: page-named	14	14	31	27	2	2	458	310	394	64
+list part: random-named-genus	20	9	31	19	11	1	391	174	225	166
+list part: random-other-genus	20	0	0	0	0	0	97	0	39	58
+NCBI assemblies flagged atypical	0	0	0	0	0	0	0	0	0	0
+family: Flavobacteriaceae	40	17	48	46	0	2	774	419	636	138
+family: Weeksellaceae	11	6	14	0	13	1	167	65	20	147
+genus: Flagellimonas (GTDB's split genera included)	11	10	25	23	0	2	332	232	312	20
+genus: Maribacter (GTDB's split genera included)	10	5	20	20	0	0	269	162	234	35
+genus: Aquimarina (GTDB's split genera included)	3	1	2	2	0	0	67	12	37	30
+genus: Croceitalea (GTDB's split genera included)	1	1	1	1	0	0	19	13	17	2
+genus: Chryseobacterium (GTDB's split genera included)	9	6	14	0	13	1	162	65	19	143
+all other genera	20	0	0	0	0	0	97	0	39	58

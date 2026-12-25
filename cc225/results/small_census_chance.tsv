@@ -1,0 +1,4 @@
+control	draws	arrays_mean	arrays_max	genomes_with_arrays_mean	genomes_with_arrays_max
+all repeats put at random places	100	0.4	3	0.4	3
+only the repeats outside arrays put at random places	100	0.0	1	0.0	1
+observed		62		23	
